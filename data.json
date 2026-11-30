@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:07+09:00",
+ "updated": "2026-11-30T16:56+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -7850,6 +7850,18 @@
      "first_seen": "2026-11-26"
     },
     {
+     "id": "13186",
+     "title": "2026년 하반기 협약만료 수행기관 대상 교육 이수 및 서약서 제출 안내",
+     "type": "",
+     "date": "2026-11-30",
+     "period": "",
+     "deadline": null,
+     "notice": false,
+     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13186",
+     "js": "goDetail(13186)",
+     "first_seen": "2026-11-30"
+    },
+    {
      "id": "13160",
      "title": "2026년 중기부 수출바우처 정산 일정 공지(2026.11.30 사용기간 종료되는 참여기업 대상)",
      "type": "",
@@ -8076,18 +8088,6 @@
      "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12510",
      "js": "goDetail(12510)",
      "first_seen": "2026-11-26"
-    },
-    {
-     "id": "12482",
-     "title": "수출바우처사업 「부정행위 집중신고기간 」 운영 (~7.23일까지)",
-     "type": "",
-     "date": "2026-06-24",
-     "period": "",
-     "deadline": null,
-     "notice": false,
-     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12482",
-     "js": "goDetail(12482)",
-     "first_seen": "2026-11-26"
     }
    ],
    "meta": {},
@@ -8154,7 +8154,7 @@
      "데이터바우처",
      "AI 바우처"
     ],
-    "kstartup_total": 125,
+    "kstartup_total": 127,
     "merged": 1,
     "counts": {
      "bizinfo": 1,
