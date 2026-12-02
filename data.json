@@ -1,10 +1,23 @@
 {
- "updated": "2026-12-01T20:43+09:00",
+ "updated": "2026-12-03T03:08+09:00",
  "sources": {
   "ripc": {
    "ok": true,
    "error": null,
    "items": [
+    {
+     "id": "2026-5016",
+     "no": "서울-26-N5016",
+     "title": "[서울] 2026년 IP디딤돌 프로그램 창업자 후속지원 모집공고(3차)_해외출원(PCT)",
+     "type": "IP 디딤돌 후속지원",
+     "center": "서울",
+     "status": "공고중",
+     "period": "2026-12-02 10:00 ~ 2026-12-03 15:00",
+     "start": "2026-12-02",
+     "deadline": "2026-12-03",
+     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=5016&bizYear=2026",
+     "first_seen": "2026-12-03"
+    },
     {
      "id": "2026-4326",
      "no": "경남-26-N4326",
@@ -7791,19 +7804,6 @@
      "deadline": "2026-04-24",
      "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4347&bizYear=2026",
      "first_seen": "2026-12-01"
-    },
-    {
-     "id": "2026-4346",
-     "no": "경남서부-26-N4346",
-     "title": "[경남서부] 2026년 지자체맞춤형IP지원사업 모집공고(2차)_센터고유사업",
-     "type": "센터 고유사업",
-     "center": "경남서부",
-     "status": "공고종료",
-     "period": "2026-04-06 09:00 ~ 2026-04-24 18:00",
-     "start": "2026-04-06",
-     "deadline": "2026-04-24",
-     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4346&bizYear=2026",
-     "first_seen": "2026-12-01"
     }
    ],
    "meta": {},
@@ -7813,18 +7813,6 @@
    "ok": true,
    "error": null,
    "items": [
-    {
-     "id": "13038",
-     "title": "(선정평가회 12/7일) 2027년 수출지원기반활용사업(수출바우처사업) 위탁사업자(총괄수행기관) 모집 공고",
-     "type": "",
-     "date": "2026-10-19",
-     "period": "",
-     "deadline": null,
-     "notice": true,
-     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13038",
-     "js": "goDetail(13038)",
-     "first_seen": "2026-11-26"
-    },
     {
      "id": "8410",
      "title": "[상시모집] 수출지원기반활용사업(수출바우처) 수행기관 모집",
@@ -7958,6 +7946,18 @@
      "first_seen": "2026-11-26"
     },
     {
+     "id": "13038",
+     "title": "(선정평가회 12/7일) 2027년 수출지원기반활용사업(수출바우처사업) 위탁사업자(총괄수행기관) 모집 공고",
+     "type": "",
+     "date": "2026-10-19",
+     "period": "",
+     "deadline": null,
+     "notice": false,
+     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13038",
+     "js": "goDetail(13038)",
+     "first_seen": "2026-11-26"
+    },
+    {
      "id": "13034",
      "title": "수출바우처 디자인개발분야 BI/CI개발 서비스 정산기준 개정 재안내",
      "type": "",
@@ -8075,18 +8075,6 @@
      "notice": false,
      "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12539",
      "js": "goDetail(12539)",
-     "first_seen": "2026-11-26"
-    },
-    {
-     "id": "12510",
-     "title": "2026년 제3차 신규 수출바우처 수행기관 선정 결과 안내",
-     "type": "",
-     "date": "2026-06-30",
-     "period": "",
-     "deadline": null,
-     "notice": false,
-     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12510",
-     "js": "goDetail(12510)",
      "first_seen": "2026-11-26"
     }
    ],
