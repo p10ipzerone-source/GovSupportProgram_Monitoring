@@ -1,34 +1,21 @@
 {
- "updated": "2026-12-03T03:08+09:00",
+ "updated": "2026-12-04T07:03+09:00",
  "sources": {
   "ripc": {
    "ok": true,
    "error": null,
    "items": [
     {
-     "id": "2026-5016",
-     "no": "서울-26-N5016",
-     "title": "[서울] 2026년 IP디딤돌 프로그램 창업자 후속지원 모집공고(3차)_해외출원(PCT)",
-     "type": "IP 디딤돌 후속지원",
-     "center": "서울",
+     "id": "2026-4481",
+     "no": "강원남부-26-N4481",
+     "title": "[강원남부] 2026년 글로벌 IP 스타기업 육성 '해외출원비용' 지원사업 공고",
+     "type": "글로벌 IP스타기업 육성 사업",
+     "center": "강원남부",
      "status": "공고중",
-     "period": "2026-12-02 10:00 ~ 2026-12-03 15:00",
-     "start": "2026-12-02",
-     "deadline": "2026-12-03",
-     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=5016&bizYear=2026",
-     "first_seen": "2026-12-03"
-    },
-    {
-     "id": "2026-4326",
-     "no": "경남-26-N4326",
-     "title": "2026년 고성군 지식재산창출 지원사업 모집 공고",
-     "type": "센터 고유사업",
-     "center": "경남",
-     "status": "공고중",
-     "period": "2026-04-01 09:00 ~ 2026-12-31 00:00",
-     "start": "2026-04-01",
-     "deadline": "2026-12-31",
-     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4326&bizYear=2026",
+     "period": "2026-04-21 00:00 ~ 2026-12-04 18:00",
+     "start": "2026-04-21",
+     "deadline": "2026-12-04",
+     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4481&bizYear=2026",
      "first_seen": "2026-11-26"
     },
     {
@@ -368,6 +355,19 @@
      "deadline": "2026-12-04",
      "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4011&bizYear=2026",
      "first_seen": "2026-11-26"
+    },
+    {
+     "id": "2026-5016",
+     "no": "서울-26-N5016",
+     "title": "[서울] 2026년 IP디딤돌 프로그램 창업자 후속지원 모집공고(3차)_해외출원(PCT)",
+     "type": "IP 디딤돌 후속지원",
+     "center": "서울",
+     "status": "공고종료",
+     "period": "2026-12-02 10:00 ~ 2026-12-03 15:00",
+     "start": "2026-12-02",
+     "deadline": "2026-12-03",
+     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=5016&bizYear=2026",
+     "first_seen": "2026-12-03"
     },
     {
      "id": "2026-5014",
@@ -6194,19 +6194,6 @@
      "first_seen": "2026-11-26"
     },
     {
-     "id": "2026-4481",
-     "no": "강원남부-26-N4481",
-     "title": "[강원남부] 2026년 글로벌 IP 스타기업 육성 '해외출원비용' 지원사업 공고",
-     "type": "글로벌 IP스타기업 육성 사업",
-     "center": "강원남부",
-     "status": "공고종료",
-     "period": "2026-04-21 00:00 ~ 2026-11-25 18:00",
-     "start": "2026-04-21",
-     "deadline": "2026-11-25",
-     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4481&bizYear=2026",
-     "first_seen": "2026-11-26"
-    },
-    {
      "id": "2026-4480",
      "no": "경기남부-26-N4480",
      "title": "[경기남부] 2026년도 지식재산 긴급지원(중소기업IP바로지원)사업 모집공고(2차)",
@@ -7804,6 +7791,19 @@
      "deadline": "2026-04-24",
      "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4347&bizYear=2026",
      "first_seen": "2026-12-01"
+    },
+    {
+     "id": "2026-4346",
+     "no": "경남서부-26-N4346",
+     "title": "[경남서부] 2026년 지자체맞춤형IP지원사업 모집공고(2차)_센터고유사업",
+     "type": "센터 고유사업",
+     "center": "경남서부",
+     "status": "공고종료",
+     "period": "2026-04-06 09:00 ~ 2026-04-24 18:00",
+     "start": "2026-04-06",
+     "deadline": "2026-04-24",
+     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4346&bizYear=2026",
+     "first_seen": "2026-12-04"
     }
    ],
    "meta": {},
@@ -7836,6 +7836,18 @@
      "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=4911",
      "js": "goDetail(4911)",
      "first_seen": "2026-11-26"
+    },
+    {
+     "id": "13202",
+     "title": "2026년 하반기 협약만료 수행기관 재선정 결과 공지",
+     "type": "",
+     "date": "2026-12-03",
+     "period": "",
+     "deadline": null,
+     "notice": false,
+     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13202",
+     "js": "goDetail(13202)",
+     "first_seen": "2026-12-04"
     },
     {
      "id": "13186",
@@ -8064,18 +8076,6 @@
      "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12551",
      "js": "goDetail(12551)",
      "first_seen": "2026-11-26"
-    },
-    {
-     "id": "12539",
-     "title": "디자인개발분야 투입 전문인력 하반기 인건비 총액 전수조사 안내(~26.07.29)",
-     "type": "",
-     "date": "2026-07-06",
-     "period": "",
-     "deadline": null,
-     "notice": false,
-     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12539",
-     "js": "goDetail(12539)",
-     "first_seen": "2026-11-26"
     }
    ],
    "meta": {},
@@ -8142,7 +8142,7 @@
      "데이터바우처",
      "AI 바우처"
     ],
-    "kstartup_total": 115,
+    "kstartup_total": 114,
     "merged": 1,
     "counts": {
      "bizinfo": 1,
