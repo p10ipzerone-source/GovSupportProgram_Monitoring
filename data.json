@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:19+09:00",
+ "updated": "2026-12-07T13:10+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -279,17 +279,17 @@
      "first_seen": "2026-11-26"
     },
     {
-     "id": "2026-4027",
-     "no": "대전-25-N4027",
-     "title": "[대전]2026년 글로벌IP스타기업 세부사업_해외 출원비용 지원사업",
+     "id": "2026-4148",
+     "no": "경북북부-26-N4148",
+     "title": "[경북북부]2026년 글로벌 IP스타기업 육성 해외출원비용지원사업 모집공고",
      "type": "글로벌 IP스타기업 육성 사업",
-     "center": "대전",
+     "center": "경북북부",
      "status": "공고중",
-     "period": "2026-10-07 09:00 ~ 2026-12-07 13:00",
-     "start": "2026-10-07",
-     "deadline": "2026-12-07",
-     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4027&bizYear=2026",
-     "first_seen": "2026-12-04"
+     "period": "2026-02-05 14:00 ~ 2026-12-11 18:00",
+     "start": "2026-02-05",
+     "deadline": "2026-12-11",
+     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4148&bizYear=2026",
+     "first_seen": "2026-12-07"
     },
     {
      "id": "2026-5016",
@@ -8142,7 +8142,7 @@
      "데이터바우처",
      "AI 바우처"
     ],
-    "kstartup_total": 110,
+    "kstartup_total": 108,
     "merged": 1,
     "counts": {
      "bizinfo": 1,
