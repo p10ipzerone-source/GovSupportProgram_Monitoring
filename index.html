@@ -59,6 +59,11 @@
   .side .fd.drop{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
   .side .hint{font-size:11.5px;color:var(--sub);padding:8px 8px 2px;line-height:1.4}
   .item[draggable=true]{cursor:grab}
+  .renIn{font:inherit;font-size:13.5px;width:100%;min-width:0;border:1px solid var(--accent);border-radius:5px;padding:2px 6px;background:var(--input);color:var(--ink)}
+  .side .fd.renaming span{flex:1}
+  .selClosed{font-size:12.5px;padding:4px 10px;border-radius:14px;color:var(--sub)}
+  .selClosed:hover{border-color:var(--accent);color:var(--accent)}
+  .selClosed small{opacity:.7;margin-left:2px}
   .kwbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:12px}
   .kwlabel{font-size:12.5px;color:var(--sub);font-weight:600;margin-right:4px}
   .kw{display:inline-flex;align-items:center;gap:4px;background:var(--accent-soft);color:var(--accent);border-radius:14px;padding:3px 4px 3px 10px;font-size:13px}
@@ -220,7 +225,7 @@ const view = ls.get("spm_view", null) || {
 let U = ls.get("spm_user", null) || { folders: { ripc: [], export: [], bizinfo: [] }, assign: {}, marks: {}, updatedAt: "" };
 let editingNote = null; // "tab:id"
 let selected = new Set(); // 다중 선택 (화면용, 저장 안 함)
-let visibleKeys = [], lastSel = null;
+let visibleKeys = [], lastSel = null, closedKeys = [], renamingF = null;
 
 const key = (tab, id) => `${tab}:${id}`;
 const folderOf = (tab, it) => U.assign[key(tab, it.id)] || "";
@@ -309,16 +314,17 @@ function renderTab() {
 
   const countIn = (fid) => items.filter((it) => folderOf(tab, it) === fid && !(view.activeOnly && isClosed(it))).length;
 
-  let list = items.filter((it) => {
+  const pass = (it, ignoreActive) => {
     const fid = folderOf(tab, it);
     if (curF ? fid !== cur : fid && folders.some((f) => f.id === fid)) return false;
-    if (view.activeOnly && isClosed(it)) return false;
+    if (!ignoreActive && view.activeOnly && isClosed(it)) return false;
     if (view.hideNa && markOf(tab, it)) return false;
     if (tab === "ripc" && view.center && it.center !== view.center) return false;
     if (view.q && !norm(it.title + " " + (it.type || "") + " " + (it.org || "")).includes(norm(view.q))) return false;
     return true;
-  });
-  list = sortItems(list);
+  };
+  let list = sortItems(items.filter((it) => pass(it, false)));
+  closedKeys = items.filter((it) => isClosed(it) && pass(it, true)).map((it) => key(tab, it.id));
   visibleKeys = list.map((it) => key(tab, it.id));
   const allSel = visibleKeys.length && visibleKeys.every((k) => selected.has(k));
   const bulk = selected.size ? `<div class="bulk"><b>${selected.size}개 선택됨</b>
@@ -335,6 +341,7 @@ function renderTab() {
   ${bulk}
   <div class="filters">
     <label class="tg"><input type="checkbox" data-act="selAll" ${allSel ? "checked" : ""}>전체 선택</label>
+    ${closedKeys.length ? `<button class="selClosed" data-act="selClosed" title="마감된 공고를 모두 선택 (진행중만 체크는 자동 해제)">마감 공고 선택 <small>${closedKeys.length}</small></button>` : ""}
     ${tab === "ripc" ? `<select data-act="center"><option value="">전체 센터(지역)</option>${centers.map((c) => `<option ${c === view.center ? "selected" : ""}>${esc(c)}</option>`).join("")}</select>` : ""}
     <input type="search" placeholder="제목, 사업형태, 기관 검색" value="${esc(view.q)}" data-act="q">
     <label class="tg"><input type="checkbox" ${view.activeOnly ? "checked" : ""} data-act="activeOnly">진행중만</label>
@@ -368,12 +375,14 @@ function renderSide() {
   const tab = view.tab, items = DATA.sources[tab]?.items || [];
   const folders = U.folders[tab] || [], cur = view.folder[tab] || "";
   const countIn = (fid) => items.filter((it) => folderOf(tab, it) === fid && !(view.activeOnly && isClosed(it))).length;
-  const fd = (fid, label, f) => `<button class="fd ${cur === fid ? "on" : ""}" data-act="openF" data-f="${esc(fid)}" data-drop="${esc(fid)}" ${f ? `draggable="true" data-fdrag="${esc(fid)}"` : ""}><span>${f ? `<i class="iconBtn" data-act="pickIcon" data-f="${esc(fid)}" title="아이콘 바꾸기">${ico(f)}</i>` : ""}${label}</span><small>${countIn(fid)}</small></button>`;
+  const fd = (fid, label, f) => f && renamingF === fid
+    ? `<div class="fd on renaming"><span><i class="iconBtn">${ico(f)}</i><input class="renIn" data-renf="${esc(fid)}" value="${esc(f.name)}" maxlength="40"></span></div>`
+    : `<button class="fd ${cur === fid ? "on" : ""}" data-act="openF" data-f="${esc(fid)}" data-drop="${esc(fid)}" ${f ? `draggable="true" data-fdrag="${esc(fid)}"` : ""}><span>${f ? `<i class="iconBtn" data-act="pickIcon" data-f="${esc(fid)}" title="아이콘 바꾸기">${ico(f)}</i>` : ""}${label}</span><small>${countIn(fid)}</small></button>`;
   return `<div class="sh">폴더</div>
     ${fd("", "미분류")}
     ${folders.map((f) => fd(f.id, esc(f.name), f)).join("")}
     <button class="fd add" data-act="addF">+ 폴더</button>
-    <div class="hint">공고를 끌어다 폴더에 놓으면 이동돼. 미분류에 놓으면 폴더에서 빠져.<br>폴더끼리 끌어서 순서를 바꿀 수 있어.</div>`;
+    <div class="hint">공고를 끌어다 폴더에 놓으면 이동돼. 미분류에 놓으면 폴더에서 빠져.<br>폴더끼리 끌어서 순서를 바꾸고, 두 번 클릭하면 이름을 바꿀 수 있어.</div>`;
 }
 
 function render() {
@@ -424,12 +433,28 @@ document.addEventListener("click", (e) => {
   const tab = view.tab, a = t.dataset.act;
   if (t.dataset.tab) { view.tab = t.dataset.tab; editingNote = null; selected.clear(); return render(); }
   if (a === "selClear") { selected.clear(); return render(); }
+  if (a === "selClosed") {
+    const ks = closedKeys.slice();
+    view.activeOnly = false; // 마감 공고가 화면에 보여야 끌어서 옮길 수 있음
+    selected = new Set(ks);
+    render();
+    document.querySelector(".item.sel-on")?.scrollIntoView({ block: "center", behavior: "smooth" });
+    return;
+  }
   if (a === "kwDel") {
     if (curKeywords().length <= 1) return alert("키워드는 최소 1개는 있어야 해.");
     return setKeywords(curKeywords().filter((k) => k !== t.dataset.v));
   }
   if (a === "kwRun") { clearTimeout(syncTimer); setSync("저장 중..."); pushState().then(() => $("#btnRefresh").click()); return; }
-  if (a === "openF") { view.folder[tab] = t.dataset.f; editingNote = null; selected.clear(); return render(); }
+  if (a === "openF") {
+    const now = Date.now(), fid = t.dataset.f;
+    if (fid && lastFClick.f === fid && now - lastFClick.t < 450) { // 두 번 클릭 → 이름 변경
+      lastFClick = { f: null, t: 0 };
+      return startRename(fid);
+    }
+    lastFClick = { f: fid, t: now };
+    view.folder[tab] = fid; editingNote = null; selected.clear(); return render();
+  }
   if (a === "addF") { const f = newFolder(tab); if (f) changed(); return; }
   if (a === "pickIcon") { e.stopPropagation(); return openPicker(t, t.dataset.f); }
   if (a === "upF" || a === "downF") {
@@ -488,10 +513,30 @@ document.addEventListener("change", (e) => {
   if (a === "activeOnly") { view.activeOnly = t.checked; return render(); }
   if (a === "hideNa") { view.hideNa = t.checked; return render(); }
 });
+function finishRename(inp, save) {
+  if (!inp || renamingF === null) return;
+  const f = (U.folders[view.tab] || []).find((x) => x.id === inp.dataset.renf), v = inp.value.trim();
+  renamingF = null;
+  if (save && f && v && v !== f.name) { f.name = v; return changed(); }
+  render();
+}
+let lastFClick = { f: null, t: 0 };
+function startRename(fid) {
+  renamingF = fid;
+  render();
+  const inp = document.querySelector("[data-renf]");
+  if (inp) { inp.focus(); inp.select(); }
+}
+document.addEventListener("focusout", (e) => { if (e.target.dataset?.renf) finishRename(e.target, true); });
 document.addEventListener("input", (e) => {
   if (e.target.dataset.act === "q") { view.q = e.target.value; render(); }
 });
 document.addEventListener("keydown", (e) => {
+  if (e.target.dataset?.renf) {
+    if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); finishRename(e.target, true); }
+    else if (e.key === "Escape") finishRename(e.target, false);
+    return;
+  }
   if (e.target.dataset && "kwin" in e.target.dataset && e.key === "Enter" && !e.isComposing) {
     const v = e.target.value.trim();
     if (v) setKeywords([...curKeywords(), v]);
@@ -745,7 +790,7 @@ $("#btnRefresh").onclick = async () => {
 let lastPull = Date.now();
 document.addEventListener("visibilitychange", async () => {
   if (document.visibilityState !== "visible" || Date.now() - lastPull < 20000) return;
-  if (editingNote || selected.size || syncTimer && $("#sync").textContent === "저장 중...") return;
+  if (editingNote || renamingF || selected.size || syncTimer && $("#sync").textContent === "저장 중...") return;
   lastPull = Date.now();
   await pullState(); render();
 });
