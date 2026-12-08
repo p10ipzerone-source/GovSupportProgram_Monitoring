@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:51+09:00",
+ "updated": "2026-12-08T17:07+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -17,6 +17,84 @@
      "deadline": "2026-12-08",
      "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4906&bizYear=2026",
      "first_seen": "2026-11-26"
+    },
+    {
+     "id": "2026-4485",
+     "no": "강원남부-26-N4485",
+     "title": "[강원남부] 2026년 글로벌 IP 스타기업 육성 '해외등록비용' 지원사업 공고",
+     "type": "글로벌 IP스타기업 육성 사업",
+     "center": "강원남부",
+     "status": "공고중",
+     "period": "2026-04-21 00:00 ~ 2026-12-09 18:00",
+     "start": "2026-04-21",
+     "deadline": "2026-12-09",
+     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4485&bizYear=2026",
+     "first_seen": "2026-11-26"
+    },
+    {
+     "id": "2026-4232",
+     "no": "인천-26-N4232",
+     "title": "2026년도 글로벌 IP 스타기업 육성 '화상디자인 개발(UX·UI중심)' 지원사업 공고",
+     "type": "글로벌 IP스타기업 육성 사업",
+     "center": "인천",
+     "status": "공고중",
+     "period": "2026-03-19 13:00 ~ 2026-12-08 18:00",
+     "start": "2026-03-19",
+     "deadline": "2026-12-08",
+     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4232&bizYear=2026",
+     "first_seen": "2026-12-08"
+    },
+    {
+     "id": "2026-4230",
+     "no": "인천-26-N4230",
+     "title": "2026년도 글로벌 IP 스타기업 육성 '리뉴얼브랜드 개발' 지원사업 공고",
+     "type": "글로벌 IP스타기업 육성 사업",
+     "center": "인천",
+     "status": "공고중",
+     "period": "2026-03-19 13:00 ~ 2026-12-08 18:00",
+     "start": "2026-03-19",
+     "deadline": "2026-12-08",
+     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4230&bizYear=2026",
+     "first_seen": "2026-12-08"
+    },
+    {
+     "id": "2026-4229",
+     "no": "인천-26-N4229",
+     "title": "2026년도 글로벌 IP 스타기업 육성 '신규브랜드 개발' 지원사업 공고",
+     "type": "글로벌 IP스타기업 육성 사업",
+     "center": "인천",
+     "status": "공고중",
+     "period": "2026-03-19 13:00 ~ 2026-12-08 18:00",
+     "start": "2026-03-19",
+     "deadline": "2026-12-08",
+     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4229&bizYear=2026",
+     "first_seen": "2026-12-08"
+    },
+    {
+     "id": "2026-4227",
+     "no": "인천-26-N4227",
+     "title": "2026년도 글로벌 IP 스타기업 육성 '포장디자인 개발' 지원사업 공고",
+     "type": "글로벌 IP스타기업 육성 사업",
+     "center": "인천",
+     "status": "공고중",
+     "period": "2026-03-19 13:00 ~ 2026-12-08 18:00",
+     "start": "2026-03-19",
+     "deadline": "2026-12-08",
+     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4227&bizYear=2026",
+     "first_seen": "2026-12-08"
+    },
+    {
+     "id": "2026-4226",
+     "no": "인천-26-N4226",
+     "title": "2026년도 글로벌 IP 스타기업 육성 '제품디자인 개발' 지원사업 공고",
+     "type": "글로벌 IP스타기업 육성 사업",
+     "center": "인천",
+     "status": "공고중",
+     "period": "2026-03-19 13:00 ~ 2026-12-09 00:00",
+     "start": "2026-03-19",
+     "deadline": "2026-12-09",
+     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4226&bizYear=2026",
+     "first_seen": "2026-12-08"
     },
     {
      "id": "2026-4196",
@@ -6064,19 +6142,6 @@
      "first_seen": "2026-11-26"
     },
     {
-     "id": "2026-4485",
-     "no": "강원남부-26-N4485",
-     "title": "[강원남부] 2026년 글로벌 IP 스타기업 육성 '해외등록비용' 지원사업 공고",
-     "type": "글로벌 IP스타기업 육성 사업",
-     "center": "강원남부",
-     "status": "공고종료",
-     "period": "2026-04-21 00:00 ~ 2026-11-25 18:00",
-     "start": "2026-04-21",
-     "deadline": "2026-11-25",
-     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4485&bizYear=2026",
-     "first_seen": "2026-11-26"
-    },
-    {
      "id": "2026-4484",
      "no": "울산-26-N4484",
      "title": "[울산] 2026년 글로벌IP스타기업 디자인맵(해외) 지원사업 공고",
@@ -7739,71 +7804,6 @@
      "deadline": "2026-04-24",
      "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4346&bizYear=2026",
      "first_seen": "2026-12-04"
-    },
-    {
-     "id": "2026-4345",
-     "no": "경남서부-26-N4345",
-     "title": "[경남서부] 2026년 지식재산 긴급지원 사업 모집공고 (2차)",
-     "type": "지식재산 긴급지원",
-     "center": "경남서부",
-     "status": "공고종료",
-     "period": "2026-04-06 09:00 ~ 2026-04-24 18:00",
-     "start": "2026-04-06",
-     "deadline": "2026-04-24",
-     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4345&bizYear=2026",
-     "first_seen": "2026-12-04"
-    },
-    {
-     "id": "2026-4344",
-     "no": "경북서부-26-N4344",
-     "title": "[경북서부] 2026년 글로벌 IP스타기업, ‘특허맵(해외)’ 사업 공고",
-     "type": "글로벌 IP스타기업 육성 사업",
-     "center": "경북서부",
-     "status": "공고종료",
-     "period": "2026-04-01 00:00 ~ 2026-09-28 18:00",
-     "start": "2026-04-01",
-     "deadline": "2026-09-28",
-     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4344&bizYear=2026",
-     "first_seen": "2026-12-04"
-    },
-    {
-     "id": "2026-4343",
-     "no": "경북서부-26-N4343",
-     "title": "[경북서부] 2026년 글로벌 IP스타기업, ‘IP경영 진단․구축’ 사업 공고",
-     "type": "글로벌 IP스타기업 육성 사업",
-     "center": "경북서부",
-     "status": "공고종료",
-     "period": "2026-04-01 00:00 ~ 2026-09-28 18:00",
-     "start": "2026-04-01",
-     "deadline": "2026-09-28",
-     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4343&bizYear=2026",
-     "first_seen": "2026-12-04"
-    },
-    {
-     "id": "2026-4342",
-     "no": "경북서부-26-N4342",
-     "title": "[경북서부] 2026년 글로벌 IP스타기업, ‘ 리뉴얼 브랜드 개발’ 사업 공고",
-     "type": "글로벌 IP스타기업 육성 사업",
-     "center": "경북서부",
-     "status": "공고종료",
-     "period": "2026-04-01 00:00 ~ 2026-09-28 18:00",
-     "start": "2026-04-01",
-     "deadline": "2026-09-28",
-     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4342&bizYear=2026",
-     "first_seen": "2026-12-04"
-    },
-    {
-     "id": "2026-4341",
-     "no": "충남서부-26-N4341",
-     "title": "[충남서부] 2026년 글로벌 IP스타기업 육성 “해외출원 비용지원” 사업 모집공고",
-     "type": "글로벌 IP스타기업 육성 사업",
-     "center": "충남서부",
-     "status": "공고종료",
-     "period": "2026-04-02 09:00 ~ 2026-10-31 18:00",
-     "start": "2026-04-02",
-     "deadline": "2026-10-31",
-     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4341&bizYear=2026",
-     "first_seen": "2026-12-04"
     }
    ],
    "meta": {},
@@ -8142,7 +8142,7 @@
      "데이터바우처",
      "AI 바우처"
     ],
-    "kstartup_total": 112,
+    "kstartup_total": 110,
     "merged": 1,
     "counts": {
      "bizinfo": 1,
