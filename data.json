@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:18+09:00",
+ "updated": "2026-12-09T16:37+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -7838,6 +7838,18 @@
      "first_seen": "2026-11-26"
     },
     {
+     "id": "13218",
+     "title": "2026년 디자인개발 분야 검수평가 자료 제출 웹하드 이용 종료 안내(수정)",
+     "type": "",
+     "date": "2026-12-09",
+     "period": "",
+     "deadline": null,
+     "notice": false,
+     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13218",
+     "js": "goDetail(13218)",
+     "first_seen": "2026-12-09"
+    },
+    {
      "id": "13202",
      "title": "2026년 하반기 협약만료 수행기관 재선정 결과 공지",
      "type": "",
@@ -8064,18 +8076,6 @@
      "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12555",
      "js": "goDetail(12555)",
      "first_seen": "2026-11-26"
-    },
-    {
-     "id": "12551",
-     "title": "(중기부) 2026년도 중기부 수출지원기반활용사업 참여기업 3차 모집공고",
-     "type": "",
-     "date": "2026-07-08",
-     "period": "",
-     "deadline": null,
-     "notice": false,
-     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12551",
-     "js": "goDetail(12551)",
-     "first_seen": "2026-11-26"
     }
    ],
    "meta": {},
@@ -8142,7 +8142,7 @@
      "데이터바우처",
      "AI 바우처"
     ],
-    "kstartup_total": 108,
+    "kstartup_total": 105,
     "merged": 1,
     "counts": {
      "bizinfo": 1,
