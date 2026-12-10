@@ -3,7 +3,7 @@
   "ripc": [
    {
     "id": "fmwx5pdfi",
-    "name": "마감",
+    "name": "마감 / 무관",
     "icon": "🗑️"
    }
   ],
@@ -642,7 +642,7 @@
   "ripc:2026-4341": "fmwx5pdfi"
  },
  "marks": {},
- "updatedAt": "2026-12-10T00:37:56.342Z",
+ "updatedAt": "2026-12-10T00:38:51.362Z",
  "keywords": {
   "bizinfo": [
    "창업성장기술개발",
