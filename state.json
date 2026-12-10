@@ -806,7 +806,7 @@
   "bizinfo:PBLN_000000000120234": "fmxgugame"
  },
  "marks": {},
- "updatedAt": "2026-12-10T01:19:49.552Z",
+ "updatedAt": "2026-12-10T01:19:55.920Z",
  "keywords": {
   "bizinfo": [
    "창업성장기술개발",
@@ -827,5 +827,10 @@
    "interests": "",
    "memo": ""
   }
- ]
+ ],
+ "links": {
+  "bizinfo:KS_177113": [
+   "cmxgvdmb4"
+  ]
+ }
 }
