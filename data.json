@@ -1,23 +1,10 @@
 {
- "updated": "2026-12-09T16:37+09:00",
+ "updated": "2026-12-10T08:59+09:00",
  "sources": {
   "ripc": {
    "ok": true,
    "error": null,
    "items": [
-    {
-     "id": "2026-4485",
-     "no": "강원남부-26-N4485",
-     "title": "[강원남부] 2026년 글로벌 IP 스타기업 육성 '해외등록비용' 지원사업 공고",
-     "type": "글로벌 IP스타기업 육성 사업",
-     "center": "강원남부",
-     "status": "공고중",
-     "period": "2026-04-21 00:00 ~ 2026-12-09 18:00",
-     "start": "2026-04-21",
-     "deadline": "2026-12-09",
-     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4485&bizYear=2026",
-     "first_seen": "2026-11-26"
-    },
     {
      "id": "2026-4196",
      "no": "제주-25-N4196",
@@ -6077,6 +6064,19 @@
      "first_seen": "2026-11-26"
     },
     {
+     "id": "2026-4485",
+     "no": "강원남부-26-N4485",
+     "title": "[강원남부] 2026년 글로벌 IP 스타기업 육성 '해외등록비용' 지원사업 공고",
+     "type": "글로벌 IP스타기업 육성 사업",
+     "center": "강원남부",
+     "status": "공고종료",
+     "period": "2026-04-21 00:00 ~ 2026-12-09 18:00",
+     "start": "2026-04-21",
+     "deadline": "2026-12-09",
+     "link": "https://pms.ripc.org/pms/biz/applicant/notice/info.do?noticeSeq=4485&bizYear=2026",
+     "first_seen": "2026-11-26"
+    },
+    {
      "id": "2026-4484",
      "no": "울산-26-N4484",
      "title": "[울산] 2026년 글로벌IP스타기업 디자인맵(해외) 지원사업 공고",
@@ -8142,7 +8142,7 @@
      "데이터바우처",
      "AI 바우처"
     ],
-    "kstartup_total": 105,
+    "kstartup_total": 107,
     "merged": 1,
     "counts": {
      "bizinfo": 1,
