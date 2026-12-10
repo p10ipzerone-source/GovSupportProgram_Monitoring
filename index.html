@@ -59,6 +59,25 @@
   .side .fd.drop{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
   .side .hint{font-size:11.5px;color:var(--sub);padding:8px 8px 2px;line-height:1.4}
   .item[draggable=true]{cursor:grab}
+  .coSh{margin-top:14px;border-top:1px solid var(--line);padding-top:12px !important}
+  .coIco{margin-right:6px;font-size:14px}
+  .b.coB{background:var(--green-soft);color:var(--green);display:inline-flex;align-items:center;gap:3px}
+  .b.coB .emo{font-size:11px}
+  .b.coB button{border:none;background:transparent;color:inherit;padding:0 2px 0 3px;font-size:13px;line-height:1;opacity:.6}
+  .b.coB button:hover{opacity:1}
+  .coPanel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+  .coHead{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+  .coBig{font-size:26px}
+  .coName{flex:1;font:inherit;font-size:18px;font-weight:700;border:1px solid transparent;border-radius:7px;padding:4px 8px;background:transparent;color:var(--ink);min-width:0}
+  .coName:hover,.coName:focus{border-color:var(--line);background:var(--input)}
+  .coGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .coGrid label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--sub);font-weight:600}
+  .coGrid .full{grid-column:1/-1}
+  .coGrid input,.coGrid textarea{font:inherit;font-size:14px;font-weight:400;border:1px solid var(--line);border-radius:7px;padding:7px 10px;background:var(--input);color:var(--ink)}
+  .coGrid textarea{min-height:60px;resize:vertical}
+  .coSec{font-weight:700;font-size:14px;margin:16px 0 8px;display:flex;align-items:center;gap:2px}
+  .coSec small{color:var(--sub);font-weight:500;margin-left:4px}
+  @media (max-width:640px){ .coGrid{grid-template-columns:1fr} }
   .renIn{font:inherit;font-size:13.5px;width:100%;min-width:0;border:1px solid var(--accent);border-radius:5px;padding:2px 6px;background:var(--input);color:var(--ink)}
   .side .fd.renaming span{flex:1}
   .selClosed{font-size:12.5px;padding:4px 10px;border-radius:14px;color:var(--sub)}
@@ -284,7 +303,7 @@ function card(tab, it, inFolderView) {
     <div class="body">
       ${it.links && Object.keys(it.links).length === 1 ? `<span class="srcIco" title="${esc(SITES[Object.keys(it.links)[0]].name)}">${favicon(Object.keys(it.links)[0])}</span>` : ""}<a class="t" href="${esc(linkOf(tab, it))}" target="_blank" rel="noopener">${esc(it.title)}</a>
       ${it.links && Object.keys(it.links).length > 1 ? `<div class="srcBtns">${Object.entries(it.links).map(([s, u]) => `<a class="srcBtn" href="${esc(u)}" target="_blank" rel="noopener">${favicon(s)}${esc(SITES[s].name)}에서 열기</a>`).join("")}</div>` : ""}
-      <div class="meta">${isNew(it) ? '<span class="b new">NEW</span>' : ""}${!inFolderView && fobj ? `<span class="b folder"><span class="emo">${esc(ico(fobj))}</span>${esc(fobj.name)}</span>` : ""}${badges(tab, it).join("")}
+      <div class="meta">${isNew(it) ? '<span class="b new">NEW</span>' : ""}${!inFolderView && fobj ? `<span class="b folder"><span class="emo">${esc(ico(fobj))}</span>${esc(fobj.name)}</span>` : ""}${coLinks(k).map((cid) => { const c = (U.companies || []).find((x) => x.id === cid); return c ? `<span class="b coB"><i class="emo">🏢</i>${esc(c.name)}<button data-act="unlink" data-k="${esc(k)}" data-co="${esc(cid)}" title="연결 해제">×</button></span>` : ""; }).join("")}${badges(tab, it).join("")}
         ${it.period ? `<span>${esc(it.period)}</span>` : it.date ? `<span>등록 ${esc(it.date)}</span>` : ""}</div>
       ${noteBox}
     </div>
@@ -378,7 +397,7 @@ function setKeywords(list) {
 
 function renderSide() {
   const tab = view.tab, items = DATA.sources[tab]?.items || [];
-  const folders = U.folders[tab] || [], cur = view.folder[tab] || "";
+  const folders = U.folders[tab] || [], cur = view.company ? null : view.folder[tab] || "";
   const countIn = (fid) => items.filter((it) => folderOf(tab, it) === fid && !(view.activeOnly && isClosed(it))).length;
   const fd = (fid, label, f) => f && renamingF === fid
     ? `<div class="fd on renaming"><span><i class="iconBtn">${ico(f)}</i><input class="renIn" data-renf="${esc(fid)}" value="${esc(f.name)}" maxlength="40"></span></div>`
@@ -387,14 +406,75 @@ function renderSide() {
     ${fd("", "미분류")}
     ${folders.map((f) => fd(f.id, esc(f.name), f)).join("")}
     <button class="fd add" data-act="addF">+ 폴더</button>
-    <div class="hint">공고를 끌어다 폴더에 놓으면 이동돼. 미분류에 놓으면 폴더에서 빠져.<br>폴더끼리 끌어서 순서를 바꾸고, 두 번 클릭하면 이름을 바꿀 수 있어.</div>`;
+    <div class="hint">공고를 끌어다 폴더에 놓으면 이동돼. 미분류에 놓으면 폴더에서 빠져.<br>폴더끼리 끌어서 순서를 바꾸고, 두 번 클릭하면 이름을 바꿀 수 있어.</div>
+    <div class="sh coSh">기업</div>
+    ${(U.companies || []).map((c) => `<button class="fd co ${view.company === c.id ? "on" : ""}" data-act="openCo" data-co="${esc(c.id)}" data-codrop="${esc(c.id)}" title="${esc([c.region, c.interests].filter(Boolean).join(" · "))}"><span><i class="emo coIco">🏢</i>${esc(c.name)}</span><small>${coCount(c.id)}</small></button>`).join("")}
+    <button class="fd add" data-act="addCo">+ 기업</button>
+    <div class="hint">공고를 기업에 끌어다 놓으면 그 기업에 연결돼. 공고는 목록에 그대로 남아.</div>`;
 }
+
+/* ───── 기업 연결 ───── */
+const coLinks = (k) => (U.links && U.links[k]) || [];
+function itemsByKey() {
+  const m = {};
+  for (const [tab, src] of Object.entries(DATA.sources || {})) for (const it of src.items || []) m[key(tab, it.id)] = [tab, it];
+  return m;
+}
+function coCount(cid) {
+  const m = itemsByKey();
+  return Object.entries(U.links || {}).filter(([k, v]) => v.includes(cid) && m[k] && !(view.activeOnly && isClosed(m[k][1]))).length;
+}
+function linkTo(keys, cid) {
+  U.links = U.links || {};
+  keys.forEach((k) => { const v = coLinks(k); if (!v.includes(cid)) U.links[k] = [...v, cid]; });
+}
+function unlink(k, cid) {
+  const v = coLinks(k).filter((x) => x !== cid);
+  if (v.length) U.links[k] = v; else delete U.links[k];
+}
+function renderCompany() {
+  const c = (U.companies || []).find((x) => x.id === view.company);
+  if (!c) { view.company = null; return renderTab(); }
+  const m = itemsByKey(), groups = {};
+  for (const [k, v] of Object.entries(U.links || {})) {
+    if (!v.includes(c.id) || !m[k]) continue;
+    const [tab, it] = m[k];
+    if (view.activeOnly && isClosed(it)) continue;
+    if (view.hideNa && markOf(tab, it)) continue;
+    if (view.q && !norm(it.title + " " + (it.type || "") + " " + (it.org || "")).includes(norm(view.q))) continue;
+    (groups[tab] = groups[tab] || []).push(it);
+  }
+  const score = (it) => { const d = dday(it.deadline); return d === null ? 9999 : d < 0 ? 10000 - d : d; };
+  visibleKeys = [];
+  const secs = Object.keys(SOURCES).filter((t) => groups[t]).map((t) => {
+    const list = groups[t].sort((a, b) => score(a) - score(b));
+    list.forEach((it) => visibleKeys.push(key(t, it.id)));
+    return `<div class="coSec">${favicon(SOURCES[t].site)}${esc(SOURCES[t].name)} <small>${list.length}</small></div>
+      <div class="list">${list.map((it) => card(t, it, true)).join("")}</div>`;
+  }).join("");
+  return `<div class="coPanel">
+    <div class="coHead"><i class="emo coBig">🏢</i><input class="coName" data-cofield="name" value="${esc(c.name)}" maxlength="40" title="기업명">
+      <button class="ghost" data-act="delCo">기업 삭제</button><button class="ghost" data-act="closeCo">닫기 ✕</button></div>
+    <div class="coGrid">
+      <label>지역<input data-cofield="region" value="${esc(c.region || "")}" placeholder="예: 경기 화성"></label>
+      <label>관심사<input data-cofield="interests" value="${esc(c.interests || "")}" placeholder="예: 특허, 수출, 해외인증"></label>
+      <label class="full">메모 / 요건<textarea data-cofield="memo" placeholder="예: 업력 5년, 매출 30억, 벤처기업 인증 있음">${esc(c.memo || "")}</textarea></label>
+    </div>
+  </div>
+  <div class="filters">
+    <input type="search" placeholder="연결된 공고 검색" value="${esc(view.q)}" data-act="q">
+    <label class="tg"><input type="checkbox" ${view.activeOnly ? "checked" : ""} data-act="activeOnly">진행중만</label>
+    <label class="tg"><input type="checkbox" ${view.hideNa ? "checked" : ""} data-act="hideNa">해당없음 숨기기</label>
+  </div>
+  <section class="coList">${secs || `<div class="empty">연결된 공고가 없어.<br><small>공고를 왼쪽 "${esc(c.name)}"에 끌어다 놓으면 여기에 모여.</small></div>`}</section>`;
+}
+const renderMain = () => (view.company ? renderCompany() : renderTab());
 
 // 검색 입력 중에는 입력칸은 그대로 두고 목록 부분만 바꿈 (한글 조합이 끊기지 않게)
 function renderListOnly() {
   if (!DATA) return;
   const tmp = document.createElement("div");
-  tmp.innerHTML = renderTab();
+  tmp.innerHTML = renderMain();
   const swap = (sel) => {
     const cur = document.querySelector("section " + sel), nxt = tmp.querySelector(sel);
     if (cur && nxt) cur.replaceWith(nxt);
@@ -402,6 +482,7 @@ function renderListOnly() {
     else if (!cur && nxt) return false;
     return true;
   };
+  if (view.company) { const cur = document.querySelector("section .coList"), nxt = tmp.querySelector(".coList"); if (cur && nxt) cur.replaceWith(nxt); return; }
   swap(".list");
   const sa = document.querySelector('[data-act="selAll"]'), saN = tmp.querySelector('[data-act="selAll"]');
   if (sa && saN) sa.checked = saN.checked;
@@ -420,7 +501,7 @@ function render() {
   }).join("");
   const ae = document.activeElement, focusQ = ae?.dataset?.act === "q", pos = ae?.selectionStart;
   const focusKw = !!(ae?.dataset && "kwin" in ae.dataset);
-  $("#main").innerHTML = `<div class="layout"><aside class="side">${renderSide()}</aside><section>${renderTab()}</section></div>`;
+  $("#main").innerHTML = `<div class="layout"><aside class="side">${renderSide()}</aside><section>${renderMain()}</section></div>`;
   if (focusKw) document.querySelector("[data-kwin]")?.focus();
   if (focusQ) { const el = $('[data-act="q"]'); el.focus(); el.setSelectionRange(pos, pos); }
   if (editingNote) { const ta = document.querySelector(`[data-note="${CSS.escape(editingNote)}"]`); if (ta && document.activeElement !== ta) { ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); } }
@@ -457,7 +538,26 @@ document.addEventListener("click", (e) => {
   const t = e.target.closest("[data-tab],[data-act]");
   if (!t || t.tagName === "SELECT" || t.tagName === "INPUT" || t.tagName === "TEXTAREA") return;
   const tab = view.tab, a = t.dataset.act;
-  if (t.dataset.tab) { view.tab = t.dataset.tab; editingNote = null; selected.clear(); return render(); }
+  if (t.dataset.tab) { view.tab = t.dataset.tab; view.company = null; editingNote = null; selected.clear(); return render(); }
+  if (a === "addCo") {
+    const name = (prompt("기업 이름") || "").trim();
+    if (!name) return;
+    const c = { id: "c" + Date.now().toString(36), name, region: "", interests: "", memo: "" };
+    (U.companies = U.companies || []).push(c);
+    view.company = c.id; selected.clear();
+    return changed();
+  }
+  if (a === "openCo") { view.company = t.dataset.co; editingNote = null; selected.clear(); return render(); }
+  if (a === "closeCo") { view.company = null; return render(); }
+  if (a === "delCo") {
+    const c = U.companies.find((x) => x.id === view.company);
+    if (!c || !confirm(`"${c.name}" 기업을 삭제할까? 연결만 지워지고 공고는 그대로 남아.`)) return;
+    U.companies = U.companies.filter((x) => x.id !== c.id);
+    for (const k of Object.keys(U.links || {})) unlink(k, c.id);
+    view.company = null;
+    return changed();
+  }
+  if (a === "unlink") { unlink(t.dataset.k, t.dataset.co); return changed(); }
   if (a === "selClear") { selected.clear(); return render(); }
   if (a === "selClosed") {
     const ks = closedKeys.slice();
@@ -472,6 +572,7 @@ document.addEventListener("click", (e) => {
     return setKeywords(curKeywords().filter((k) => k !== t.dataset.v));
   }
   if (a === "kwRun") { clearTimeout(syncTimer); setSync("저장 중..."); pushState().then(() => $("#btnRefresh").click()); return; }
+  if (a === "openF" && view.company) { view.company = null; }
   if (a === "openF") {
     const now = Date.now(), fid = t.dataset.f;
     if (fid && lastFClick.f === fid && now - lastFClick.t < 450) { // 두 번 클릭 → 이름 변경
@@ -519,6 +620,17 @@ document.addEventListener("click", (e) => {
   }
 });
 document.addEventListener("change", (e) => {
+  if (e.target.dataset?.cofield) {
+    const c = (U.companies || []).find((x) => x.id === view.company), f = e.target.dataset.cofield, v = e.target.value.trim();
+    if (!c || (f === "name" && !v)) return render();
+    if (c[f] !== v) {
+      c[f] = v;
+      // 화면 전체를 다시 그리면 다음 입력칸 포커스가 사라지므로 저장 + 왼쪽 목록만 갱신
+      U.updatedAt = new Date().toISOString(); ls.set("spm_user", U); scheduleSync();
+      const side = document.querySelector("aside.side"); if (side) side.innerHTML = renderSide();
+    }
+    return;
+  }
   const t = e.target, a = t.dataset.act;
   if (a === "selAll") { visibleKeys.forEach((k) => (t.checked ? selected.add(k) : selected.delete(k))); return render(); }
   if (a === "bulkMove") {
@@ -640,6 +752,13 @@ document.addEventListener("dragstart", (e) => {
 });
 document.addEventListener("dragend", () => { dragK = null; dragF = null; clearDnD(); });
 document.addEventListener("dragover", (e) => {
+  const co = e.target.closest?.("[data-codrop]");
+  if (co && dragK) {
+    e.preventDefault(); e.dataTransfer.dropEffect = "move";
+    document.querySelectorAll(".drop").forEach((el) => el !== co && el.classList.remove("drop"));
+    co.classList.add("drop");
+    return;
+  }
   const t = e.target.closest?.("[data-drop]");
   if (!t) return;
   if (dragF) {
@@ -658,10 +777,19 @@ document.addEventListener("dragover", (e) => {
   t.classList.add("drop");
 });
 document.addEventListener("dragleave", (e) => {
-  const t = e.target.closest?.("[data-drop]");
+  const t = e.target.closest?.("[data-drop],[data-codrop]");
   if (t && !t.contains(e.relatedTarget)) t.classList.remove("drop", "ins-before", "ins-after");
 });
 document.addEventListener("drop", (e) => {
+  const co = e.target.closest?.("[data-codrop]");
+  if (co && dragK) {
+    e.preventDefault();
+    const keys = selected.has(dragK) ? [...selected] : [dragK];
+    linkTo(keys, co.dataset.codrop);
+    if (selected.has(dragK)) selected.clear();
+    dragK = null; clearDnD();
+    return changed();
+  }
   const t = e.target.closest?.("[data-drop]");
   if (!t) return;
   const fid = t.dataset.drop;
@@ -678,7 +806,8 @@ document.addEventListener("drop", (e) => {
   }
   if (!dragK) return;
   e.preventDefault();
-  const keys = selected.has(dragK) ? [...selected] : [dragK];
+  // 폴더는 탭별이라, 지금 탭의 공고만 옮김 (기업 화면에서 다른 탭 공고를 끌어온 경우 제외)
+  const keys = (selected.has(dragK) ? [...selected] : [dragK]).filter((k) => k.startsWith(view.tab + ":"));
   keys.forEach((k) => { if (fid) U.assign[k] = fid; else delete U.assign[k]; });
   if (selected.has(dragK)) selected.clear();
   dragK = null;
