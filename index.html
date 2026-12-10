@@ -49,7 +49,8 @@
   nav .cnt{font-size:12px;background:var(--bg);border-radius:10px;padding:1px 7px;margin-left:4px}
   main{max-width:1200px;margin:0 auto;padding:16px}
   .layout{display:grid;grid-template-columns:210px 1fr;gap:16px;align-items:start}
-  aside.side{position:sticky;top:110px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:2px;max-height:calc(100vh - 130px);overflow:auto}
+  aside.side{position:sticky;top:110px;display:flex;flex-direction:column;gap:12px;max-height:calc(100vh - 130px);overflow:auto}
+  .sbox{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:2px}
   .side .sh{font-size:12px;color:var(--sub);padding:4px 8px 6px;font-weight:600}
   .side .fd{border:none;justify-content:space-between;text-align:left;width:100%;padding:8px 10px;border-radius:7px;border:1px dashed transparent}
   .side .fd:hover{background:var(--hover)}
@@ -59,7 +60,8 @@
   .side .fd.drop{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
   .side .hint{font-size:11.5px;color:var(--sub);padding:8px 8px 2px;line-height:1.4}
   .item[draggable=true]{cursor:grab}
-  .coSh{margin-top:14px;border-top:1px solid var(--line);padding-top:12px !important}
+  .item.cursor{outline:2px solid var(--accent);outline-offset:1px}
+  .kbd{font-size:12px;color:var(--sub);border:1px solid var(--line);border-radius:6px;padding:3px 7px;cursor:help;white-space:nowrap}
   .coIco{margin-right:6px;font-size:14px}
   .b.coB{background:var(--green-soft);color:var(--green);display:inline-flex;align-items:center;gap:3px}
   .b.coB .emo{font-size:11px}
@@ -121,7 +123,8 @@
   .themeBtn{padding:6px 10px}
   @media (max-width:760px){
     .layout{grid-template-columns:1fr}
-    aside.side{position:static;flex-direction:row;flex-wrap:wrap;max-height:none}
+    aside.side{position:static;max-height:none}
+    .sbox{flex-direction:row;flex-wrap:wrap}
     .side .sh,.side .hint{display:none}
     .side .fd{width:auto}
   }
@@ -244,7 +247,7 @@ const view = ls.get("spm_view", null) || {
 let U = ls.get("spm_user", null) || { folders: { ripc: [], export: [], bizinfo: [] }, assign: {}, marks: {}, updatedAt: "" };
 let editingNote = null; // "tab:id"
 let selected = new Set(); // 다중 선택 (화면용, 저장 안 함)
-let visibleKeys = [], lastSel = null, closedKeys = [], renamingF = null;
+let visibleKeys = [], lastSel = null, closedKeys = [], renamingF = null, cursorK = null;
 
 const key = (tab, id) => `${tab}:${id}`;
 const folderOf = (tab, it) => U.assign[key(tab, it.id)] || "";
@@ -297,7 +300,7 @@ function card(tab, it, inFolderView) {
     ? `<div class="noteEdit"><textarea data-note="${esc(k)}" placeholder="해당 안 되는 이유 (예: 업력 7년 초과, 지역 불일치)">${esc(mk?.note || "")}</textarea>
         <div style="display:flex;flex-direction:column;gap:4px"><button class="primary" data-act="noteSave" data-k="${esc(k)}">저장</button><button data-act="noteCancel">취소</button></div></div>`
     : mk ? `<div class="note" data-act="noteEdit" data-k="${esc(k)}" title="클릭해서 메모 수정">해당없음${mk.note ? ": " + esc(mk.note) : ""}${mk.at ? ` <span style="opacity:.6">(${esc(mk.at)})</span>` : ""}</div>` : "";
-  return `<div class="item ${mk ? "na" : ""} ${selected.has(k) ? "sel-on" : ""}" draggable="true" data-drag="${esc(k)}">
+  return `<div class="item ${mk ? "na" : ""} ${selected.has(k) ? "sel-on" : ""} ${cursorK === k ? "cursor" : ""}" draggable="true" data-drag="${esc(k)}">
     <input type="checkbox" class="sel" data-sel="${esc(k)}" ${selected.has(k) ? "checked" : ""} title="선택 (Shift+클릭: 범위 선택)">
     ${ddayBox(it)}
     <div class="body">
@@ -370,6 +373,7 @@ function renderTab() {
     <input type="search" placeholder="제목, 사업형태, 기관 검색" value="${esc(view.q)}" data-act="q">
     <label class="tg"><input type="checkbox" ${view.activeOnly ? "checked" : ""} data-act="activeOnly">진행중만</label>
     <label class="tg"><input type="checkbox" ${view.hideNa ? "checked" : ""} data-act="hideNa">해당없음 숨기기</label>
+    <span class="kbd" title="↑↓ 공고 이동 · Shift+↑↓ 이어서 선택 · Space 선택 · Enter 열기 · Esc 선택 해제">⌨ 단축키</span>
   </div>
   <div class="list">${list.map((it) => card(tab, it, !!curF)).join("") || `<div class="empty">${curF ? "이 폴더에 공고가 없어." : "표시할 공고가 없어."}</div>`}</div>
   <p class="upd" style="margin-top:16px">원문: ${Object.entries(SOURCES[tab].homes || { [SOURCES[tab].site]: SOURCES[tab].home }).map(([s, u]) => `<a href="${u}" target="_blank" rel="noopener">${favicon(s)}${SITES[s].name}</a>`).join(" · ")}</p>`;
@@ -402,15 +406,13 @@ function renderSide() {
   const fd = (fid, label, f) => f && renamingF === fid
     ? `<div class="fd on renaming"><span><i class="iconBtn">${ico(f)}</i><input class="renIn" data-renf="${esc(fid)}" value="${esc(f.name)}" maxlength="40"></span></div>`
     : `<button class="fd ${cur === fid ? "on" : ""}" data-act="openF" data-f="${esc(fid)}" data-drop="${esc(fid)}" ${f ? `draggable="true" data-fdrag="${esc(fid)}"` : ""}><span>${f ? `<i class="iconBtn" data-act="pickIcon" data-f="${esc(fid)}" title="아이콘 바꾸기">${ico(f)}</i>` : ""}${label}</span><small>${countIn(fid)}</small></button>`;
-  return `<div class="sh">폴더</div>
+  return `<div class="sbox"><div class="sh" title="공고를 끌어다 놓으면 폴더로 이동 · 폴더끼리 끌어서 순서 변경 · 두 번 클릭하면 이름 변경">폴더</div>
     ${fd("", "미분류")}
     ${folders.map((f) => fd(f.id, esc(f.name), f)).join("")}
-    <button class="fd add" data-act="addF">+ 폴더</button>
-    <div class="hint">공고를 끌어다 폴더에 놓으면 이동돼. 미분류에 놓으면 폴더에서 빠져.<br>폴더끼리 끌어서 순서를 바꾸고, 두 번 클릭하면 이름을 바꿀 수 있어.</div>
-    <div class="sh coSh">기업</div>
+    <button class="fd add" data-act="addF">+ 폴더</button></div>
+    <div class="sbox"><div class="sh" title="공고를 끌어다 놓으면 그 기업에 연결 (공고는 목록에 그대로 남음)">기업</div>
     ${(U.companies || []).map((c) => `<button class="fd co ${view.company === c.id ? "on" : ""}" data-act="openCo" data-co="${esc(c.id)}" data-codrop="${esc(c.id)}" title="${esc([c.region, c.interests].filter(Boolean).join(" · "))}"><span><i class="emo coIco">🏢</i>${esc(c.name)}</span><small>${coCount(c.id)}</small></button>`).join("")}
-    <button class="fd add" data-act="addCo">+ 기업</button>
-    <div class="hint">공고를 기업에 끌어다 놓으면 그 기업에 연결돼. 공고는 목록에 그대로 남아.</div>`;
+    <button class="fd add" data-act="addCo">+ 기업</button></div>`;
 }
 
 /* ───── 기업 연결 ───── */
@@ -465,6 +467,7 @@ function renderCompany() {
     <input type="search" placeholder="연결된 공고 검색" value="${esc(view.q)}" data-act="q">
     <label class="tg"><input type="checkbox" ${view.activeOnly ? "checked" : ""} data-act="activeOnly">진행중만</label>
     <label class="tg"><input type="checkbox" ${view.hideNa ? "checked" : ""} data-act="hideNa">해당없음 숨기기</label>
+    <span class="kbd" title="↑↓ 공고 이동 · Shift+↑↓ 이어서 선택 · Space 선택 · Enter 열기 · Del 이 기업과 연결 해제 · Esc 선택 해제">⌨ 단축키</span>
   </div>
   <section class="coList">${secs || `<div class="empty">연결된 공고가 없어.<br><small>공고를 왼쪽 "${esc(c.name)}"에 끌어다 놓으면 여기에 모여.</small></div>`}</section>`;
 }
@@ -538,7 +541,7 @@ document.addEventListener("click", (e) => {
   const t = e.target.closest("[data-tab],[data-act]");
   if (!t || t.tagName === "SELECT" || t.tagName === "INPUT" || t.tagName === "TEXTAREA") return;
   const tab = view.tab, a = t.dataset.act;
-  if (t.dataset.tab) { view.tab = t.dataset.tab; view.company = null; editingNote = null; selected.clear(); return render(); }
+  if (t.dataset.tab) { cursorK = null; view.tab = t.dataset.tab; view.company = null; editingNote = null; selected.clear(); return render(); }
   if (a === "addCo") {
     const name = (prompt("기업 이름") || "").trim();
     if (!name) return;
@@ -722,6 +725,57 @@ document.addEventListener("mousedown", (e) => { if (!e.target.closest(".picker, 
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") closePicker(); });
 addEventListener("scroll", (e) => { const p = document.querySelector(".picker"); if (p && !p.contains(e.target)) closePicker(); }, true);
 addEventListener("resize", closePicker);
+
+/* ───── 키보드 단축키 ───── */
+function moveCursor(k, scroll = true) {
+  cursorK = k;
+  document.querySelectorAll(".item.cursor").forEach((el) => el.classList.remove("cursor"));
+  const el = k && document.querySelector(`.item[data-drag="${CSS.escape(k)}"]`);
+  if (el) { el.classList.add("cursor"); if (scroll) el.scrollIntoView({ block: "nearest" }); }
+}
+document.addEventListener("keydown", (e) => {
+  const tg = e.target;
+  if (tg.closest?.("input,textarea,select,[contenteditable],dialog") || document.querySelector("dialog[open], .picker")) return;
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const keys = visibleKeys, i = keys.indexOf(cursorK);
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    if (!keys.length) return;
+    e.preventDefault();
+    const j = i < 0 ? 0 : Math.max(0, Math.min(keys.length - 1, i + (e.key === "ArrowDown" ? 1 : -1)));
+    if (e.shiftKey) {
+      if (cursorK) selected.add(cursorK);
+      selected.add(keys[j]); lastSel = keys[j];
+      cursorK = keys[j]; render(); moveCursor(keys[j]);
+    } else moveCursor(keys[j]);
+    return;
+  }
+  if (e.key === " " && cursorK && keys.includes(cursorK)) {
+    e.preventDefault();
+    selected.has(cursorK) ? selected.delete(cursorK) : selected.add(cursorK);
+    lastSel = cursorK; render(); moveCursor(cursorK, false);
+    return;
+  }
+  if (e.key === "Enter" && cursorK) {
+    const a = document.querySelector(`.item[data-drag="${CSS.escape(cursorK)}"] a.t`);
+    if (a) { e.preventDefault(); window.open(a.href, "_blank", "noopener"); }
+    return;
+  }
+  if (e.key === "Delete" && view.company) {
+    const ks = selected.size ? [...selected] : cursorK ? [cursorK] : [];
+    if (!ks.length) return;
+    e.preventDefault();
+    const rest = keys.filter((k) => !ks.includes(k)), next = rest[Math.min(Math.max(0, i), rest.length - 1)] || null;
+    ks.forEach((k) => unlink(k, view.company));
+    selected.clear(); cursorK = next;
+    return changed();
+  }
+  if (e.key === "Escape") { if (selected.size) { selected.clear(); render(); } else moveCursor(null); }
+});
+// 카드를 클릭하면 그 카드로 커서 이동
+document.addEventListener("mousedown", (e) => {
+  const it = e.target.closest?.(".item");
+  if (it && !e.target.closest("a,button,select,input,textarea")) moveCursor(it.dataset.drag, false);
+});
 
 /* ───── 드래그해서 폴더로 이동 ───── */
 let dragK = null, dragF = null;
