@@ -687,10 +687,19 @@
   "mssmiv:MS_957": "fmxgty1bz",
   "mssmiv:MS_985": "fmxgty1bz",
   "bizinfo:PBLN_000000000127906": "fmxgugame",
-  "bizinfo:KS_179929": "fmxgugame"
+  "bizinfo:KS_179929": "fmxgugame",
+  "bizinfo:PBLN_000000000128291": "fmxgugame",
+  "bizinfo:PBLN_000000000127866": "fmxgugame",
+  "bizinfo:PBLN_000000000127546": "fmxgugame",
+  "bizinfo:PBLN_000000000126741": "fmxgugame",
+  "bizinfo:KS_179943": "fmxgugame",
+  "bizinfo:KS_179916": "fmxgugame",
+  "bizinfo:KS_179923": "fmxgugame",
+  "bizinfo:KS_179878": "fmxgugame",
+  "bizinfo:KS_179863": "fmxgugame"
  },
  "marks": {},
- "updatedAt": "2026-12-10T00:54:12.621Z",
+ "updatedAt": "2026-12-10T00:54:31.124Z",
  "keywords": {
   "bizinfo": [
    "창업성장기술개발",
