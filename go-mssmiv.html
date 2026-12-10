@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>혁신바우처 공고로 이동 중...</title>
+<style>body{font-family:system-ui,sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;margin:0;color:#5d6470}</style>
+</head>
+<body>
+<p id="msg">혁신바우처 공고로 이동 중...</p>
+<!-- 혁신바우처 목록의 goDetail(번호)와 같은 방식으로 상세 페이지를 POST로 엶 -->
+<form id="f" method="post" action="https://www.mssmiv.com/portal/board/BoardView">
+  <input type="hidden" name="activeMenuCd" value="EZ009001000">
+  <input type="hidden" name="pageNo" value="1">
+  <input type="hidden" name="bbs_id" value="1">
+  <input type="hidden" name="ntt_id" id="ntt">
+</form>
+<script>
+  const ntt = new URLSearchParams(location.search).get("ntt") || "";
+  if (/^\d+$/.test(ntt)) {
+    document.getElementById("ntt").value = ntt;
+    document.getElementById("f").submit();
+  } else {
+    document.getElementById("msg").textContent = "공고 번호가 없어서 이동할 수 없어.";
+  }
+</script>
+</body>
+</html>

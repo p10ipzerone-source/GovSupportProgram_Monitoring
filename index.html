@@ -265,6 +265,11 @@ function badges(tab, it) {
   return [...(it.keywords || []).map((k) => B("type", k)), B("", it.type), B("", it.org)];
 }
 
+// 혁신바우처: 상세 주소(GET)가 안 열리는 경우 POST 도우미 페이지로 연결
+function linkOf(tab, it) {
+  if (tab === "mssmiv" && it.ntt && DATA.sources.mssmiv?.meta?.get_ok === false) return `go-mssmiv.html?ntt=${it.ntt}`;
+  return it.link;
+}
 function card(tab, it, inFolderView) {
   const k = key(tab, it.id), mk = markOf(tab, it), fid = folderOf(tab, it);
   const folders = U.folders[tab] || [];
@@ -277,7 +282,7 @@ function card(tab, it, inFolderView) {
     <input type="checkbox" class="sel" data-sel="${esc(k)}" ${selected.has(k) ? "checked" : ""} title="선택 (Shift+클릭: 범위 선택)">
     ${ddayBox(it)}
     <div class="body">
-      ${it.links && Object.keys(it.links).length === 1 ? `<span class="srcIco" title="${esc(SITES[Object.keys(it.links)[0]].name)}">${favicon(Object.keys(it.links)[0])}</span>` : ""}<a class="t" href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+      ${it.links && Object.keys(it.links).length === 1 ? `<span class="srcIco" title="${esc(SITES[Object.keys(it.links)[0]].name)}">${favicon(Object.keys(it.links)[0])}</span>` : ""}<a class="t" href="${esc(linkOf(tab, it))}" target="_blank" rel="noopener">${esc(it.title)}</a>
       ${it.links && Object.keys(it.links).length > 1 ? `<div class="srcBtns">${Object.entries(it.links).map(([s, u]) => `<a class="srcBtn" href="${esc(u)}" target="_blank" rel="noopener">${favicon(s)}${esc(SITES[s].name)}에서 열기</a>`).join("")}</div>` : ""}
       <div class="meta">${isNew(it) ? '<span class="b new">NEW</span>' : ""}${!inFolderView && fobj ? `<span class="b folder"><span class="emo">${esc(ico(fobj))}</span>${esc(fobj.name)}</span>` : ""}${badges(tab, it).join("")}
         ${it.period ? `<span>${esc(it.period)}</span>` : it.date ? `<span>등록 ${esc(it.date)}</span>` : ""}</div>

@@ -137,7 +137,7 @@ def parse_tables(soup, base):
                 continue
             item = {}
             for i, td in enumerate(tds):
-                k = keys[i] if i < len(keys) else f"col{i}"
+                k = keys[i] if i < len(keys) else (norm_header(td.get("data-label")) if td.get("data-label") else f"col{i}")
                 v = clean(td.get_text(" "))
                 item[k] = f"{item[k]} / {v}" if item.get(k) and v else (item.get(k) or v)
             a = tr.find("a")
@@ -598,6 +598,33 @@ def mss_wait_queue(sess, max_wait=240):
     return False
 
 
+MSS_BASE = "https://www.mssmiv.com"
+MSS_VIEW = MSS_BASE + "/portal/board/BoardView?bbs_id=1&ntt_id={id}"
+
+
+def mss_rows(html, seen, out):
+    soup = BeautifulSoup(html, "html.parser")
+    for x in parse_tables(soup, MSS_LIST):
+        t = x.get("title")
+        m = re.search(r"goDetail\(\s*'?(\d+)", x.get("_js") or "")
+        if not t or not m or m.group(1) in seen:
+            continue
+        nid = m.group(1)
+        seen.add(nid)
+        period = x.get("period", "")
+        out.append({
+            "id": "MS_" + nid,
+            "ntt": nid,
+            "title": t,
+            "type": x.get("type", ""),
+            "date": (dates_in(x.get("date", "")) or [""])[0],
+            "period": period,
+            "deadline": deadline_of(period) if period else None,
+            "notice": not (x.get("no") or "").strip().isdigit(),
+            "link": MSS_VIEW.format(id=nid),
+        })
+
+
 def scrape_mssmiv():
     out = {"items": [], "meta": {}}
     sess = requests.Session()
@@ -612,26 +639,32 @@ def scrape_mssmiv():
         if mss_is_queue(html):
             raise RuntimeError("입장 후에도 대기열 화면 (debug/mssmiv_list.html)")
     save_debug("mssmiv_list", html)
-    soup = BeautifulSoup(html, "html.parser")
-    seen = set()
-    for x in parse_tables(soup, MSS_LIST):
-        t = x.get("title")
-        if not t or t in seen:
-            continue
-        seen.add(t)
-        m = re.search(r"\(\s*'?(\d+)", x.get("_js") or "")
-        period = x.get("period", "")
-        out["items"].append({
-            "id": "MS_" + (m.group(1) if m else (x.get("no") or t)),
-            "title": t,
-            "type": x.get("type", ""),
-            "date": (dates_in(x.get("date", "")) or [""])[0],
-            "period": period,
-            "deadline": deadline_of(period) if period else None,
-            "notice": not (x.get("no") or "").isdigit(),
-            "link": x["_link"] or MSS_LIST,
-            "js": x.get("_js"),
-        })
+    seen, items = set(), []
+    mss_rows(html, seen, items)
+    # 2~3페이지: 사이트와 같은 방식(POST 폼)으로 요청
+    for page in (2, 3):
+        try:
+            r = sess.post(MSS_BASE + "/portal/board/BoardList", timeout=30, headers={"Referer": MSS_LIST},
+                          data={"activeMenuCd": "EZ009001000", "pageNo": page, "bbs_id": "1", "ntt_id": "",
+                                "suprtBusiMstSeq": "", "search_text": "", "start_date": "", "end_date": ""})
+            before = len(items)
+            mss_rows(r.text, seen, items)
+            if len(items) == before:
+                break
+        except Exception:
+            break
+    # 상세 주소(GET)가 바로 열리는지 확인. 안 되면 화면에서 POST 도우미 페이지로 연결
+    get_ok = False
+    sample = next((i for i in items if not i["notice"]), items[0] if items else None)
+    if sample:
+        try:
+            v = sess.get(sample["link"], timeout=30, headers={"Referer": MSS_LIST})
+            save_debug("mssmiv_view_get", v.text)
+            get_ok = v.ok and not mss_is_queue(v.text) and title_key(sample["title"])[:12] in title_key(BeautifulSoup(v.text, "html.parser").get_text(" "))
+        except Exception:
+            pass
+    out["meta"]["get_ok"] = get_ok
+    out["items"] = items
     return out
 
 
