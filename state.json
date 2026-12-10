@@ -763,10 +763,11 @@
   "bizinfo:KS_179935": "fmxgugame",
   "bizinfo:PBLN_000000000128137": "fmxgugame",
   "bizinfo:PBLN_000000000127669": "fmxgugame",
-  "bizinfo:PBLN_000000000124915": "fmxgugame"
+  "bizinfo:PBLN_000000000124915": "fmxgugame",
+  "bizinfo:PBLN_000000000123753": "fmxgugame"
  },
  "marks": {},
- "updatedAt": "2026-12-10T01:13:03.039Z",
+ "updatedAt": "2026-12-10T01:13:07.052Z",
  "keywords": {
   "bizinfo": [
    "창업성장기술개발",
