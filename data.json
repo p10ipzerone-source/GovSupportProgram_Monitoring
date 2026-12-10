@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:51+09:00",
+ "updated": "2026-12-11T00:16+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -7838,6 +7838,18 @@
      "first_seen": "2026-11-26"
     },
     {
+     "id": "13224",
+     "title": "2026년 중기부 수출바우처사업 정산 일정 변경 공지(참여기업, 수행기관 필독)",
+     "type": "",
+     "date": "2026-12-10",
+     "period": "",
+     "deadline": null,
+     "notice": false,
+     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13224",
+     "js": "goDetail(13224)",
+     "first_seen": "2026-12-11"
+    },
+    {
      "id": "13218",
      "title": "2026년 디자인개발 분야 검수평가 자료 제출 웹하드 이용 종료 안내(수정)",
      "type": "",
@@ -8064,18 +8076,6 @@
      "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12582",
      "js": "goDetail(12582)",
      "first_seen": "2026-11-26"
-    },
-    {
-     "id": "12555",
-     "title": "2026 산업통상부 수출지원기반활용사업(산업 글로벌 진출역량 강화 사업_긴급지원바우처4차) 참여기업 모집안내",
-     "type": "",
-     "date": "2026-07-08",
-     "period": "",
-     "deadline": null,
-     "notice": false,
-     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12555",
-     "js": "goDetail(12555)",
-     "first_seen": "2026-11-26"
     }
    ],
    "meta": {},
@@ -8111,6 +8111,48 @@
       "KS_176076"
      ],
      "first_seen": "2026-11-26"
+    },
+    {
+     "id": "PBLN_000000000128340",
+     "title": "[강원] 2027년 석탄산업전환지역 창업활성화 지원사업 모집 공고",
+     "type": "창업",
+     "org": "강원특별자치도 / 강원특별자치도경제진흥원",
+     "period": "2026-12-10 ~ 2027-01-08",
+     "start": "2026-12-10",
+     "deadline": "2027-01-08",
+     "date": "2026-12-10",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128340",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128340"
+     },
+     "first_seen": "2026-12-11"
+    },
+    {
+     "id": "PBLN_000000000128336",
+     "title": "2027년 희망리턴패키지 재기사업화(재창업) 홈플러스 피해 소상공인 지원 모집 공고",
+     "type": "창업",
+     "org": "중소벤처기업부 / 소상공인시장진흥공단",
+     "period": "2026-12-09 ~ 2026-12-23",
+     "start": "2026-12-09",
+     "deadline": "2026-12-23",
+     "date": "2026-12-10",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336"
+     },
+     "first_seen": "2026-12-11"
     },
     {
      "id": "PBLN_000000000128304",
@@ -8514,32 +8556,6 @@
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127965"
      },
-     "first_seen": "2026-12-10"
-    },
-    {
-     "id": "PBLN_000000000127906",
-     "title": "2027년 농촌창업 경진대회 참여자 모집 공고",
-     "type": "창업",
-     "org": "농림축산식품부 / 한국농어촌공사",
-     "period": "2026-11-13 ~ 2026-12-10",
-     "start": "2026-11-13",
-     "deadline": "2026-12-10",
-     "date": "2026-11-13",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127906",
-     "sites": [
-      "bizinfo",
-      "kstartup"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127906",
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179829"
-     },
-     "alt_ids": [
-      "KS_179829"
-     ],
      "first_seen": "2026-12-10"
     },
     {
@@ -9043,27 +9059,6 @@
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120234"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
-     "id": "PBLN_000000000119999",
-     "title": "2026년 인천창조경제혁신센터 창업-BuS 프로그램 참여기업 모집 공고",
-     "type": "창업",
-     "org": "인천광역시 / 인천창조경제혁신센터",
-     "period": "상시 접수",
-     "start": null,
-     "deadline": null,
-     "date": "2026-03-26",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119999",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119999"
      },
      "first_seen": "2026-12-10"
     },
@@ -9610,27 +9605,6 @@
      ],
      "links": {
       "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179943"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
-     "id": "KS_179929",
-     "title": "모두의 창업 프로젝트 IR 고도화 패키지 재도전자 모집",
-     "type": "교육 / 사업화",
-     "org": "모두의 창업 프로젝트 IR 고도화 패키지 재도전자 모집",
-     "period": "2026-12-01 ~ 2026-12-10",
-     "start": "2026-12-01",
-     "deadline": "2026-12-10",
-     "date": "2026-12-02",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179929",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179929"
      },
      "first_seen": "2026-12-10"
     },
@@ -10192,11 +10166,11 @@
      "창업",
      "바우처"
     ],
-    "kstartup_total": 107,
-    "merged": 3,
+    "kstartup_total": 102,
+    "merged": 2,
     "counts": {
      "bizinfo": 58,
-     "kstartup": 44
+     "kstartup": 42
     }
    },
    "baseline": "2026-11-26"
