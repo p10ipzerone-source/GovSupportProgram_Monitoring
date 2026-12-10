@@ -390,6 +390,27 @@ function renderSide() {
     <div class="hint">공고를 끌어다 폴더에 놓으면 이동돼. 미분류에 놓으면 폴더에서 빠져.<br>폴더끼리 끌어서 순서를 바꾸고, 두 번 클릭하면 이름을 바꿀 수 있어.</div>`;
 }
 
+// 검색 입력 중에는 입력칸은 그대로 두고 목록 부분만 바꿈 (한글 조합이 끊기지 않게)
+function renderListOnly() {
+  if (!DATA) return;
+  const tmp = document.createElement("div");
+  tmp.innerHTML = renderTab();
+  const swap = (sel) => {
+    const cur = document.querySelector("section " + sel), nxt = tmp.querySelector(sel);
+    if (cur && nxt) cur.replaceWith(nxt);
+    else if (cur && !nxt) cur.remove();
+    else if (!cur && nxt) return false;
+    return true;
+  };
+  swap(".list");
+  const sa = document.querySelector('[data-act="selAll"]'), saN = tmp.querySelector('[data-act="selAll"]');
+  if (sa && saN) sa.checked = saN.checked;
+  const sc = document.querySelector("section .selClosed"), scN = tmp.querySelector(".selClosed");
+  if (sc && scN) sc.replaceWith(scN);
+  else if (sc && !scN) sc.remove();
+  else if (!sc && scN) document.querySelector('[data-act="selAll"]')?.closest("label")?.after(scN);
+}
+
 function render() {
   if (!DATA) return;
   ls.set("spm_view", view);
@@ -534,7 +555,7 @@ function startRename(fid) {
 }
 document.addEventListener("focusout", (e) => { if (e.target.dataset?.renf) finishRename(e.target, true); });
 document.addEventListener("input", (e) => {
-  if (e.target.dataset.act === "q") { view.q = e.target.value; render(); }
+  if (e.target.dataset.act === "q") { view.q = e.target.value; ls.set("spm_view", view); renderListOnly(); }
 });
 document.addEventListener("keydown", (e) => {
   if (e.target.dataset?.renf) {
