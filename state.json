@@ -34,7 +34,8 @@
   "mssmiv": [
    {
     "id": "fmxgty1bz",
-    "name": "처리 / 확인완료"
+    "name": "처리 / 확인완료",
+    "icon": "🗑️"
    }
   ]
  },
@@ -669,7 +670,7 @@
   "ripc:2026-4172": "fmwx5pdfi"
  },
  "marks": {},
- "updatedAt": "2026-12-10T00:39:42.911Z",
+ "updatedAt": "2026-12-10T00:39:47.179Z",
  "keywords": {
   "bizinfo": [
    "창업성장기술개발",
