@@ -29,6 +29,10 @@
     "id": "fmwx3duc8",
     "name": "TIPS",
     "icon": "🔴"
+   },
+   {
+    "id": "fmxgugame",
+    "name": "해당없음 / 관심없음"
    }
   ],
   "mssmiv": [
@@ -683,7 +687,7 @@
   "mssmiv:MS_985": "fmxgty1bz"
  },
  "marks": {},
- "updatedAt": "2026-12-10T00:41:16.613Z",
+ "updatedAt": "2026-12-10T00:53:54.758Z",
  "keywords": {
   "bizinfo": [
    "창업성장기술개발",
