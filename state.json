@@ -803,10 +803,11 @@
   "bizinfo:PBLN_000000000120946": "fmxgugame",
   "bizinfo:PBLN_000000000120509": "fmxgugame",
   "bizinfo:PBLN_000000000120418": "fmxgugame",
-  "bizinfo:PBLN_000000000120234": "fmxgugame"
+  "bizinfo:PBLN_000000000120234": "fmxgugame",
+  "bizinfo:PBLN_000000000128336": "fmxgugame"
  },
  "marks": {},
- "updatedAt": "2026-12-10T01:29:31.694Z",
+ "updatedAt": "2026-12-11T00:16:44.118Z",
  "keywords": {
   "bizinfo": [
    "창업성장기술개발",
