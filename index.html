@@ -61,7 +61,17 @@
   .side .hint{font-size:11.5px;color:var(--sub);padding:8px 8px 2px;line-height:1.4}
   .item[draggable=true]{cursor:grab}
   .item.cursor{outline:2px solid var(--accent);outline-offset:1px}
-  .kbd{font-size:12px;color:var(--sub);border:1px solid var(--line);border-radius:6px;padding:3px 7px;cursor:help;white-space:nowrap}
+  .kbd{font-size:12px;color:var(--sub);border:1px solid var(--line);border-radius:6px;padding:3px 8px;white-space:nowrap;background:var(--card)}
+  .kbd:hover{border-color:var(--accent);color:var(--accent)}
+  .kbd small{opacity:.6;margin-left:3px}
+  .helpPop{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}
+  .helpBox{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:16px 18px;width:min(420px,92vw)}
+  .helpHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:15px}
+  .helpBox table{width:100%;border-collapse:collapse;font-size:13.5px}
+  .helpBox td{padding:6px 4px;border-top:1px solid var(--line)}
+  .helpBox td:first-child{white-space:nowrap;padding-right:14px}
+  .helpBox kbd{font:inherit;font-size:12px;background:var(--bg);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px}
+  .helpFoot{font-size:12px;color:var(--sub);margin-top:10px}
   .coIco{margin-right:6px;font-size:14px}
   .b.coB{background:var(--green-soft);color:var(--green);display:inline-flex;align-items:center;gap:3px}
   .b.coB .emo{font-size:11px}
@@ -373,7 +383,7 @@ function renderTab() {
     <input type="search" placeholder="제목, 사업형태, 기관 검색" value="${esc(view.q)}" data-act="q">
     <label class="tg"><input type="checkbox" ${view.activeOnly ? "checked" : ""} data-act="activeOnly">진행중만</label>
     <label class="tg"><input type="checkbox" ${view.hideNa ? "checked" : ""} data-act="hideNa">해당없음 숨기기</label>
-    <span class="kbd" title="↑↓ 공고 이동 · Shift+↑↓ 이어서 선택 · Space 선택 · Enter 열기 · Esc 선택 해제">⌨ 단축키</span>
+    <button class="kbd" data-act="help">⌨ 단축키 <small>Shift+?</small></button>
   </div>
   <div class="list">${list.map((it) => card(tab, it, !!curF)).join("") || `<div class="empty">${curF ? "이 폴더에 공고가 없어." : "표시할 공고가 없어."}</div>`}</div>
   <p class="upd" style="margin-top:16px">원문: ${Object.entries(SOURCES[tab].homes || { [SOURCES[tab].site]: SOURCES[tab].home }).map(([s, u]) => `<a href="${u}" target="_blank" rel="noopener">${favicon(s)}${SITES[s].name}</a>`).join(" · ")}</p>`;
@@ -467,7 +477,7 @@ function renderCompany() {
     <input type="search" placeholder="연결된 공고 검색" value="${esc(view.q)}" data-act="q">
     <label class="tg"><input type="checkbox" ${view.activeOnly ? "checked" : ""} data-act="activeOnly">진행중만</label>
     <label class="tg"><input type="checkbox" ${view.hideNa ? "checked" : ""} data-act="hideNa">해당없음 숨기기</label>
-    <span class="kbd" title="↑↓ 공고 이동 · Shift+↑↓ 이어서 선택 · Space 선택 · Enter 열기 · Del 이 기업과 연결 해제 · Esc 선택 해제">⌨ 단축키</span>
+    <button class="kbd" data-act="help">⌨ 단축키 <small>Shift+?</small></button>
   </div>
   <section class="coList">${secs || `<div class="empty">연결된 공고가 없어.<br><small>공고를 왼쪽 "${esc(c.name)}"에 끌어다 놓으면 여기에 모여.</small></div>`}</section>`;
 }
@@ -562,6 +572,7 @@ document.addEventListener("click", (e) => {
   }
   if (a === "unlink") { unlink(t.dataset.k, t.dataset.co); return changed(); }
   if (a === "selClear") { selected.clear(); return render(); }
+  if (a === "help") return toggleHelp();
   if (a === "selClosed") {
     const ks = closedKeys.slice();
     view.activeOnly = false; // 마감 공고가 화면에 보여야 끌어서 옮길 수 있음
@@ -727,6 +738,27 @@ addEventListener("scroll", (e) => { const p = document.querySelector(".picker");
 addEventListener("resize", closePicker);
 
 /* ───── 키보드 단축키 ───── */
+const HELP = [
+  ["↑ / ↓", "공고 사이 이동"],
+  ["Shift + ↑ / ↓", "이동하면서 이어서 선택"],
+  ["Space", "커서가 있는 공고 선택 / 해제"],
+  ["Enter", "공고 링크를 새 탭으로 열기"],
+  ["Ctrl + ← / →", "탭 이동"],
+  ["Del", "기업 화면에서 연결 해제"],
+  ["Esc", "선택 해제 (선택이 없으면 커서 해제)"],
+  ["Shift + ?", "이 도움말 열기 / 닫기"],
+];
+function toggleHelp(force) {
+  const cur = document.querySelector(".helpPop");
+  if (cur || force === false) { cur?.remove(); return; }
+  const el = document.createElement("div");
+  el.className = "helpPop";
+  el.innerHTML = `<div class="helpBox"><div class="helpHead"><b>⌨ 키보드 단축키</b><button class="ghost" data-help-close>✕</button></div>
+    <table>${HELP.map(([k, d]) => `<tr><td>${k.split(" ").map((x) => (/^[+/]$/.test(x) ? x : `<kbd>${x}</kbd>`)).join(" ")}</td><td>${d}</td></tr>`).join("")}</table>
+    <div class="helpFoot">검색칸이나 메모를 입력하는 중에는 단축키가 동작하지 않아.</div></div>`;
+  el.addEventListener("mousedown", (e) => { if (e.target === el || e.target.closest("[data-help-close]")) el.remove(); });
+  document.body.appendChild(el);
+}
 function moveCursor(k, scroll = true) {
   cursorK = k;
   document.querySelectorAll(".item.cursor").forEach((el) => el.classList.remove("cursor"));
@@ -736,6 +768,15 @@ function moveCursor(k, scroll = true) {
 document.addEventListener("keydown", (e) => {
   const tg = e.target;
   if (tg.closest?.("input,textarea,select,[contenteditable],dialog") || document.querySelector("dialog[open], .picker")) return;
+  if (e.key === "?" ) { e.preventDefault(); return toggleHelp(); }
+  if (document.querySelector(".helpPop")) { if (e.key === "Escape") toggleHelp(false); return; }
+  if ((e.ctrlKey || e.metaKey) && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+    e.preventDefault();
+    const tabs = Object.keys(SOURCES), i0 = tabs.indexOf(view.tab);
+    const nt = tabs[(i0 + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length];
+    document.querySelector(`[data-tab="${nt}"]`)?.click();
+    return;
+  }
   if (e.ctrlKey || e.metaKey || e.altKey) return;
   const keys = visibleKeys, i = keys.indexOf(cursorK);
   if (e.key === "ArrowDown" || e.key === "ArrowUp") {
