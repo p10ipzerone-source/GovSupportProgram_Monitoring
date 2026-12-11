@@ -26,7 +26,7 @@
 
 </style>
 
-<meta name="_csrf_parameter" content="_csrf" /><meta name="_csrf_header" content="X-CSRF-TOKEN" /><meta name="_csrf" content="c86d9140-e50d-4c9f-b5e9-119ebcf06985" />
+<meta name="_csrf_parameter" content="_csrf" /><meta name="_csrf_header" content="X-CSRF-TOKEN" /><meta name="_csrf" content="fe9f5fbb-9f67-42d0-b367-6b2f32fb90c3" />
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 <meta name="viewport" content="width=device-width, user-scalable=0, initial-scale=1, minimum-scale=1, maximum-scale=1" />
@@ -40,7 +40,8 @@
 <link href="/images/bizinfo/favicon/favicon.ico" rel="shortcut icon" type="image/ico" />
 
 <script type="text/javascript" src="/js/search/jquery-1.6.2.min.js" ></script>
-<script type="text/javascript" src="/js/search/beta.fix.js" ></script>
+<!-- 2026.12.03. 웹취약점 조치 주석처리 -->
+
 
 <script type="text/javascript" src="/js/search/ark_main.js" ></script>
 <link rel="stylesheet" href="/css/bizinfo/common.css" type="text/css"/>
@@ -455,7 +456,7 @@
 			async: false,
 			dataType: "json",
 			success : function( data ) {
-				window.open(url,popGubun, "");
+				window.open(url,popGubun, "noopener noreferrer");
 			}
 		}); 
 	}
@@ -630,7 +631,8 @@
 	
 	// 연계시스템(통합로그인에서 명칭 수정-최준영 주무관)
 	function fn_mssLogin(){
-		window.open("/see/cmmn/selectMss24LoginPopup.do", '중소벤처24 통합로그인', 'scrollbars=no, location=no, width=840, height=850');
+		var newWin = window.open("/see/cmmn/selectMss24LoginPopup.do", '중소벤처24 통합로그인', 'scrollbars=no, location=no, width=840, height=850, noopener, noreferrer');
+		if (newWin) newWin.opener = null;
 	}
 	
 	function fn_onePassManage(){
@@ -1510,7 +1512,7 @@
 		                        <td>중소벤처기업부</td>
 		                        <td>한국엔젤투자협회</td>
 		                        <td>2026-03-20</td>
-		                        <td>39464</td>
+		                        <td>39746</td>
 		                    </tr>
 		                
 		                
@@ -1536,6 +1538,7 @@
 
 
 
+
 <script type="text/javascript">
         $(document).ready(function () {
         	 /* 2022.05.06. 웹접근성 수정 */
@@ -1544,6 +1547,8 @@
         });
  </script>
 <!-- 파라미터 -->
+
+
 
 
 	
@@ -1805,9 +1810,9 @@
             <div class="footerCont">
                 <div class="footer_logo">
                     <ul>
-                        <li><a href="https://www.mss.go.kr/site/smba/main.do" target="_blank" title="중소벤처기업부 바로가기"><img style="margin-top:10px;width:200px;"  src="/images/bizinfo/common/footer_logo1.png" alt="중소벤처기업부"></a></li>
+                        <li><a href="https://www.mss.go.kr/site/smba/main.do" target="_blank" rel = "noopener noreferrer" title="중소벤처기업부 바로가기"><img style="margin-top:10px;width:200px;"  src="/images/bizinfo/common/footer_logo1.png" alt="중소벤처기업부"></a></li>
                         
-                        <li><a href="https://www.kosi.re.kr/main" target="_blank" title="중소벤처기업연구원 바로가기"><img style="margin-top:18px;" src="/images/bizinfo/common/footer_logo2.png" alt="KOSI 중소벤처기업연구원"></a></li>
+                        <li><a href="https://www.kosi.re.kr/main" target="_blank" rel = "noopener noreferrer" title="중소벤처기업연구원 바로가기"><img style="margin-top:18px;" src="/images/bizinfo/common/footer_logo2.png" alt="KOSI 중소벤처기업연구원"></a></li>
                     </ul>
                 </div>
 				<div class="footer_info">
@@ -1817,7 +1822,7 @@
 	
 				</div>
                 <div class="web_accessibility">
-                    <a href="#" id="WWCer" onclick="javascript:fn_openPopupDivFooter('WWCer'); return false;" target="_blank" title="국가 공인 인증기관 : 웹와치">
+                    <a href="#" id="WWCer" onclick="javascript:fn_openPopupDivFooter('WWCer'); return false;" target="_blank" rel = "noopener noreferrer" title="국가 공인 인증기관 : 웹와치">
                         <img src="/images/bizinfo/common/web_accessibility_1.png" alt="과학기술정보통신부 WA 웹접근성 품질인증 마크 웹와치 2025.05.19~2027.05.18" title="과학기술정보통신부 WA 웹접근성 품질인증 마크 웹와치 2026.05.19~2027.05.18"/>
                     </a>
                 
@@ -1870,7 +1875,7 @@
                                 <img src="/images/bizinfo/sub/app_QR.svg" class="app_QR" alt="기업마당 앱 앱스토어에서 다운로드할수있는 qr 코드 https://apps.apple.com/kr/app/기업마당/id640001911" width="120" height="120">
                               </div>
                               <div class="app_name">
-                                <a href="https://apps.apple.com/kr/app/기업마당/id640001911" title="App Store 앱 다운로드 페이지 새창열림" target="_blank">
+                                <a href="https://apps.apple.com/kr/app/기업마당/id640001911" title="App Store 앱 다운로드 페이지 새창열림" target="_blank" rel = "noopener noreferrer">
                                   <img src="/images/bizinfo/sub/appstore-badge.png" alt="App Store 에서 다운로드" border="0">
                                 </a>
                               </div>
@@ -1880,7 +1885,7 @@
                                     <img src="/images/bizinfo/sub/google_QR.svg" alt="기업마당 앱 구글 플레이스토어 에서 다운로드 할수있는 qr 코드 https://play.google.com/store/apps/details?id=kr.go.bizinfo.bizinfoapp" width="120" height="120">
                                 </div>
                                 <div class="app_name">
-                                    <a href="https://play.google.com/store/apps/details?id=kr.go.bizinfo.bizinfoapp" title="Google Play 앱 다운로드 페이지 새창열림" target="_blank">
+                                    <a href="https://play.google.com/store/apps/details?id=kr.go.bizinfo.bizinfoapp" title="Google Play 앱 다운로드 페이지 새창열림" target="_blank" rel = "noopener noreferrer">
                                       <img src="/images/bizinfo/sub/google-play-badge.png" alt="Google Play 에서 다운로드" border="0">
                                     </a>
                                 </div>

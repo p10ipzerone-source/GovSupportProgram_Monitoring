@@ -397,6 +397,7 @@ gtag('config', 'UA-71469923-1');
 	    if (endPoint && endPoint.trim() !== "") {
 			subUrl = "?endPoint=" + encodeURIComponent(endPoint);
 	    }
+	    console.log("anyidAdaptor.ssoLoginPageSub :: subUrl : " + subUrl);
 	    
 	    if (!acrValues && acrValues.trim() == "") {
 			acrValues = "3" 
@@ -410,6 +411,7 @@ gtag('config', 'UA-71469923-1');
 			}
 			subUrl = subUrl + "acrValues=" + acrValues;
 	    }
+	    console.log("anyidAdaptor.ssoLoginPageSub :: ssoLoginPageSub : baseUrl+subUrl : " + baseUrl + "/" + subUrl);
 	    
 	    window.location.replace(baseUrl+subUrl);
 	}
@@ -431,7 +433,9 @@ gtag('config', 'UA-71469923-1');
 	/**/
 	anyidAdaptor.ssoLoginPage = function(endPoint, acrValues){
 	    endPoint = typeof endPoint !== 'undefined' ? endPoint : "/web/main/index.do";
+	    console.log("anyidAdaptor.ssoLoginPage :: endPoint : " + endPoint);
 	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/auth";
+	    console.log("anyidAdaptor.ssoLoginPage :: baseUrl : " + baseUrl);
 	    anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
 	}
 	
@@ -784,6 +788,7 @@ function openChatbot() {
 	    if (endPoint && endPoint.trim() !== "") {
 			subUrl = "?endPoint=" + encodeURIComponent(endPoint);
 	    }
+	    console.log("anyidAdaptor.ssoLoginPageSub :: subUrl : " + subUrl);
 	    
 	    if (!acrValues && acrValues.trim() == "") {
 			acrValues = "3" 
@@ -797,6 +802,7 @@ function openChatbot() {
 			}
 			subUrl = subUrl + "acrValues=" + acrValues;
 	    }
+	    console.log("anyidAdaptor.ssoLoginPageSub :: ssoLoginPageSub : baseUrl+subUrl : " + baseUrl + "/" + subUrl);
 	    
 	    window.location.replace(baseUrl+subUrl);
 	}
@@ -818,7 +824,9 @@ function openChatbot() {
 	/**/
 	anyidAdaptor.ssoLoginPage = function(endPoint, acrValues){
 	    endPoint = typeof endPoint !== 'undefined' ? endPoint : "/web/main/index.do";
+	    console.log("anyidAdaptor.ssoLoginPage :: endPoint : " + endPoint);
 	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/auth";
+	    console.log("anyidAdaptor.ssoLoginPage :: baseUrl : " + baseUrl);
 	    anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
 	}
 	
@@ -2369,7 +2377,7 @@ function openChatbot() {
 											<ul>
 												<li>2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고</li>
 												<li>창업진흥원</li>
-												<li>조회 12,417</li>
+												<li>조회 13,747</li>
 											</ul>
 										</div>
 									</a>
@@ -2393,7 +2401,7 @@ function openChatbot() {
 											<ul>
 												<li>2027년 창업중심대학 신규 주관기관 모집공고</li>
 												<li>창업진흥원</li>
-												<li>조회 15,270</li>
+												<li>조회 17,106</li>
 											</ul>
 										</div>
 									</a>
@@ -2417,79 +2425,7 @@ function openChatbot() {
 											<ul>
 												<li>2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고</li>
 												<li>창업진흥원</li>
-												<li>조회 25,294</li>
-											</ul>
-										</div>
-									</a>
-								</div>
-							<div class="slide">
-									<a href='javascript:go_view(179698);'>
-										<div class="ann_top">
-											<div class="left">
-											<span class="flag type04">
-												멘토링ㆍ컨설팅ㆍ교육</span>
-											<span class="flag day">오늘마감</span>	
-														</div>
-											<div class="right">
-												<p class="txt"><i class="xi-calendar pr5"></i>마감일자 2026-12-11</p><i class="xi-calendar pr5"></i>
-											</div>
-										</div>
-										<div class="ann_cont">
-											<div class="tit_wrap">
-												<p class="tit"> 신산업 분야 및 시장전문가 예비위원단 공개모집 </p>
-											</div>
-											<ul>
-												<li>신산업 분야 및 시장전문가 예비위원단 공개모집</li>
-												<li>창업진흥원</li>
-												<li>조회 67,447</li>
-											</ul>
-										</div>
-									</a>
-								</div>
-							<div class="slide">
-									<a href='javascript:go_view(178802);'>
-										<div class="ann_top">
-											<div class="left">
-											<span class="flag type03">
-												시설ㆍ공간ㆍ보육</span>
-											<span class="flag day">오늘마감</span>	
-														</div>
-											<div class="right">
-												<p class="txt"><i class="xi-calendar pr5"></i>마감일자 2026-12-11</p><i class="xi-calendar pr5"></i>
-											</div>
-										</div>
-										<div class="ann_cont">
-											<div class="tit_wrap">
-												<p class="tit">2026 SVC Seoul 멤버십(확장형) 모집공고</p>
-											</div>
-											<ul>
-												<li>2026 SVC Seoul 멤버십(확장형) 모집공고</li>
-												<li>창업진흥원</li>
-												<li>조회 126,316</li>
-											</ul>
-										</div>
-									</a>
-								</div>
-							<div class="slide">
-									<a href='javascript:go_view(178803);'>
-										<div class="ann_top">
-											<div class="left">
-											<span class="flag type03">
-												시설ㆍ공간ㆍ보육</span>
-											<span class="flag day">오늘마감</span>	
-														</div>
-											<div class="right">
-												<p class="txt"><i class="xi-calendar pr5"></i>마감일자 2026-12-11</p><i class="xi-calendar pr5"></i>
-											</div>
-										</div>
-										<div class="ann_cont">
-											<div class="tit_wrap">
-												<p class="tit">2026 SVC Seoul Membership(Global) Recruitment Announcement</p>
-											</div>
-											<ul>
-												<li>2026 SVC Seoul Membership(Global) Recruitment Announcement</li>
-												<li>창업진흥원</li>
-												<li>조회 106,043</li>
+												<li>조회 26,353</li>
 											</ul>
 										</div>
 									</a>
@@ -2513,7 +2449,7 @@ function openChatbot() {
 											<ul>
 												<li>민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 </li>
 												<li>창업진흥원</li>
-												<li>조회 106,596</li>
+												<li>조회 107,530</li>
 											</ul>
 										</div>
 									</a>
@@ -2537,7 +2473,7 @@ function openChatbot() {
 											<ul>
 												<li>2026년 팁스(TIPS) 창업기업 지원계획 수정 공고</li>
 												<li>창업진흥원</li>
-												<li>조회 249,388</li>
+												<li>조회 250,738</li>
 											</ul>
 										</div>
 									</a>
@@ -2561,7 +2497,7 @@ function openChatbot() {
 											<ul>
 												<li>2026년 중앙부처 및 지자체 창업지원사업 통합공고</li>
 												<li>창업진흥원</li>
-												<li>조회 360,808</li>
+												<li>조회 362,120</li>
 											</ul>
 										</div>
 									</a>
@@ -2585,7 +2521,7 @@ function openChatbot() {
 											<ul>
 												<li>Announcement on Application for Recommendations for the “Startup Korea Special Visa”</li>
 												<li>창업진흥원</li>
-												<li>조회 161,579</li>
+												<li>조회 162,288</li>
 											</ul>
 										</div>
 									</a>
@@ -2913,6 +2849,162 @@ function openChatbot() {
 									<div class="inner">
 										<div class="right">
 											<div class="top">
+												<span class="flag agency"> 교육</span>
+													<span class="flag type02">
+													창업교육</span>
+						
+												<span class="flag day">D-5</span>
+															<p class="date"></p>
+											</div>
+											<div class="middle">
+												<a href='javascript:go_view(179961);'>
+													<div class="tit_wrap">
+														<p class="tit">2026년 강북창업지원센터 12월 창업상담 프로그램 참가자 모집</p>
+														</div>
+												</a>
+											</div>
+											<div class="bottom">
+												<span class="list"><i class="xi-info-o pr5"></i>2026년 강북창업지원센터 12월 창업상담 프로그램 참가자 모집</span>
+												<span class="list"><i class="xi-info-o pr5"></i>광운대학교산학협력단</span>
+												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-07</span>
+												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-04</span>
+												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-16</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 5,756</span>
+											</div>
+										</div>
+										<div class="left">
+											<div class="left_inner">
+												<div id="179961_scrap_div">
+													<input type="hidden" name="scrap_list_bizPbancNm" value="2026년 강북창업지원센터 12월 창업상담 프로그램 참가자 모집" />
+													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(179961);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
+														</div>
+												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(179961);" title="[2026년 강북창업지원센터 12월 창업상담 프로그램 참가자 모집 새창열기" ><i class="xi-external-link"></i></button>
+											</div>
+										</div>
+									</div>
+								</li>
+							<li class="notice">
+									<!--공지글-->
+									<div class="inner">
+										<div class="right">
+											<div class="top">
+												<span class="flag agency"> 교육</span>
+													<span class="flag type05">
+													행사ㆍ네트워크</span>
+						
+												<span class="flag day">D-5</span>
+															<p class="date"></p>
+											</div>
+											<div class="middle">
+												<a href='javascript:go_view(179963);'>
+													<div class="tit_wrap">
+														<p class="tit">2027년 창업 및 충북지역기업지원사업설명회</p>
+														</div>
+												</a>
+											</div>
+											<div class="bottom">
+												<span class="list"><i class="xi-info-o pr5"></i>2027년 창업 및 충북지역기업지원사업설명회</span>
+												<span class="list"><i class="xi-info-o pr5"></i>충북대학교</span>
+												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-07</span>
+												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-04</span>
+												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-16</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 4,340</span>
+											</div>
+										</div>
+										<div class="left">
+											<div class="left_inner">
+												<div id="179963_scrap_div">
+													<input type="hidden" name="scrap_list_bizPbancNm" value="2027년 창업 및 충북지역기업지원사업설명회" />
+													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(179963);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
+														</div>
+												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(179963);" title="[2027년 창업 및 충북지역기업지원사업설명회 새창열기" ><i class="xi-external-link"></i></button>
+											</div>
+										</div>
+									</div>
+								</li>
+							<li class="notice">
+									<!--공지글-->
+									<div class="inner">
+										<div class="right">
+											<div class="top">
+												<span class="flag agency"> 공공</span>
+													<span class="flag type05">
+													행사ㆍ네트워크</span>
+						
+												<span class="flag day">D-6</span>
+															<p class="date"></p>
+											</div>
+											<div class="middle">
+												<a href='javascript:go_view(179960);'>
+													<div class="tit_wrap">
+														<p class="tit">2026년 서울형 R&amp;D 성과공유회 개최 안내</p>
+														</div>
+												</a>
+											</div>
+											<div class="bottom">
+												<span class="list"><i class="xi-info-o pr5"></i>2026년 서울형 R&amp;D 성과공유회 개최 안내</span>
+												<span class="list"><i class="xi-info-o pr5"></i>서울경제진흥원</span>
+												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-07</span>
+												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-04</span>
+												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-17</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 4,348</span>
+											</div>
+										</div>
+										<div class="left">
+											<div class="left_inner">
+												<div id="179960_scrap_div">
+													<input type="hidden" name="scrap_list_bizPbancNm" value="2026년 서울형 R&amp;D 성과공유회 개최 안내" />
+													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(179960);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
+														</div>
+												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(179960);" title="[2026년 서울형 R&amp;D 성과공유회 개최 안내 새창열기" ><i class="xi-external-link"></i></button>
+											</div>
+										</div>
+									</div>
+								</li>
+							<li class="notice">
+									<!--공지글-->
+									<div class="inner">
+										<div class="right">
+											<div class="top">
+												<span class="flag agency"> 지자체</span>
+													<span class="flag type01">
+													사업화</span>
+						
+												<span class="flag day">D-7</span>
+															<p class="date"></p>
+											</div>
+											<div class="middle">
+												<a href='javascript:go_view(179952);'>
+													<div class="tit_wrap">
+														<p class="tit">2027년 서울영커리언스 인턴십 참여기업 모집</p>
+														</div>
+												</a>
+											</div>
+											<div class="bottom">
+												<span class="list"><i class="xi-info-o pr5"></i>2027년 서울영커리언스 인턴십 참여기업 모집</span>
+												<span class="list"><i class="xi-info-o pr5"></i>서울창조경제혁신센터</span>
+												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-04</span>
+												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-11-30</span>
+												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-18</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 8,347</span>
+											</div>
+										</div>
+										<div class="left">
+											<div class="left_inner">
+												<div id="179952_scrap_div">
+													<input type="hidden" name="scrap_list_bizPbancNm" value="2027년 서울영커리언스 인턴십 참여기업 모집" />
+													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(179952);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
+														</div>
+												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(179952);" title="[2027년 서울영커리언스 인턴십 참여기업 모집 새창열기" ><i class="xi-external-link"></i></button>
+											</div>
+										</div>
+									</div>
+								</li>
+							<li class="notice">
+									<!--공지글-->
+									<div class="inner">
+										<div class="right">
+											<div class="top">
 												<span class="flag agency"> 지자체</span>
 													<span class="flag type03">
 													시설ㆍ공간ㆍ보육</span>
@@ -2933,7 +3025,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-04</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-04</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-18</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 8,943</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 9,777</span>
 											</div>
 										</div>
 										<div class="left">
@@ -2972,7 +3064,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-04</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-11-27</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-22</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 7,132</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 7,703</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3011,7 +3103,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-03</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-03</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-24</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 6,785</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 7,337</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3050,7 +3142,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-03</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-03</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-13</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 6,800</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 7,410</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3089,7 +3181,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-03</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-04</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-23</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 12,417</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 13,747</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3099,45 +3191,6 @@ function openChatbot() {
 													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(179953);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
 														</div>
 												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(179953);" title="[2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고 새창열기" ><i class="xi-external-link"></i></button>
-											</div>
-										</div>
-									</div>
-								</li>
-							<li class="notice">
-									<!--공지글-->
-									<div class="inner">
-										<div class="right">
-											<div class="top">
-												<span class="flag agency"> 공공</span>
-													<span class="flag type03">
-													시설ㆍ공간ㆍ보육</span>
-						
-												<span class="flag day">오늘마감</span>	
-															<p class="date"></p>
-											</div>
-											<div class="middle">
-												<a href='javascript:go_view(179943);'>
-													<div class="tit_wrap">
-														<p class="tit">2026년 국토교통 창업지원센터 입주기업 추가 모집공고</p>
-														</div>
-												</a>
-											</div>
-											<div class="bottom">
-												<span class="list"><i class="xi-info-o pr5"></i>2026년 국토교통 창업지원센터 입주기업 추가 모집공고</span>
-												<span class="list"><i class="xi-info-o pr5"></i>국토교통과학기술진흥원</span>
-												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-03</span>
-												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-02</span>
-												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-11</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 8,676</span>
-											</div>
-										</div>
-										<div class="left">
-											<div class="left_inner">
-												<div id="179943_scrap_div">
-													<input type="hidden" name="scrap_list_bizPbancNm" value="2026년 국토교통 창업지원센터 입주기업 추가 모집공고" />
-													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(179943);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
-														</div>
-												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(179943);" title="[2026년 국토교통 창업지원센터 입주기업 추가 모집공고 새창열기" ><i class="xi-external-link"></i></button>
 											</div>
 										</div>
 									</div>
@@ -3167,7 +3220,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-02</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-01</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-31</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 7,282</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 7,813</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3206,7 +3259,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-02</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-11-30</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-13</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 10,399</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 11,297</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3245,7 +3298,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-02</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-01</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-31</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 7,160</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 7,745</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3284,7 +3337,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-02</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-11-25</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-17</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 8,498</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 9,089</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3323,7 +3376,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-02</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-01</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-21</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 6,266</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 6,903</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3362,7 +3415,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-02</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-01</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-14</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 7,261</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 7,919</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3372,123 +3425,6 @@ function openChatbot() {
 													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(179927);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
 														</div>
 												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(179927);" title="[문경시 1인 창조기업 지원센터 입주기업 모집 공고 새창열기" ><i class="xi-external-link"></i></button>
-											</div>
-										</div>
-									</div>
-								</li>
-							<li class="notice">
-									<!--공지글-->
-									<div class="inner">
-										<div class="right">
-											<div class="top">
-												<span class="flag agency"> 공공</span>
-													<span class="flag type01">
-													사업화</span>
-						
-												<span class="flag day">D-16</span>
-															<p class="date"></p>
-											</div>
-											<div class="middle">
-												<a href='javascript:go_view(179935);'>
-													<div class="tit_wrap">
-														<p class="tit">2026 예비창업패키지 INU 창업준비 아카데미(2기) 교육생 모집공고</p>
-														</div>
-												</a>
-											</div>
-											<div class="bottom">
-												<span class="list"><i class="xi-info-o pr5"></i>예비창업패키지</span>
-												<span class="list"><i class="xi-info-o pr5"></i>국립대학법인 인천대학교</span>
-												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-02</span>
-												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-08</span>
-												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-27</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 5,925</span>
-											</div>
-										</div>
-										<div class="left">
-											<div class="left_inner">
-												<div id="179935_scrap_div">
-													<input type="hidden" name="scrap_list_bizPbancNm" value="2026 예비창업패키지 INU 창업준비 아카데미(2기) 교육생 모집공고" />
-													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(179935);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
-														</div>
-												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(179935);" title="[2026 예비창업패키지 INU 창업준비 아카데미(2기) 교육생 모집공고 새창열기" ><i class="xi-external-link"></i></button>
-											</div>
-										</div>
-									</div>
-								</li>
-							<li class="notice">
-									<!--공지글-->
-									<div class="inner">
-										<div class="right">
-											<div class="top">
-												<span class="flag agency"> 공공</span>
-													<span class="flag type01">
-													사업화</span>
-						
-												<span class="flag day">D-12</span>
-															<p class="date"></p>
-											</div>
-											<div class="middle">
-												<a href='javascript:go_view(179941);'>
-													<div class="tit_wrap">
-														<p class="tit">2027년 창업중심대학 신규 주관기관 모집공고</p>
-														</div>
-												</a>
-											</div>
-											<div class="bottom">
-												<span class="list"><i class="xi-info-o pr5"></i>2027년 창업중심대학 신규 주관기관 모집공고</span>
-												<span class="list"><i class="xi-info-o pr5"></i>창업진흥원</span>
-												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-02</span>
-												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-02</span>
-												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-23</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 15,270</span>
-											</div>
-										</div>
-										<div class="left">
-											<div class="left_inner">
-												<div id="179941_scrap_div">
-													<input type="hidden" name="scrap_list_bizPbancNm" value="2027년 창업중심대학 신규 주관기관 모집공고" />
-													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(179941);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
-														</div>
-												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(179941);" title="[2027년 창업중심대학 신규 주관기관 모집공고 새창열기" ><i class="xi-external-link"></i></button>
-											</div>
-										</div>
-									</div>
-								</li>
-							<li class="notice">
-									<!--공지글-->
-									<div class="inner">
-										<div class="right">
-											<div class="top">
-												<span class="flag agency"> 공공</span>
-													<span class="flag type03">
-													시설ㆍ공간ㆍ보육</span>
-						
-												<span class="flag day">D-23</span>
-															<p class="date"></p>
-											</div>
-											<div class="middle">
-												<a href='javascript:go_view(179920);'>
-													<div class="tit_wrap">
-														<p class="tit">2027년 창업혁신공간 남서부권(안양) 신규 입주기업 모집</p>
-														</div>
-												</a>
-											</div>
-											<div class="bottom">
-												<span class="list"><i class="xi-info-o pr5"></i>2027년 경기창업혁신공간 남서부권(안양) 신규 입주기업 모집 공고</span>
-												<span class="list"><i class="xi-info-o pr5"></i>(재)경기도경제과학진흥원</span>
-												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-11-30</span>
-												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-01</span>
-												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-03</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 10,880</span>
-											</div>
-										</div>
-										<div class="left">
-											<div class="left_inner">
-												<div id="179920_scrap_div">
-													<input type="hidden" name="scrap_list_bizPbancNm" value="2027년 창업혁신공간 남서부권(안양) 신규 입주기업 모집" />
-													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(179920);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
-														</div>
-												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(179920);" title="[2027년 창업혁신공간 남서부권(안양) 신규 입주기업 모집 새창열기" ><i class="xi-external-link"></i></button>
 											</div>
 										</div>
 									</div>

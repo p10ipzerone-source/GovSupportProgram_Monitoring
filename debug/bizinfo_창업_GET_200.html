@@ -26,7 +26,7 @@
 
 </style>
 
-<meta name="_csrf_parameter" content="_csrf" /><meta name="_csrf_header" content="X-CSRF-TOKEN" /><meta name="_csrf" content="c86d9140-e50d-4c9f-b5e9-119ebcf06985" />
+<meta name="_csrf_parameter" content="_csrf" /><meta name="_csrf_header" content="X-CSRF-TOKEN" /><meta name="_csrf" content="fe9f5fbb-9f67-42d0-b367-6b2f32fb90c3" />
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 <meta name="viewport" content="width=device-width, user-scalable=0, initial-scale=1, minimum-scale=1, maximum-scale=1" />
@@ -40,7 +40,8 @@
 <link href="/images/bizinfo/favicon/favicon.ico" rel="shortcut icon" type="image/ico" />
 
 <script type="text/javascript" src="/js/search/jquery-1.6.2.min.js" ></script>
-<script type="text/javascript" src="/js/search/beta.fix.js" ></script>
+<!-- 2026.12.03. 웹취약점 조치 주석처리 -->
+
 
 <script type="text/javascript" src="/js/search/ark_main.js" ></script>
 <link rel="stylesheet" href="/css/bizinfo/common.css" type="text/css"/>
@@ -455,7 +456,7 @@
 			async: false,
 			dataType: "json",
 			success : function( data ) {
-				window.open(url,popGubun, "");
+				window.open(url,popGubun, "noopener noreferrer");
 			}
 		}); 
 	}
@@ -630,7 +631,8 @@
 	
 	// 연계시스템(통합로그인에서 명칭 수정-최준영 주무관)
 	function fn_mssLogin(){
-		window.open("/see/cmmn/selectMss24LoginPopup.do", '중소벤처24 통합로그인', 'scrollbars=no, location=no, width=840, height=850');
+		var newWin = window.open("/see/cmmn/selectMss24LoginPopup.do", '중소벤처24 통합로그인', 'scrollbars=no, location=no, width=840, height=850, noopener, noreferrer');
+		if (newWin) newWin.opener = null;
 	}
 	
 	function fn_onePassManage(){
@@ -1249,7 +1251,7 @@
 		        <div class="category">
 		            <div class="scroll_x">
 		                <div class="category_list icon_1">
-		                	<a href="#" class="on" onclick="fn_hashCode_Change('')" title="분야(63) 공고보기" alt="분야(63) 공고보기" id="hashAll"><span>분야(63)</span></a>
+		                	<a href="#" class="on" onclick="fn_hashCode_Change('')" title="분야(64) 공고보기" alt="분야(64) 공고보기" id="hashAll"><span>분야(64)</span></a>
 			                
 		                </div>
 		                
@@ -1303,7 +1305,7 @@
 		                        <a href="javascript:void(0); return false;"
 		                           onclick="fn_hashCode_Change('09')"
 		                           id="09" title="창업" alt="창업">
-		                           <span>창업(43)</span>
+		                           <span>창업(44)</span>
 		                           </a>
 		                    </div>
 		                
@@ -1333,8 +1335,8 @@
 				            <ul style="display:inline-table;">
 				                
 					                <li class="total_area_btn">
-						                <button type="button" class="toggle_area_btn" id="wnty" title="지역(51) 공고보기" name="지역">
-						                	지역(51)
+						                <button type="button" class="toggle_area_btn" id="wnty" title="지역(52) 공고보기" name="지역">
+						                	지역(52)
 						                </button>
 					                </li>
 				                
@@ -1412,7 +1414,7 @@
 				                
 				                	 	
 				                	 	<li class="area_btn">
-				                			<button type="button" class="toggle_area_btn" id="6480000" name="6480000">경남(16)</button>
+				                			<button type="button" class="toggle_area_btn" id="6480000" name="6480000">경남(17)</button>
 				                		</li>
 				                
 				                	 	
@@ -1428,7 +1430,7 @@
 		            <div>
 		           		
 		                
-		                	<h1 style="text-align: right"><b>'창업'</b>(으)로 <b>'63'</b>건이 검색되었습니다.</h1>
+		                	<h1 style="text-align: right"><b>'창업'</b>(으)로 <b>'64'</b>건이 검색되었습니다.</h1>
 		                
 		            </div>
 		        
@@ -1487,6 +1489,33 @@
 		                
 		                
 		                    <tr>
+		                        <td>64</td>
+		                        <td>
+		                            
+		                                
+		                                창업
+		                            
+		                        </td>
+		                        <td class="txt_l">
+		                            <a href= "/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000128347" title="[경남] 의령군 2027년 청년창업농 맞춤형 지원사업 공고 페이지 이동">
+										[경남] 의령군 2027년 청년창업농 맞춤형 지원사업 공고
+									</a>
+		                        </td>
+		                        <td>
+		                            
+		                                
+		                                
+		                                    2026-12-03 ~ 2026-12-22
+		                                
+		                            
+		                        </td>
+		                        <td>경상남도</td>
+		                        <td>기초자치단체</td>
+		                        <td>2026-12-11</td>
+		                        <td>809</td>
+		                    </tr>
+		                
+		                    <tr>
 		                        <td>63</td>
 		                        <td>
 		                            
@@ -1510,7 +1539,7 @@
 		                        <td>강원특별자치도</td>
 		                        <td>강원특별자치도경제진흥원</td>
 		                        <td>2026-12-10</td>
-		                        <td>1129</td>
+		                        <td>3863</td>
 		                    </tr>
 		                
 		                    <tr>
@@ -1537,7 +1566,7 @@
 		                        <td>중소벤처기업부</td>
 		                        <td>소상공인시장진흥공단</td>
 		                        <td>2026-12-10</td>
-		                        <td>1347</td>
+		                        <td>5589</td>
 		                    </tr>
 		                
 		                    <tr>
@@ -1564,7 +1593,7 @@
 		                        <td>전북특별자치도</td>
 		                        <td>기초자치단체</td>
 		                        <td>2026-12-08</td>
-		                        <td>4701</td>
+		                        <td>5495</td>
 		                    </tr>
 		                
 		                    <tr>
@@ -1591,7 +1620,7 @@
 		                        <td>강원특별자치도</td>
 		                        <td>강원특별자치도경제진흥원</td>
 		                        <td>2026-12-08</td>
-		                        <td>3881</td>
+		                        <td>4450</td>
 		                    </tr>
 		                
 		                    <tr>
@@ -1618,7 +1647,7 @@
 		                        <td>서울특별시</td>
 		                        <td>기초자치단체</td>
 		                        <td>2026-12-08</td>
-		                        <td>4728</td>
+		                        <td>5614</td>
 		                    </tr>
 		                
 		                    <tr>
@@ -1645,7 +1674,7 @@
 		                        <td>경상남도</td>
 		                        <td>기초자치단체</td>
 		                        <td>2026-12-03</td>
-		                        <td>10376</td>
+		                        <td>10872</td>
 		                    </tr>
 		                
 		                    <tr>
@@ -1672,7 +1701,7 @@
 		                        <td>경상남도</td>
 		                        <td>진주시농업기술센터</td>
 		                        <td>2026-12-03</td>
-		                        <td>6723</td>
+		                        <td>7211</td>
 		                    </tr>
 		                
 		                    <tr>
@@ -1699,7 +1728,7 @@
 		                        <td>중소벤처기업부</td>
 		                        <td>창업진흥원</td>
 		                        <td>2026-12-02</td>
-		                        <td>8523</td>
+		                        <td>9002</td>
 		                    </tr>
 		                
 		                    <tr>
@@ -1726,7 +1755,7 @@
 		                        <td>울산광역시</td>
 		                        <td>기초자치단체</td>
 		                        <td>2026-12-02</td>
-		                        <td>6946</td>
+		                        <td>7562</td>
 		                    </tr>
 		                
 		                    <tr>
@@ -1753,7 +1782,7 @@
 		                        <td>경기도</td>
 		                        <td>경기신용보증재단</td>
 		                        <td>2026-12-01</td>
-		                        <td>8790</td>
+		                        <td>9328</td>
 		                    </tr>
 		                
 		                    <tr>
@@ -1780,7 +1809,7 @@
 		                        <td>경상남도</td>
 		                        <td>기초자치단체</td>
 		                        <td>2026-11-30</td>
-		                        <td>4904</td>
+		                        <td>5243</td>
 		                    </tr>
 		                
 		                    <tr>
@@ -1807,7 +1836,7 @@
 		                        <td>경상남도</td>
 		                        <td>기초자치단체</td>
 		                        <td>2026-11-30</td>
-		                        <td>5054</td>
+		                        <td>5395</td>
 		                    </tr>
 		                
 		                    <tr>
@@ -1834,7 +1863,7 @@
 		                        <td>경상남도</td>
 		                        <td>기초자치단체</td>
 		                        <td>2026-11-30</td>
-		                        <td>4966</td>
+		                        <td>5263</td>
 		                    </tr>
 		                
 		                    <tr>
@@ -1861,34 +1890,7 @@
 		                        <td>경상남도</td>
 		                        <td>기초자치단체</td>
 		                        <td>2026-11-27</td>
-		                        <td>10671</td>
-		                    </tr>
-		                
-		                    <tr>
-		                        <td>49</td>
-		                        <td>
-		                            
-		                                
-		                                창업
-		                            
-		                        </td>
-		                        <td class="txt_l">
-		                            <a href= "/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000128172" title="[경남] 김해시 2027년 청년창업농 맞춤형 지원사업 공모계획 공고 페이지 이동">
-										[경남] 김해시 2027년 청년창업농 맞춤형 지원사업 공모계획 공고
-									</a>
-		                        </td>
-		                        <td>
-		                            
-		                                
-		                                
-		                                    2026-11-25 ~ 2026-12-16
-		                                
-		                            
-		                        </td>
-		                        <td>경상남도</td>
-		                        <td>기초자치단체</td>
-		                        <td>2026-11-27</td>
-		                        <td>10662</td>
+		                        <td>10996</td>
 		                    </tr>
 		                
 		                
@@ -1914,6 +1916,7 @@
 
 
 
+
 <script type="text/javascript">
         $(document).ready(function () {
         	 /* 2022.05.06. 웹접근성 수정 */
@@ -1922,6 +1925,8 @@
         });
  </script>
 <!-- 파라미터 -->
+
+
 
 
 	
@@ -2213,9 +2218,9 @@
             <div class="footerCont">
                 <div class="footer_logo">
                     <ul>
-                        <li><a href="https://www.mss.go.kr/site/smba/main.do" target="_blank" title="중소벤처기업부 바로가기"><img style="margin-top:10px;width:200px;"  src="/images/bizinfo/common/footer_logo1.png" alt="중소벤처기업부"></a></li>
+                        <li><a href="https://www.mss.go.kr/site/smba/main.do" target="_blank" rel = "noopener noreferrer" title="중소벤처기업부 바로가기"><img style="margin-top:10px;width:200px;"  src="/images/bizinfo/common/footer_logo1.png" alt="중소벤처기업부"></a></li>
                         
-                        <li><a href="https://www.kosi.re.kr/main" target="_blank" title="중소벤처기업연구원 바로가기"><img style="margin-top:18px;" src="/images/bizinfo/common/footer_logo2.png" alt="KOSI 중소벤처기업연구원"></a></li>
+                        <li><a href="https://www.kosi.re.kr/main" target="_blank" rel = "noopener noreferrer" title="중소벤처기업연구원 바로가기"><img style="margin-top:18px;" src="/images/bizinfo/common/footer_logo2.png" alt="KOSI 중소벤처기업연구원"></a></li>
                     </ul>
                 </div>
 				<div class="footer_info">
@@ -2225,7 +2230,7 @@
 	
 				</div>
                 <div class="web_accessibility">
-                    <a href="#" id="WWCer" onclick="javascript:fn_openPopupDivFooter('WWCer'); return false;" target="_blank" title="국가 공인 인증기관 : 웹와치">
+                    <a href="#" id="WWCer" onclick="javascript:fn_openPopupDivFooter('WWCer'); return false;" target="_blank" rel = "noopener noreferrer" title="국가 공인 인증기관 : 웹와치">
                         <img src="/images/bizinfo/common/web_accessibility_1.png" alt="과학기술정보통신부 WA 웹접근성 품질인증 마크 웹와치 2025.05.19~2027.05.18" title="과학기술정보통신부 WA 웹접근성 품질인증 마크 웹와치 2026.05.19~2027.05.18"/>
                     </a>
                 
@@ -2278,7 +2283,7 @@
                                 <img src="/images/bizinfo/sub/app_QR.svg" class="app_QR" alt="기업마당 앱 앱스토어에서 다운로드할수있는 qr 코드 https://apps.apple.com/kr/app/기업마당/id640001911" width="120" height="120">
                               </div>
                               <div class="app_name">
-                                <a href="https://apps.apple.com/kr/app/기업마당/id640001911" title="App Store 앱 다운로드 페이지 새창열림" target="_blank">
+                                <a href="https://apps.apple.com/kr/app/기업마당/id640001911" title="App Store 앱 다운로드 페이지 새창열림" target="_blank" rel = "noopener noreferrer">
                                   <img src="/images/bizinfo/sub/appstore-badge.png" alt="App Store 에서 다운로드" border="0">
                                 </a>
                               </div>
@@ -2288,7 +2293,7 @@
                                     <img src="/images/bizinfo/sub/google_QR.svg" alt="기업마당 앱 구글 플레이스토어 에서 다운로드 할수있는 qr 코드 https://play.google.com/store/apps/details?id=kr.go.bizinfo.bizinfoapp" width="120" height="120">
                                 </div>
                                 <div class="app_name">
-                                    <a href="https://play.google.com/store/apps/details?id=kr.go.bizinfo.bizinfoapp" title="Google Play 앱 다운로드 페이지 새창열림" target="_blank">
+                                    <a href="https://play.google.com/store/apps/details?id=kr.go.bizinfo.bizinfoapp" title="Google Play 앱 다운로드 페이지 새창열림" target="_blank" rel = "noopener noreferrer">
                                       <img src="/images/bizinfo/sub/google-play-badge.png" alt="Google Play 에서 다운로드" border="0">
                                     </a>
                                 </div>
