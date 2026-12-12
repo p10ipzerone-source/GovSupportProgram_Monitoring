@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:59+09:00",
+ "updated": "2026-12-12T21:16+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -8218,27 +8218,6 @@
      "first_seen": "2026-12-10"
     },
     {
-     "id": "PBLN_000000000128291",
-     "title": "[서울] 노원구 청년가게 2호점 및 16호점 카페 청년창업자 모집 공고",
-     "type": "창업",
-     "org": "서울특별시 / 기초자치단체",
-     "period": "2026-11-27 ~ 2026-12-11",
-     "start": "2026-11-27",
-     "deadline": "2026-12-11",
-     "date": "2026-12-08",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128291",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128291"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
      "id": "PBLN_000000000128260",
      "title": "[경남] 창녕군 2027년 청년창업농 맞춤형 지원사업 신청 접수 공고",
      "type": "창업",
@@ -8580,27 +8559,6 @@
      "first_seen": "2026-12-10"
     },
     {
-     "id": "PBLN_000000000127866",
-     "title": "[강원] 삼척시 2027년 삼척형 청년 스타트업 창업 지원사업 참여자 모집 공고",
-     "type": "창업",
-     "org": "강원특별자치도 / 기초자치단체",
-     "period": "2026-11-16 ~ 2026-12-11",
-     "start": "2026-11-16",
-     "deadline": "2026-12-11",
-     "date": "2026-11-11",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127866",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127866"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
      "id": "PBLN_000000000127669",
      "title": "2027년 충북 청년농업인 스마트팜 창업 지원사업 공모",
      "type": "창업",
@@ -8618,27 +8576,6 @@
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127669"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
-     "id": "PBLN_000000000127546",
-     "title": "[대전] 2026년 창업도시 프로젝트 딥테크 스튜디오 플러스 프로그램 참여기업 모집 공고",
-     "type": "창업",
-     "org": "대전광역시 / 대전창조경제혁신센터",
-     "period": "2026-10-28 ~ 2026-12-11",
-     "start": "2026-10-28",
-     "deadline": "2026-12-11",
-     "date": "2026-10-29",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127546",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127546"
      },
      "first_seen": "2026-12-10"
     },
@@ -9063,6 +9000,48 @@
      "first_seen": "2026-12-10"
     },
     {
+     "id": "PBLN_000000000120234",
+     "title": "[광주] 2026년 청년창업특례보증 지원계획 공고",
+     "type": "금융",
+     "org": "광주광역시 / 직접수행",
+     "period": "예산 소진시까지",
+     "start": null,
+     "deadline": null,
+     "date": "2026-04-01",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120234",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120234"
+     },
+     "first_seen": "2026-12-12"
+    },
+    {
+     "id": "PBLN_000000000119999",
+     "title": "2026년 인천창조경제혁신센터 창업-BuS 프로그램 참여기업 모집 공고",
+     "type": "창업",
+     "org": "인천광역시 / 인천창조경제혁신센터",
+     "period": "상시 접수",
+     "start": null,
+     "deadline": null,
+     "date": "2026-03-26",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119999",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119999"
+     },
+     "first_seen": "2026-12-12"
+    },
+    {
      "id": "PBLN_000000000128354",
      "title": "[강원] 2026년 2차 기술사업화 바우처(BIZ-UP) 지원사업 모집 공고(지역성장인재양성체계(앵커)사업)",
      "type": "기술",
@@ -9185,27 +9164,6 @@
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126822"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
-     "id": "PBLN_000000000126741",
-     "title": "[부산] 2026년 신발산업 해외물류 바우처 지원사업 참가기업 모집 공고",
-     "type": "수출",
-     "org": "부산광역시 / 부산테크노파크",
-     "period": "2026-09-22 ~ 2026-12-11",
-     "start": "2026-09-22",
-     "deadline": "2026-12-11",
-     "date": "2026-09-23",
-     "keywords": [
-      "바우처"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126741",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126741"
      },
      "first_seen": "2026-12-10"
     },
@@ -10131,10 +10089,10 @@
      "데이터바우처: POST 403",
      "AI 바우처: POST 403"
     ],
-    "kstartup_total": 96,
+    "kstartup_total": 95,
     "merged": 2,
     "counts": {
-     "bizinfo": 59,
+     "bizinfo": 57,
      "kstartup": 39
     }
    },
