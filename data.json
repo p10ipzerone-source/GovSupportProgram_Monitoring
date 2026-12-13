@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:16+09:00",
+ "updated": "2026-12-13T18:58+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -9588,27 +9588,6 @@
      "first_seen": "2026-12-10"
     },
     {
-     "id": "KS_179950",
-     "title": "경기창업혁신공간 서부권 「스담스담」(오픈 네트워킹) 5회차",
-     "type": "공공 / 행사ㆍ네트워크",
-     "org": "경기창업혁신공간 서부권 「스담스담」(오픈 네트워킹) 5회차",
-     "period": "2026-12-03 ~ 2026-12-13",
-     "start": "2026-12-03",
-     "deadline": "2026-12-13",
-     "date": "2026-12-03",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179950",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179950"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
      "id": "KS_179938",
      "title": "2026년 한라대학교 창업보육센터 12월 신규입주기업 모집 공고",
      "type": "교육 / 시설ㆍ공간ㆍ보육",
@@ -10089,11 +10068,11 @@
      "데이터바우처: POST 403",
      "AI 바우처: POST 403"
     ],
-    "kstartup_total": 95,
+    "kstartup_total": 94,
     "merged": 2,
     "counts": {
      "bizinfo": 57,
-     "kstartup": 39
+     "kstartup": 38
     }
    },
    "baseline": "2026-11-26"
