@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:25+09:00",
+ "updated": "2026-12-14T16:08+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -8113,6 +8113,27 @@
      "first_seen": "2026-11-26"
     },
     {
+     "id": "PBLN_000000000128381",
+     "title": "[강원] 삼척시 2027년 삼척형 청년 스타트업 창업 지원사업 참여자 추가 모집 공고",
+     "type": "창업",
+     "org": "강원특별자치도 / 기초자치단체",
+     "period": "2026-12-12 ~ 2026-12-21",
+     "start": "2026-12-12",
+     "deadline": "2026-12-21",
+     "date": "2026-12-14",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128381",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128381"
+     },
+     "first_seen": "2026-12-14"
+    },
+    {
      "id": "PBLN_000000000128347",
      "title": "[경남] 의령군 2027년 청년창업농 맞춤형 지원사업 공고",
      "type": "창업",
@@ -9042,6 +9063,27 @@
      "first_seen": "2026-12-12"
     },
     {
+     "id": "PBLN_000000000128377",
+     "title": "[부산] 소상공인 에너지바우처 지급 신청기간 연장 공고",
+     "type": "경영",
+     "org": "부산광역시 / 직접수행",
+     "period": "2026-09-28 ~ 2026-12-31",
+     "start": "2026-09-28",
+     "deadline": "2026-12-31",
+     "date": "2026-12-14",
+     "keywords": [
+      "바우처"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128377",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128377"
+     },
+     "first_seen": "2026-12-14"
+    },
+    {
      "id": "PBLN_000000000128354",
      "title": "[강원] 2026년 2차 기술사업화 바우처(BIZ-UP) 지원사업 모집 공고(지역성장인재양성체계(앵커)사업)",
      "type": "기술",
@@ -9101,27 +9143,6 @@
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128239"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
-     "id": "PBLN_000000000127770",
-     "title": "[부산] 소상공인 에너지바우처 지급 시행 수정 공고",
-     "type": "경영",
-     "org": "부산광역시 / 직접수행",
-     "period": "2026-09-28 ~ 2026-12-15",
-     "start": "2026-09-28",
-     "deadline": "2026-12-15",
-     "date": "2026-11-09",
-     "keywords": [
-      "바우처"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127770",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127770"
      },
      "first_seen": "2026-12-10"
     },
@@ -10008,7 +10029,7 @@
     "kstartup_total": 89,
     "merged": 2,
     "counts": {
-     "bizinfo": 57,
+     "bizinfo": 58,
      "kstartup": 35
     }
    },
