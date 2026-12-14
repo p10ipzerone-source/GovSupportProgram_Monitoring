@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:58+09:00",
+ "updated": "2026-12-14T11:25+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -9357,27 +9357,6 @@
      "first_seen": "2026-12-10"
     },
     {
-     "id": "KS_179975",
-     "title": "2026년 모두의 창업 재도전 프로그램 2회차 \"Startup Re– AI로 다시 만드는 창업 아이디어\" 참여자 모집",
-     "type": "공공 / 멘토링ㆍ컨설팅ㆍ교육",
-     "org": "2026년 모두의 창업 재도전 프로그램 2회차 \"Startup Re– AI로 다시 만드는 창업 아이디어\"",
-     "period": "2026-12-08 ~ 2026-12-13",
-     "start": "2026-12-08",
-     "deadline": "2026-12-13",
-     "date": "2026-12-09",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179975",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179975"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
      "id": "KS_179972",
      "title": "서대문청년창업센터 기업입주공간 2027년 상반기 입주기업 모집 공고",
      "type": "지자체 / 시설ㆍ공간ㆍ보육",
@@ -9693,27 +9672,6 @@
      "first_seen": "2026-12-10"
     },
     {
-     "id": "KS_179905",
-     "title": "2026년 제2차 공간정보 창업지원센터 입주기업 모집공고",
-     "type": "공공 / 시설ㆍ공간ㆍ보육",
-     "org": "공간정보 창업지원사업",
-     "period": "2026-11-26 ~ 2026-12-13",
-     "start": "2026-11-26",
-     "deadline": "2026-12-13",
-     "date": "2026-11-27",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179905",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179905"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
      "id": "KS_179866",
      "title": "[안양대학교 창업보육센터] 2026년 하반기 신규 입주기업 모집",
      "type": "교육 / 시설ㆍ공간ㆍ보육",
@@ -9731,27 +9689,6 @@
      ],
      "links": {
       "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179866"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
-     "id": "KS_179824",
-     "title": "2027년 「송파ICT청년창업지원센터」 입주 모집 공고",
-     "type": "공공 / 시설ㆍ공간ㆍ보육",
-     "org": "송파ICT청년창업 지원센터 운영",
-     "period": "2026-11-13 ~ 2026-12-13",
-     "start": "2026-11-13",
-     "deadline": "2026-12-13",
-     "date": "2026-11-18",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179824",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179824"
      },
      "first_seen": "2026-12-10"
     },
@@ -10068,11 +10005,11 @@
      "데이터바우처: POST 403",
      "AI 바우처: POST 403"
     ],
-    "kstartup_total": 94,
+    "kstartup_total": 89,
     "merged": 2,
     "counts": {
      "bizinfo": 57,
-     "kstartup": 38
+     "kstartup": 35
     }
    },
    "baseline": "2026-11-26"
