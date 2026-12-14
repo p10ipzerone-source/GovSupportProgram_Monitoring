@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:08+09:00",
+ "updated": "2026-12-15T03:58+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -9672,27 +9672,6 @@
      "first_seen": "2026-12-10"
     },
     {
-     "id": "KS_179911",
-     "title": "2026년 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 참가기업 모집공고",
-     "type": "민간 / 사업화",
-     "org": "초기창업패키지",
-     "period": "2026-11-30 ~ 2026-12-14",
-     "start": "2026-11-30",
-     "deadline": "2026-12-14",
-     "date": "2026-11-30",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
      "id": "KS_179866",
      "title": "[안양대학교 창업보육센터] 2026년 하반기 신규 입주기업 모집",
      "type": "교육 / 시설ㆍ공간ㆍ보육",
@@ -10026,11 +10005,11 @@
      "데이터바우처: POST 403",
      "AI 바우처: POST 403"
     ],
-    "kstartup_total": 89,
+    "kstartup_total": 86,
     "merged": 2,
     "counts": {
      "bizinfo": 58,
-     "kstartup": 35
+     "kstartup": 34
     }
    },
    "baseline": "2026-11-26"
