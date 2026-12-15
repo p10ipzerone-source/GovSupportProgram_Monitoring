@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:58+09:00",
+ "updated": "2026-12-15T15:04+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -9294,27 +9294,6 @@
      "first_seen": "2026-12-10"
     },
     {
-     "id": "PBLN_000000000117908",
-     "title": "소상공인 경영안정 바우처 지원사업 시행 공고",
-     "type": "경영",
-     "org": "중소벤처기업부 / 소상공인시장진흥공단",
-     "period": "예산 소진시까지",
-     "start": null,
-     "deadline": null,
-     "date": "2026-01-28",
-     "keywords": [
-      "바우처"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117908",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117908"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
      "id": "KS_175783",
      "title": "2026년 중앙부처 및 지자체 창업지원사업 통합공고",
      "type": "사업화",
@@ -10005,10 +9984,10 @@
      "데이터바우처: POST 403",
      "AI 바우처: POST 403"
     ],
-    "kstartup_total": 86,
+    "kstartup_total": 87,
     "merged": 2,
     "counts": {
-     "bizinfo": 58,
+     "bizinfo": 57,
      "kstartup": 34
     }
    },
