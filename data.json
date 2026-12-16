@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:41+09:00",
+ "updated": "2026-12-16T19:10+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -8083,7 +8083,7 @@
   },
   "bizinfo": {
    "ok": true,
-   "error": "일부 페이지 수집 실패 (5건), 다음 수집 때 다시 시도",
+   "error": "일부 페이지 수집 실패 (1건), 다음 수집 때 다시 시도",
    "items": [
     {
      "id": "PBLN_000000000119754",
@@ -8099,6 +8099,7 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119754",
+     "first_seen": "2026-11-26",
      "sites": [
       "bizinfo",
       "kstartup"
@@ -8109,8 +8110,7 @@
      },
      "alt_ids": [
       "KS_176076"
-     ],
-     "first_seen": "2026-11-26"
+     ]
     },
     {
      "id": "PBLN_000000000128405",
@@ -8125,13 +8125,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128405",
+     "first_seen": "2026-12-16",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128405"
-     },
-     "first_seen": "2026-12-16"
+     }
     },
     {
      "id": "PBLN_000000000128391",
@@ -8146,13 +8146,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128391",
+     "first_seen": "2026-12-16",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128391"
-     },
-     "first_seen": "2026-12-16"
+     }
     },
     {
      "id": "PBLN_000000000128381",
@@ -8167,13 +8167,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128381",
+     "first_seen": "2026-12-14",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128381"
-     },
-     "first_seen": "2026-12-14"
+     }
     },
     {
      "id": "PBLN_000000000128347",
@@ -8188,13 +8188,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128347",
+     "first_seen": "2026-12-11",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128347"
-     },
-     "first_seen": "2026-12-11"
+     }
     },
     {
      "id": "PBLN_000000000128340",
@@ -8209,13 +8209,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128340",
+     "first_seen": "2026-12-11",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128340"
-     },
-     "first_seen": "2026-12-11"
+     }
     },
     {
      "id": "PBLN_000000000128336",
@@ -8230,13 +8230,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336",
+     "first_seen": "2026-12-11",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336"
-     },
-     "first_seen": "2026-12-11"
+     }
     },
     {
      "id": "PBLN_000000000128304",
@@ -8251,13 +8251,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128304",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128304"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128302",
@@ -8272,13 +8272,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128302",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128302"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128260",
@@ -8293,13 +8293,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128260",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128260"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128251",
@@ -8314,13 +8314,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128251",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128251"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128233",
@@ -8335,6 +8335,7 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128233",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo",
       "kstartup"
@@ -8345,8 +8346,7 @@
      },
      "alt_ids": [
       "KS_179941"
-     ],
-     "first_seen": "2026-12-10"
+     ]
     },
     {
      "id": "PBLN_000000000128224",
@@ -8361,13 +8361,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128224",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128224"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128208",
@@ -8382,13 +8382,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128208",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128208"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128186",
@@ -8403,13 +8403,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128186",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128186"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128184",
@@ -8424,13 +8424,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128184",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128184"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128178",
@@ -8445,13 +8445,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128178",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128178"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128177",
@@ -8466,13 +8466,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128177",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128177"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128172",
@@ -8487,13 +8487,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128172",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128172"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128137",
@@ -8508,13 +8508,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128137",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128137"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128130",
@@ -8529,13 +8529,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128130",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128130"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128120",
@@ -8550,13 +8550,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128120",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128120"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128118",
@@ -8571,13 +8571,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128118",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128118"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128116",
@@ -8592,13 +8592,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128116",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128116"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000127965",
@@ -8613,13 +8613,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127965",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127965"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000127669",
@@ -8634,13 +8634,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127669",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127669"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000127502",
@@ -8655,13 +8655,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127502",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127502"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000127466",
@@ -8676,13 +8676,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127466",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127466"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000127238",
@@ -8697,13 +8697,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127238",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127238"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000126978",
@@ -8718,13 +8718,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126978",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126978"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000126774",
@@ -8739,13 +8739,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126774",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126774"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000126349",
@@ -8760,13 +8760,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126349",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126349"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000126048",
@@ -8781,13 +8781,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126048",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126048"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000125847",
@@ -8802,13 +8802,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125847",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125847"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000125770",
@@ -8823,13 +8823,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125770",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125770"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000125634",
@@ -8844,13 +8844,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125634",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125634"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000124915",
@@ -8865,13 +8865,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124915",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124915"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000124471",
@@ -8886,13 +8886,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124471",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124471"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000123753",
@@ -8907,13 +8907,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123753",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123753"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000123091",
@@ -8928,13 +8928,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123091",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123091"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000122332",
@@ -8949,13 +8949,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122332",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122332"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000122229",
@@ -8970,13 +8970,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122229",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122229"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000121832",
@@ -8991,13 +8991,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121832",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121832"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000120946",
@@ -9012,13 +9012,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120946",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120946"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000120509",
@@ -9033,13 +9033,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120509",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120509"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000120418",
@@ -9054,13 +9054,13 @@
       "창업"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120418",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120418"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000128398",
@@ -9075,13 +9075,13 @@
       "바우처"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128398",
+     "first_seen": "2026-12-16",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128398"
-     },
-     "first_seen": "2026-12-16"
+     }
     },
     {
      "id": "PBLN_000000000128388",
@@ -9096,13 +9096,13 @@
       "바우처"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128388",
+     "first_seen": "2026-12-16",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128388"
-     },
-     "first_seen": "2026-12-16"
+     }
     },
     {
      "id": "PBLN_000000000128377",
@@ -9117,13 +9117,13 @@
       "바우처"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128377",
+     "first_seen": "2026-12-14",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128377"
-     },
-     "first_seen": "2026-12-14"
+     }
     },
     {
      "id": "PBLN_000000000128354",
@@ -9138,13 +9138,13 @@
       "바우처"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128354",
+     "first_seen": "2026-12-11",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128354"
-     },
-     "first_seen": "2026-12-11"
+     }
     },
     {
      "id": "PBLN_000000000128273",
@@ -9159,13 +9159,13 @@
       "바우처"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128273",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128273"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000127314",
@@ -9180,13 +9180,13 @@
       "바우처"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127314",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127314"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000126822",
@@ -9201,13 +9201,13 @@
       "바우처"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126822",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126822"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000123769",
@@ -9222,13 +9222,13 @@
       "바우처"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123769",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123769"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000122876",
@@ -9243,13 +9243,13 @@
       "바우처"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122876",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122876"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000120822",
@@ -9264,13 +9264,13 @@
       "바우처"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120822",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120822"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000119692",
@@ -9285,13 +9285,13 @@
       "바우처"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119692",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119692"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "PBLN_000000000118027",
@@ -9306,13 +9306,13 @@
       "바우처"
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118027",
+     "first_seen": "2026-12-10",
      "sites": [
       "bizinfo"
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118027"
-     },
-     "first_seen": "2026-12-10"
+     }
     },
     {
      "id": "KS_175783",
@@ -9479,27 +9479,6 @@
      ],
      "links": {
       "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179961"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
-     "id": "KS_179963",
-     "title": "2027년 창업 및 충북지역기업지원사업설명회",
-     "type": "교육 / 행사ㆍ네트워크",
-     "org": "2027년 창업 및 충북지역기업지원사업설명회",
-     "period": "2026-12-04 ~ 2026-12-16",
-     "start": "2026-12-04",
-     "deadline": "2026-12-16",
-     "date": "2026-12-07",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179963",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179963"
      },
      "first_seen": "2026-12-10"
     },
@@ -9935,19 +9914,15 @@
      "창업",
      "바우처"
     ],
-    "partial_errors": [
-     "창업성장기술개발: POST 403",
-     "발굴육성: POST 403",
-     "글로벌 기업: POST 403",
-     "데이터바우처: POST 403",
-     "AI 바우처: POST 403"
-    ],
-    "kstartup_total": 84,
+    "kstartup_total": 82,
     "merged": 2,
     "counts": {
      "bizinfo": 58,
-     "kstartup": 31
-    }
+     "kstartup": 30
+    },
+    "partial_errors": [
+     "기업마당: RuntimeError"
+    ]
    },
    "baseline": "2026-11-26"
   },
