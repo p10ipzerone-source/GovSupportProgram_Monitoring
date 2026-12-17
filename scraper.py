@@ -323,24 +323,24 @@ def bizinfo_params(keyword, page=1):
 
 
 def bizinfo_fetch(keyword, page, slug):
-    """GET 실패 시 POST로 재시도. 실패 응답도 debug에 저장."""
+    """GET만 사용 (POST는 로그인 페이지로 튕김). 기업마당이 가끔 404를 돌려줘서 간격을 두고 재시도."""
+    import time
     params = bizinfo_params(keyword, page)
     hdr = {"Referer": BIZINFO_LIST}
     last = None
-    for method in ("GET", "POST"):
+    for wait in (0, 4, 10):
+        if wait:
+            time.sleep(wait)
         try:
-            if method == "GET":
-                r = S.get(BIZINFO_LIST, params=params, headers=hdr, timeout=30)
-            else:
-                r = S.post(BIZINFO_LIST, data=params, headers=hdr, timeout=30)
+            r = S.get(BIZINFO_LIST, params=params, headers=hdr, timeout=30)
             r.encoding = r.encoding if r.encoding and r.encoding.lower() != "iso-8859-1" else r.apparent_encoding
             if page == 1:
-                save_debug(f"bizinfo_{slug}_{method}_{r.status_code}", r.text)
+                save_debug(f"bizinfo_{slug}_GET_{r.status_code}", r.text)
             if r.ok:
                 return r
-            last = f"{method} {r.status_code}"
+            last = f"GET {r.status_code}"
         except Exception as e:
-            last = f"{method} {type(e).__name__}: {e}"
+            last = f"GET {type(e).__name__}"
     raise RuntimeError(last)
 
 
@@ -352,8 +352,11 @@ def scrape_bizinfo():
         S.get(BIZINFO_LIST, timeout=30)
     except Exception:
         pass
-    seen, errors = {}, []
-    for kw in KEYWORDS:
+    import time
+    seen, errors, failed = {}, [], []
+    for n, kw in enumerate(KEYWORDS):
+        if n:
+            time.sleep(1.5)  # 연달아 요청하면 기업마당이 거절하는 경우가 있어 간격을 둠
         slug = re.sub(r"\W+", "_", kw)
         for page in (1, 2, 3):
             try:
@@ -361,6 +364,7 @@ def scrape_bizinfo():
             except Exception as e:
                 if page == 1:
                     errors.append(f"{kw}: {e}")
+                    failed.append(kw)
                 break
             url = r.url
             rows = [x for x in parse_tables(BeautifulSoup(r.text, "html.parser"), url) if x.get("title")]
@@ -395,6 +399,7 @@ def scrape_bizinfo():
     out["items"] = list(seen.values())
     if errors:
         out["meta"]["partial_errors"] = errors
+        out["meta"]["failed_keywords"] = failed
     return out
 
 
@@ -512,6 +517,7 @@ def scrape_biz_combined(biz_key=None, prev_items=None):
     try:
         biz = (scrape_bizinfo_api(biz_key) if biz_key else scrape_bizinfo())
         meta.update({k: v for k, v in biz.get("meta", {}).items() if k != "keywords"})
+        errors.extend(biz.get("meta", {}).get("partial_errors") or [])
         biz_items = biz["items"]
     except Exception as e:
         traceback.print_exc()
@@ -533,6 +539,17 @@ def scrape_biz_combined(biz_key=None, prev_items=None):
         errors.append(f"K-Startup: {type(e).__name__}: {e}")
         ks_items = []
 
+    # 이번에 실패한 키워드의 공고는 직전 수집분을 그대로 유지 (사라졌다가 NEW로 다시 뜨는 것 방지)
+    failed = set(meta.get("failed_keywords") or [])
+    if failed:
+        have = {it["id"] for it in biz_items}
+        for old in prev_items:
+            if "bizinfo" not in (old.get("sites") or ["bizinfo"]) or old.get("id") in have:
+                continue
+            if failed & set(old.get("keywords") or []):
+                biz_items.append({k: v for k, v in old.items() if k not in ("sites", "links", "alt_ids", "first_seen")}
+                                 | {"link": (old.get("links") or {}).get("bizinfo") or old.get("link")})
+                have.add(old["id"])
     out = []
     for it in biz_items:
         it = {k: v for k, v in it.items() if k not in ("links", "sites", "alt_ids")}
