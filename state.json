@@ -816,10 +816,11 @@
   "bizinfo:PBLN_000000000128377": "fmxgugame",
   "ripc:2026-4339": "fmwx5pdfi",
   "ripc:2026-4338": "fmwx5pdfi",
-  "ripc:2026-4337": "fmwx5pdfi"
+  "ripc:2026-4337": "fmwx5pdfi",
+  "bizinfo:PBLN_000000000128398": "fmxgugame"
  },
  "marks": {},
- "updatedAt": "2026-12-17T00:04:03.931Z",
+ "updatedAt": "2026-12-17T00:04:10.622Z",
  "keywords": {
   "bizinfo": [
    "창업성장기술개발",
