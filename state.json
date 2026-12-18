@@ -898,10 +898,14 @@
   "bizinfo:PBLN_000000000120177": "fmxgugame",
   "bizinfo:PBLN_000000000119834": "fmxgugame",
   "bizinfo:PBLN_000000000119733": "fmxgugame",
-  "bizinfo:PBLN_000000000128450": "fmxgugame"
+  "bizinfo:PBLN_000000000128450": "fmxgugame",
+  "bizinfo:PBLN_000000000128445": "fmxgugame",
+  "bizinfo:PBLN_000000000128447": "fmxgugame",
+  "bizinfo:PBLN_000000000128437": "fmxgugame",
+  "bizinfo:KS_179997": "fmxgugame"
  },
  "marks": {},
- "updatedAt": "2026-12-18T08:36:07.770Z",
+ "updatedAt": "2026-12-18T08:36:35.659Z",
  "keywords": {
   "bizinfo": [
    "TIPS",
