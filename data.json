@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:06+09:00",
+ "updated": "2026-12-18T18:24+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -8083,7 +8083,7 @@
   },
   "bizinfo": {
    "ok": true,
-   "error": "일부 페이지 수집 실패 (1건), 다음 수집 때 다시 시도",
+   "error": null,
    "items": [
     {
      "id": "PBLN_000000000119754",
@@ -8111,6 +8111,48 @@
       "KS_176076"
      ],
      "first_seen": "2026-11-26"
+    },
+    {
+     "id": "PBLN_000000000128456",
+     "title": "[대구] 2026년 창업도시 프로젝트 창업기업 시험인증 분석 지원 사업 지원대상 기업 모집 공고",
+     "type": "기술",
+     "org": "대구광역시 / 한국로봇산업진흥원",
+     "period": "2026-12-16 ~ 2027-02-26",
+     "start": "2026-12-16",
+     "deadline": "2027-02-26",
+     "date": "2026-12-18",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128456",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128456"
+     },
+     "first_seen": "2026-12-18"
+    },
+    {
+     "id": "PBLN_000000000128454",
+     "title": "2026년 하반기 창업보육센터 신규 사업자 모집 공고",
+     "type": "경영",
+     "org": "중소벤처기업부 / 직접수행",
+     "period": "2026-12-17 ~ 2026-12-28",
+     "start": "2026-12-17",
+     "deadline": "2026-12-28",
+     "date": "2026-12-18",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128454",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128454"
+     },
+     "first_seen": "2026-12-18"
     },
     {
      "id": "PBLN_000000000128450",
@@ -9029,48 +9071,6 @@
      "first_seen": "2026-12-10"
     },
     {
-     "id": "PBLN_000000000120946",
-     "title": "2026년 전남 창업BuS 프로그램 창업기업 모집 공고",
-     "type": "창업",
-     "org": "중소벤처기업부 / 전남창조경제혁신센터",
-     "period": "선착순 접수",
-     "start": null,
-     "deadline": null,
-     "date": "2026-04-17",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120946",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120946"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
-     "id": "PBLN_000000000120509",
-     "title": "[충남] 2026년 혁신기업 기술창업 활성화 지원사업 모집 공고",
-     "type": "기술",
-     "org": "충청남도 / 충남창조경제혁신센터",
-     "period": "예산 소진시까지",
-     "start": null,
-     "deadline": null,
-     "date": "2026-04-07",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120509",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120509"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
      "id": "PBLN_000000000128398",
      "title": "소상공인 경영안정 바우처 지원사업 시행 수정 공고",
      "type": "경영",
@@ -9892,6 +9892,27 @@
      "first_seen": "2026-12-17"
     },
     {
+     "id": "PBLN_000000000128455",
+     "title": "[대전] 2027년 방산분야 직무 체험형 인턴십 프로그램 참여기업 모집 공고(방산분야 협약형 특성화고 육성 지원사업)",
+     "type": "인력",
+     "org": "대전광역시 / 대전테크노파크",
+     "period": "2026-12-17 ~ 2026-12-28",
+     "start": "2026-12-17",
+     "deadline": "2026-12-28",
+     "date": "2026-12-18",
+     "keywords": [
+      "육성"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128455",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128455"
+     },
+     "first_seen": "2026-12-18"
+    },
+    {
      "id": "PBLN_000000000128447",
      "title": "[충북] 2027년 마을기업 육성사업 모집 공고",
      "type": "경영",
@@ -10711,27 +10732,6 @@
      "first_seen": "2026-12-17"
     },
     {
-     "id": "PBLN_000000000119834",
-     "title": "[광주] 2026년 벤처기업육성자금 지원계획 공고",
-     "type": "금융",
-     "org": "광주광역시 / 기술보증기금",
-     "period": "예산 소진시까지",
-     "start": null,
-     "deadline": null,
-     "date": "2026-03-23",
-     "keywords": [
-      "육성"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119834",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119834"
-     },
-     "first_seen": "2026-12-17"
-    },
-    {
      "id": "KS_179999",
      "title": "2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고",
      "type": "행사ㆍ네트워크",
@@ -10793,6 +10793,132 @@
       "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175783"
      },
      "first_seen": "2026-12-10"
+    },
+    {
+     "id": "KS_180002",
+     "title": "중앙대학교 지역연계 창업역량 강화 프로그램 참가팀 모집",
+     "type": "민간 / 멘토링ㆍ컨설팅ㆍ교육",
+     "org": "중앙대학교 지역연계 창업역량 강화 프로그램",
+     "period": "2026-12-15 ~ 2026-12-28",
+     "start": "2026-12-15",
+     "deadline": "2026-12-28",
+     "date": "2026-12-18",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180002",
+     "sites": [
+      "kstartup"
+     ],
+     "links": {
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180002"
+     },
+     "first_seen": "2026-12-18"
+    },
+    {
+     "id": "KS_180005",
+     "title": "2026 실험실 창업기업 투자유치 역량 고도화 데모데이 투자자 모집",
+     "type": "민간 / 행사ㆍ네트워크",
+     "org": "주식회사 내비온",
+     "period": "2026-12-16 ~ 2026-12-23",
+     "start": "2026-12-16",
+     "deadline": "2026-12-23",
+     "date": "2026-12-18",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180005",
+     "sites": [
+      "kstartup"
+     ],
+     "links": {
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180005"
+     },
+     "first_seen": "2026-12-18"
+    },
+    {
+     "id": "KS_180007",
+     "title": "홍익대학교(세종) 지역 청년&학생 창업 부트캠프「HIVE : Local Value Creator」 신청자 모집",
+     "type": "교육 / 멘토링ㆍ컨설팅ㆍ교육",
+     "org": "홍익대학교(세종) 지역 청년&학생 창업 부트캠프「 HIVE : Local Value Creator」신청자 모집",
+     "period": "2026-12-17 ~ 2027-01-04",
+     "start": "2026-12-17",
+     "deadline": "2027-01-04",
+     "date": "2026-12-18",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180007",
+     "sites": [
+      "kstartup"
+     ],
+     "links": {
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180007"
+     },
+     "first_seen": "2026-12-18"
+    },
+    {
+     "id": "KS_179988",
+     "title": "2026년 서울창업허브 창동 성과공유회",
+     "type": "민간 / 시설ㆍ공간ㆍ보육",
+     "org": "서울창업허브 창동 운영",
+     "period": "2026-12-10 ~ 2026-12-21",
+     "start": "2026-12-10",
+     "deadline": "2026-12-21",
+     "date": "2026-12-18",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988",
+     "sites": [
+      "kstartup"
+     ],
+     "links": {
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988"
+     },
+     "first_seen": "2026-12-18"
+    },
+    {
+     "id": "KS_180008",
+     "title": "2027년도 종로청년창업센터 입주기업 모집 안내",
+     "type": "공공 / 시설ㆍ공간ㆍ보육",
+     "org": "2027년도 종로청년창업센터 입주기업 모집 안내",
+     "period": "2026-12-08 ~ 2026-12-22",
+     "start": "2026-12-08",
+     "deadline": "2026-12-22",
+     "date": "2026-12-18",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180008",
+     "sites": [
+      "kstartup"
+     ],
+     "links": {
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180008"
+     },
+     "first_seen": "2026-12-18"
+    },
+    {
+     "id": "KS_179992",
+     "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
+     "type": "교육 / 멘토링ㆍ컨설팅ㆍ교육",
+     "org": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
+     "period": "2026-12-14 ~ 2027-01-10",
+     "start": "2026-12-14",
+     "deadline": "2027-01-10",
+     "date": "2026-12-18",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179992",
+     "sites": [
+      "kstartup"
+     ],
+     "links": {
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179992"
+     },
+     "first_seen": "2026-12-18"
     },
     {
      "id": "KS_179997",
@@ -10959,48 +11085,6 @@
      ],
      "links": {
       "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179969"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
-     "id": "KS_179966",
-     "title": "2027년 대전광역시 서구 청년창업지원센터 입주기업 1차 모집 공고",
-     "type": "교육 / 시설ㆍ공간ㆍ보육",
-     "org": "대전광역시 서구 청년창업지원센터 운영",
-     "period": "2026-12-07 ~ 2026-12-18",
-     "start": "2026-12-07",
-     "deadline": "2026-12-18",
-     "date": "2026-12-08",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179966",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179966"
-     },
-     "first_seen": "2026-12-10"
-    },
-    {
-     "id": "KS_179931",
-     "title": "2027 상반기 중랑창업지원센터 신규 입주기업 모집",
-     "type": "지자체 / 시설ㆍ공간ㆍ보육",
-     "org": "중랑창업지원센터",
-     "period": "2026-12-04 ~ 2026-12-18",
-     "start": "2026-12-04",
-     "deadline": "2026-12-18",
-     "date": "2026-12-04",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179931",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179931"
      },
      "first_seen": "2026-12-10"
     },
@@ -11498,17 +11582,11 @@
      "발굴",
      "육성"
     ],
-    "partial_errors": [
-     "기술성장: GET 404"
-    ],
-    "failed_keywords": [
-     "기술성장"
-    ],
-    "kstartup_total": 84,
+    "kstartup_total": 85,
     "merged": 3,
     "counts": {
      "bizinfo": 125,
-     "kstartup": 39
+     "kstartup": 43
     }
    },
    "baseline": "2026-11-26"
