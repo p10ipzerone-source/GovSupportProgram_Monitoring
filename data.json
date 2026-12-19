@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:03+09:00",
+ "updated": "2026-12-19T23:56+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -10416,27 +10416,6 @@
      "first_seen": "2026-12-17"
     },
     {
-     "id": "PBLN_000000000123019",
-     "title": "[인천] 2026년 7차 중소기업육성자금 지원 공고(기술전환지원 융자자금 신설)",
-     "type": "금융",
-     "org": "인천광역시 / 인천테크노파크",
-     "period": "예산 소진시까지",
-     "start": null,
-     "deadline": null,
-     "date": "2026-06-10",
-     "keywords": [
-      "육성"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123019",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123019"
-     },
-     "first_seen": "2026-12-17"
-    },
-    {
      "id": "PBLN_000000000122433",
      "title": "[대구] 2026년 (Pre)스타기업 육성사업 개별지원 유형별 특성화지원 통합 공고",
      "type": "경영",
@@ -10685,6 +10664,27 @@
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119834"
+     },
+     "first_seen": "2026-12-19"
+    },
+    {
+     "id": "PBLN_000000000119733",
+     "title": "[울산] 울주군 2026년 강소기업 육성 기술 혁신 지원사업 시행 공고",
+     "type": "기술",
+     "org": "울산광역시 / 울산경제일자리진흥원",
+     "period": "예산 소진시까지",
+     "start": null,
+     "deadline": null,
+     "date": "2026-03-19",
+     "keywords": [
+      "육성"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119733",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119733"
      },
      "first_seen": "2026-12-19"
     },
