@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:14+09:00",
+ "updated": "2026-12-21T01:03+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -10983,27 +10983,6 @@
      "first_seen": "2026-12-17"
     },
     {
-     "id": "KS_179983",
-     "title": "한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 20일까지)",
-     "type": "교육 / 시설ㆍ공간ㆍ보육",
-     "org": "한국항공대 창업보육센터 운영지원",
-     "period": "2026-12-08 ~ 2026-12-20",
-     "start": "2026-12-08",
-     "deadline": "2026-12-20",
-     "date": "2026-12-11",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179983",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179983"
-     },
-     "first_seen": "2026-12-11"
-    },
-    {
      "id": "KS_179965",
      "title": "2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집",
      "type": "민간 / 시설ㆍ공간ㆍ보육",
@@ -11539,11 +11518,11 @@
      "발굴",
      "육성"
     ],
-    "kstartup_total": 85,
+    "kstartup_total": 84,
     "merged": 3,
     "counts": {
      "bizinfo": 123,
-     "kstartup": 43
+     "kstartup": 42
     }
    },
    "baseline": "2026-11-26"
