@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:58+09:00",
+ "updated": "2026-12-21T19:23+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -7814,6 +7814,30 @@
    "error": null,
    "items": [
     {
+     "id": "13261",
+     "title": "2027년도 산업통상부 수출지원기반활용사업(긴급대응바우처) 참여기업 모집공고",
+     "type": "",
+     "date": "2026-12-21",
+     "period": "",
+     "deadline": null,
+     "notice": true,
+     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13261",
+     "js": "goDetail(13261)",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "id": "13260",
+     "title": "2027년도 산업통상부 수출지원기반활용사업(산업(패키지)바우처) 참여기업 모집공고",
+     "type": "",
+     "date": "2026-12-21",
+     "period": "",
+     "deadline": null,
+     "notice": true,
+     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13260",
+     "js": "goDetail(13260)",
+     "first_seen": "2026-12-21"
+    },
+    {
      "id": "8410",
      "title": "[상시모집] 수출지원기반활용사업(수출바우처) 수행기관 모집",
      "type": "",
@@ -8111,6 +8135,27 @@
       "KS_176076"
      ],
      "first_seen": "2026-11-26"
+    },
+    {
+     "id": "PBLN_000000000128490",
+     "title": "[서울] 노원구 청년가게 2호점 및 16호점 카페 청년창업자 모집 재공고",
+     "type": "창업",
+     "org": "서울특별시 / 기초자치단체",
+     "period": "2026-12-16 ~ 2026-12-30",
+     "start": "2026-12-16",
+     "deadline": "2026-12-30",
+     "date": "2026-12-21",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128490",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128490"
+     },
+     "first_seen": "2026-12-21"
     },
     {
      "id": "PBLN_000000000128456",
@@ -9049,25 +9094,46 @@
      "first_seen": "2026-12-19"
     },
     {
-     "id": "PBLN_000000000120234",
-     "title": "[광주] 2026년 청년창업특례보증 지원계획 공고",
-     "type": "금융",
-     "org": "광주광역시 / 직접수행",
-     "period": "예산 소진시까지",
-     "start": null,
-     "deadline": null,
-     "date": "2026-04-01",
+     "id": "PBLN_000000000128485",
+     "title": "2027년 수출지원기반활용사업 참여기업 모집 공고(산업통상부 소관 산업(패키지)바우처)",
+     "type": "수출",
+     "org": "산업통상부 / 대한무역투자진흥공사",
+     "period": "2026-12-21 ~ 2027-01-08",
+     "start": "2026-12-21",
+     "deadline": "2027-01-08",
+     "date": "2026-12-21",
      "keywords": [
-      "창업"
+      "바우처"
      ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120234",
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128485",
      "sites": [
       "bizinfo"
      ],
      "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120234"
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128485"
      },
-     "first_seen": "2026-12-19"
+     "first_seen": "2026-12-21"
+    },
+    {
+     "id": "PBLN_000000000128484",
+     "title": "2027년 수출지원기반활용사업 참여기업 모집 공고(산업통상부 소관 긴급대응바우처 1차)",
+     "type": "수출",
+     "org": "산업통상부 / 대한무역투자진흥공사",
+     "period": "2026-12-21 ~ 2027-01-08",
+     "start": "2026-12-21",
+     "deadline": "2027-01-08",
+     "date": "2026-12-21",
+     "keywords": [
+      "바우처"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128484",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128484"
+     },
+     "first_seen": "2026-12-21"
     },
     {
      "id": "PBLN_000000000128398",
@@ -10689,6 +10755,27 @@
      "first_seen": "2026-12-19"
     },
     {
+     "id": "KS_180018",
+     "title": "2027년 제조 창업 활성화 지원사업 주관기관 모집 공고 새로운게시글",
+     "type": "사업화",
+     "org": "",
+     "period": " ~ 2027-01-13",
+     "start": null,
+     "deadline": "2027-01-13",
+     "date": "",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180018",
+     "sites": [
+      "kstartup"
+     ],
+     "links": {
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180018"
+     },
+     "first_seen": "2026-12-21"
+    },
+    {
      "id": "KS_179999",
      "title": "2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고",
      "type": "행사ㆍ네트워크",
@@ -10811,27 +10898,6 @@
      ],
      "links": {
       "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180007"
-     },
-     "first_seen": "2026-12-18"
-    },
-    {
-     "id": "KS_179988",
-     "title": "2026년 서울창업허브 창동 성과공유회",
-     "type": "민간 / 시설ㆍ공간ㆍ보육",
-     "org": "서울창업허브 창동 운영",
-     "period": "2026-12-10 ~ 2026-12-21",
-     "start": "2026-12-10",
-     "deadline": "2026-12-21",
-     "date": "2026-12-18",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988"
      },
      "first_seen": "2026-12-18"
     },
@@ -10981,27 +11047,6 @@
       "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179987"
      },
      "first_seen": "2026-12-17"
-    },
-    {
-     "id": "KS_179965",
-     "title": "2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집",
-     "type": "민간 / 시설ㆍ공간ㆍ보육",
-     "org": "2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집",
-     "period": "2026-12-07 ~ 2026-12-21",
-     "start": "2026-12-07",
-     "deadline": "2026-12-21",
-     "date": "2026-12-09",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179965",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179965"
-     },
-     "first_seen": "2026-12-10"
     },
     {
      "id": "KS_179969",
@@ -11518,11 +11563,11 @@
      "발굴",
      "육성"
     ],
-    "kstartup_total": 84,
+    "kstartup_total": 80,
     "merged": 3,
     "counts": {
-     "bizinfo": 123,
-     "kstartup": 42
+     "bizinfo": 125,
+     "kstartup": 41
     }
    },
    "baseline": "2026-11-26"
