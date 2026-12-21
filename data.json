@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:03+09:00",
+ "updated": "2026-12-21T10:58+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -7838,6 +7838,18 @@
      "first_seen": "2026-11-26"
     },
     {
+     "id": "13256",
+     "title": "[KOTRA] 2027년 산업부 수출바우처사업(산업글로벌 진출역량 강화) 신청 설명회 안내",
+     "type": "",
+     "date": "2026-12-21",
+     "period": "",
+     "deadline": null,
+     "notice": false,
+     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13256",
+     "js": "goDetail(13256)",
+     "first_seen": "2026-12-21"
+    },
+    {
      "id": "13224",
      "title": "2026년 중기부 수출바우처사업 정산 일정 변경 공지(참여기업, 수행기관 필독)",
      "type": "",
@@ -8063,18 +8075,6 @@
      "notice": false,
      "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12835",
      "js": "goDetail(12835)",
-     "first_seen": "2026-11-26"
-    },
-    {
-     "id": "12582",
-     "title": "[KOTRA] 2026년 산업부 수출바우처사업(긴급지원 바우처 4차) 온라인 신청 설명회 안내",
-     "type": "",
-     "date": "2026-07-10",
-     "period": "",
-     "deadline": null,
-     "notice": false,
-     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12582",
-     "js": "goDetail(12582)",
      "first_seen": "2026-11-26"
     }
    ],
@@ -9302,7 +9302,7 @@
     },
     {
      "id": "PBLN_000000000128431",
-     "title": "[충남] 천안시 2027년 바로셀로나 MWC 참여기업 모집 공고(글로벌 액셀러레이팅 지원사업)",
+     "title": "[충남] 천안시 2027년 바로셀로나 MWC 참여기업 모집 수정 공고(글로벌 액셀러레이팅 지원사업)",
      "type": "수출",
      "org": "충청남도 / 천안과학산업진흥원",
      "period": "2026-12-15 ~ 2026-12-23",
