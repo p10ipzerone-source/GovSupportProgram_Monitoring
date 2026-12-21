@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:23+09:00",
+ "updated": "2026-12-22T05:11+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -8289,27 +8289,6 @@
      "first_seen": "2026-12-16"
     },
     {
-     "id": "PBLN_000000000128381",
-     "title": "[강원] 삼척시 2027년 삼척형 청년 스타트업 창업 지원사업 참여자 추가 모집 공고",
-     "type": "창업",
-     "org": "강원특별자치도 / 기초자치단체",
-     "period": "2026-12-12 ~ 2026-12-21",
-     "start": "2026-12-12",
-     "deadline": "2026-12-21",
-     "date": "2026-12-14",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128381",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128381"
-     },
-     "first_seen": "2026-12-14"
-    },
-    {
      "id": "PBLN_000000000128347",
      "title": "[경남] 의령군 2027년 청년창업농 맞춤형 지원사업 공고",
      "type": "창업",
@@ -9094,6 +9073,27 @@
      "first_seen": "2026-12-19"
     },
     {
+     "id": "PBLN_000000000120234",
+     "title": "[광주] 2026년 청년창업특례보증 지원계획 공고",
+     "type": "금융",
+     "org": "광주광역시 / 직접수행",
+     "period": "예산 소진시까지",
+     "start": null,
+     "deadline": null,
+     "date": "2026-04-01",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120234",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120234"
+     },
+     "first_seen": "2026-12-22"
+    },
+    {
      "id": "PBLN_000000000128485",
      "title": "2027년 수출지원기반활용사업 참여기업 모집 공고(산업통상부 소관 산업(패키지)바우처)",
      "type": "수출",
@@ -9468,27 +9468,6 @@
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128140"
-     },
-     "first_seen": "2026-12-17"
-    },
-    {
-     "id": "PBLN_000000000128065",
-     "title": "2026년 문화기술 활용 콘텐츠개발ㆍ실증지원사업(글로벌 협력) 사업 공고(아시아문화기술실증센터 운영기반구축)",
-     "type": "경영",
-     "org": "문화체육관광부 / 광주정보문화산업진흥원",
-     "period": "2026-11-20 ~ 2026-12-21",
-     "start": "2026-11-20",
-     "deadline": "2026-12-21",
-     "date": "2026-11-23",
-     "keywords": [
-      "글로벌"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128065",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128065"
      },
      "first_seen": "2026-12-17"
     },
@@ -10608,27 +10587,6 @@
      "first_seen": "2026-12-17"
     },
     {
-     "id": "PBLN_000000000120618",
-     "title": "[충북] 충주시 2026년 중소기업육성기금 지원계획 변경 공고",
-     "type": "금융",
-     "org": "충청북도 / 기초자치단체",
-     "period": "예산 소진시까지",
-     "start": null,
-     "deadline": null,
-     "date": "2026-04-09",
-     "keywords": [
-      "육성"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120618",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120618"
-     },
-     "first_seen": "2026-12-17"
-    },
-    {
      "id": "PBLN_000000000120512",
      "title": "[울산] 2026년 1차 통상변화 대응 중소기업 육성자금 지원계획 변경 공고",
      "type": "금융",
@@ -10753,6 +10711,27 @@
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119733"
      },
      "first_seen": "2026-12-19"
+    },
+    {
+     "id": "PBLN_000000000118879",
+     "title": "[인천] 2026년 청년 창업가 육성 및 지원을 위한 청년창업 특례보증 지원사업 공고",
+     "type": "금융",
+     "org": "인천광역시 / 인천신용보증재단",
+     "period": "예산 소진시까지",
+     "start": null,
+     "deadline": null,
+     "date": "2026-02-25",
+     "keywords": [
+      "육성"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118879",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118879"
+     },
+     "first_seen": "2026-12-22"
     },
     {
      "id": "KS_180018",
@@ -11024,27 +11003,6 @@
      ],
      "links": {
       "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179910"
-     },
-     "first_seen": "2026-12-17"
-    },
-    {
-     "id": "KS_179987",
-     "title": "투자·금융·경제 분야 전문가와 함께하는 서리풀 창업 모자이크 토크콘서트",
-     "type": "민간 / 시설ㆍ공간ㆍ보육",
-     "org": "서초창업스테이션 운영 사업",
-     "period": "2026-12-11 ~ 2026-12-21",
-     "start": "2026-12-11",
-     "deadline": "2026-12-21",
-     "date": "2026-12-17",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179987",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179987"
      },
      "first_seen": "2026-12-17"
     },
@@ -11563,11 +11521,11 @@
      "발굴",
      "육성"
     ],
-    "kstartup_total": 80,
+    "kstartup_total": 79,
     "merged": 3,
     "counts": {
-     "bizinfo": 125,
-     "kstartup": 41
+     "bizinfo": 124,
+     "kstartup": 40
     }
    },
    "baseline": "2026-11-26"
