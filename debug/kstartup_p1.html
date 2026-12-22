@@ -397,7 +397,6 @@ gtag('config', 'UA-71469923-1');
 	    if (endPoint && endPoint.trim() !== "") {
 			subUrl = "?endPoint=" + encodeURIComponent(endPoint);
 	    }
-	    console.log("anyidAdaptor.ssoLoginPageSub :: subUrl : " + subUrl);
 	    
 	    if (!acrValues && acrValues.trim() == "") {
 			acrValues = "3" 
@@ -411,7 +410,6 @@ gtag('config', 'UA-71469923-1');
 			}
 			subUrl = subUrl + "acrValues=" + acrValues;
 	    }
-	    console.log("anyidAdaptor.ssoLoginPageSub :: ssoLoginPageSub : baseUrl+subUrl : " + baseUrl + "/" + subUrl);
 	    
 	    window.location.replace(baseUrl+subUrl);
 	}
@@ -433,9 +431,7 @@ gtag('config', 'UA-71469923-1');
 	/**/
 	anyidAdaptor.ssoLoginPage = function(endPoint, acrValues){
 	    endPoint = typeof endPoint !== 'undefined' ? endPoint : "/web/main/index.do";
-	    console.log("anyidAdaptor.ssoLoginPage :: endPoint : " + endPoint);
 	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/auth";
-	    console.log("anyidAdaptor.ssoLoginPage :: baseUrl : " + baseUrl);
 	    anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
 	}
 	
@@ -788,7 +784,6 @@ function openChatbot() {
 	    if (endPoint && endPoint.trim() !== "") {
 			subUrl = "?endPoint=" + encodeURIComponent(endPoint);
 	    }
-	    console.log("anyidAdaptor.ssoLoginPageSub :: subUrl : " + subUrl);
 	    
 	    if (!acrValues && acrValues.trim() == "") {
 			acrValues = "3" 
@@ -802,7 +797,6 @@ function openChatbot() {
 			}
 			subUrl = subUrl + "acrValues=" + acrValues;
 	    }
-	    console.log("anyidAdaptor.ssoLoginPageSub :: ssoLoginPageSub : baseUrl+subUrl : " + baseUrl + "/" + subUrl);
 	    
 	    window.location.replace(baseUrl+subUrl);
 	}
@@ -824,9 +818,7 @@ function openChatbot() {
 	/**/
 	anyidAdaptor.ssoLoginPage = function(endPoint, acrValues){
 	    endPoint = typeof endPoint !== 'undefined' ? endPoint : "/web/main/index.do";
-	    console.log("anyidAdaptor.ssoLoginPage :: endPoint : " + endPoint);
 	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/auth";
-	    console.log("anyidAdaptor.ssoLoginPage :: baseUrl : " + baseUrl);
 	    anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
 	}
 	
@@ -2375,7 +2367,7 @@ function openChatbot() {
 											<ul>
 												<li>2027년 제조 창업 활성화 지원사업 주관기관 모집 공고</li>
 												<li>창업진흥원</li>
-												<li>조회 1,316</li>
+												<li>조회 4,038</li>
 											</ul>
 										</div>
 									</a>
@@ -2399,7 +2391,7 @@ function openChatbot() {
 											<ul>
 												<li>모두의 창업 프로젝트</li>
 												<li>창업진흥원</li>
-												<li>조회 19,495</li>
+												<li>조회 20,892</li>
 											</ul>
 										</div>
 									</a>
@@ -2423,7 +2415,7 @@ function openChatbot() {
 											<ul>
 												<li>초격차 스타트업 프로젝트</li>
 												<li>창업진흥원</li>
-												<li>조회 18,065</li>
+												<li>조회 19,245</li>
 											</ul>
 										</div>
 									</a>
@@ -2447,7 +2439,7 @@ function openChatbot() {
 											<ul>
 												<li>글로벌스타트업페스티벌(컴업)</li>
 												<li>창업진흥원</li>
-												<li>조회 34,044</li>
+												<li>조회 34,859</li>
 											</ul>
 										</div>
 									</a>
@@ -2471,7 +2463,7 @@ function openChatbot() {
 											<ul>
 												<li>2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고</li>
 												<li>창업진흥원</li>
-												<li>조회 27,194</li>
+												<li>조회 27,993</li>
 											</ul>
 										</div>
 									</a>
@@ -2495,7 +2487,7 @@ function openChatbot() {
 											<ul>
 												<li>2027년 창업중심대학 신규 주관기관 모집공고</li>
 												<li>창업진흥원</li>
-												<li>조회 32,726</li>
+												<li>조회 33,610</li>
 											</ul>
 										</div>
 									</a>
@@ -2519,7 +2511,7 @@ function openChatbot() {
 											<ul>
 												<li>2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고</li>
 												<li>창업진흥원</li>
-												<li>조회 39,531</li>
+												<li>조회 40,243</li>
 											</ul>
 										</div>
 									</a>
@@ -2543,7 +2535,7 @@ function openChatbot() {
 											<ul>
 												<li>민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 </li>
 												<li>창업진흥원</li>
-												<li>조회 118,420</li>
+												<li>조회 118,947</li>
 											</ul>
 										</div>
 									</a>
@@ -2567,7 +2559,7 @@ function openChatbot() {
 											<ul>
 												<li>2026년 팁스(TIPS) 창업기업 지원계획 수정 공고</li>
 												<li>창업진흥원</li>
-												<li>조회 266,241</li>
+												<li>조회 267,055</li>
 											</ul>
 										</div>
 									</a>
@@ -2591,7 +2583,7 @@ function openChatbot() {
 											<ul>
 												<li>2026년 중앙부처 및 지자체 창업지원사업 통합공고</li>
 												<li>창업진흥원</li>
-												<li>조회 377,499</li>
+												<li>조회 378,252</li>
 											</ul>
 										</div>
 									</a>
@@ -2615,7 +2607,7 @@ function openChatbot() {
 											<ul>
 												<li>Announcement on Application for Recommendations for the “Startup Korea Special Visa”</li>
 												<li>창업진흥원</li>
-												<li>조회 170,715</li>
+												<li>조회 171,160</li>
 											</ul>
 										</div>
 									</a>
@@ -2964,7 +2956,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-21</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-18</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-17</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 960</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 3,881</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3004,7 +2996,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-21</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-18</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-03</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 753</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 2,700</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3044,7 +3036,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-21</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-29</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-13</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 1,316</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 4,038</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3083,7 +3075,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-18</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-15</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-28</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 9,429</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 10,370</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3122,7 +3114,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-18</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-16</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-29</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 6,803</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 7,570</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3161,7 +3153,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-18</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-16</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-23</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 5,569</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 6,269</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3200,7 +3192,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-18</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-17</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-04</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 5,429</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 6,023</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3210,6 +3202,45 @@ function openChatbot() {
 													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(180007);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
 														</div>
 												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(180007);" title="[홍익대학교(세종) 지역 청년&amp;학생  창업 부트캠프「HIVE : Local Value Creator」 신청자 모집 새창열기" ><i class="xi-external-link"></i></button>
+											</div>
+										</div>
+									</div>
+								</li>
+							<li class="notice">
+									<!--공지글-->
+									<div class="inner">
+										<div class="right">
+											<div class="top">
+												<span class="flag agency"> 민간</span>
+													<span class="flag type03">
+													시설ㆍ공간ㆍ보육</span>
+						
+												<span class="flag day">D-1</span>
+															<p class="date"></p>
+											</div>
+											<div class="middle">
+												<a href='javascript:go_view(179988);'>
+													<div class="tit_wrap">
+														<p class="tit">2026년 서울창업허브 창동 성과공유회</p>
+														</div>
+												</a>
+											</div>
+											<div class="bottom">
+												<span class="list"><i class="xi-info-o pr5"></i>서울창업허브 창동 운영</span>
+												<span class="list"><i class="xi-info-o pr5"></i>서울창업허브 창동</span>
+												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-18</span>
+												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-10</span>
+												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-23</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 5,521</span>
+											</div>
+										</div>
+										<div class="left">
+											<div class="left_inner">
+												<div id="179988_scrap_div">
+													<input type="hidden" name="scrap_list_bizPbancNm" value="2026년 서울창업허브 창동 성과공유회" />
+													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(179988);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
+														</div>
+												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(179988);" title="[2026년 서울창업허브 창동 성과공유회 새창열기" ><i class="xi-external-link"></i></button>
 											</div>
 										</div>
 									</div>
@@ -3239,7 +3270,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-18</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-08</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-22</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 10,983</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 12,665</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3278,7 +3309,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-18</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-15</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-31</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 7,460</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 8,202</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3317,7 +3348,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-18</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-11</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-12</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 8,162</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 8,997</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3356,7 +3387,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-18</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-14</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-10</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 5,545</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 6,132</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3395,7 +3426,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-17</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-14</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-30</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 10,210</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 11,146</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3434,7 +3465,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-17</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-21</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-28</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 12,708</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 13,480</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3473,7 +3504,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-17</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-14</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-23</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 8,232</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 9,209</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3483,45 +3514,6 @@ function openChatbot() {
 													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(179993);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
 														</div>
 												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(179993);" title="[실패하지 않는 사업계획서 작성 전략 : PSST 구조 완전 정복(제12차 DDM 벤처스타트업 아카데미) 새창열기" ><i class="xi-external-link"></i></button>
-											</div>
-										</div>
-									</div>
-								</li>
-							<li class="notice">
-									<!--공지글-->
-									<div class="inner">
-										<div class="right">
-											<div class="top">
-												<span class="flag agency"> 공공</span>
-													<span class="flag type03">
-													시설ㆍ공간ㆍ보육</span>
-						
-												<span class="flag day">D-9</span>
-															<p class="date"></p>
-											</div>
-											<div class="middle">
-												<a href='javascript:go_view(179976);'>
-													<div class="tit_wrap">
-														<p class="tit">(상시) 한전KDN 서울본부 창업지원공간 &#039;KDN 이음밸리&#039; 입주기업 모집</p>
-														</div>
-												</a>
-											</div>
-											<div class="bottom">
-												<span class="list"><i class="xi-info-o pr5"></i>(상시) 한전KDN 서울본부 창업지원공간 &#039;KDN 이음밸리&#039; 입주기업 모집</span>
-												<span class="list"><i class="xi-info-o pr5"></i>한전KDN(주)</span>
-												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-17</span>
-												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-09</span>
-												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-31</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 11,973</span>
-											</div>
-										</div>
-										<div class="left">
-											<div class="left_inner">
-												<div id="179976_scrap_div">
-													<input type="hidden" name="scrap_list_bizPbancNm" value="(상시) 한전KDN 서울본부 창업지원공간 &#039;KDN 이음밸리&#039; 입주기업 모집" />
-													<button title="스크랩 하기" class="btn_by-bk btn_myList" onclick='javascript:fnScrap(179976);' ><i class="xi-heart-o fz17 mt10"></i><span class="alt blind">스크랩</span></button>
-														</div>
-												<button class="btn_by-bk btn_Nwindow" onclick="javascript:go_view_blank(179976);" title="[(상시) 한전KDN 서울본부 창업지원공간 &#039;KDN 이음밸리&#039; 입주기업 모집 새창열기" ><i class="xi-external-link"></i></button>
 											</div>
 										</div>
 									</div>

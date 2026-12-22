@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:11+09:00",
+ "updated": "2026-12-22T12:50+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -10881,6 +10881,27 @@
      "first_seen": "2026-12-18"
     },
     {
+     "id": "KS_179988",
+     "title": "2026년 서울창업허브 창동 성과공유회",
+     "type": "민간 / 시설ㆍ공간ㆍ보육",
+     "org": "서울창업허브 창동 운영",
+     "period": "2026-12-10 ~ 2026-12-23",
+     "start": "2026-12-10",
+     "deadline": "2026-12-23",
+     "date": "2026-12-18",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988",
+     "sites": [
+      "kstartup"
+     ],
+     "links": {
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988"
+     },
+     "first_seen": "2026-12-22"
+    },
+    {
      "id": "KS_180008",
      "title": "2027년도 종로청년창업센터 입주기업 모집 안내",
      "type": "공공 / 시설ㆍ공간ㆍ보육",
@@ -11521,11 +11542,11 @@
      "발굴",
      "육성"
     ],
-    "kstartup_total": 79,
+    "kstartup_total": 80,
     "merged": 3,
     "counts": {
      "bizinfo": 124,
-     "kstartup": 40
+     "kstartup": 41
     }
    },
    "baseline": "2026-11-26"
