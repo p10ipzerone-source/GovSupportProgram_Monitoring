@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:15+09:00",
+ "updated": "2026-12-23T21:10+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -7862,6 +7862,18 @@
      "first_seen": "2026-11-26"
     },
     {
+     "id": "13359",
+     "title": "[KOTRA] 2027년 산업부 수출바우처사업(산업글로벌 진출역량 강화) 신청 설명회-2차&3차 안내",
+     "type": "",
+     "date": "2026-12-23",
+     "period": "",
+     "deadline": null,
+     "notice": false,
+     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13359",
+     "js": "goDetail(13359)",
+     "first_seen": "2026-12-23"
+    },
+    {
      "id": "13256",
      "title": "[KOTRA] 2027년 산업부 수출바우처사업(산업글로벌 진출역량 강화) 신청 설명회 안내",
      "type": "",
@@ -8087,18 +8099,6 @@
      "notice": false,
      "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12866",
      "js": "goDetail(12866)",
-     "first_seen": "2026-11-26"
-    },
-    {
-     "id": "12835",
-     "title": "디자인개발분야 검수평가 결과보고서 안내(202608)",
-     "type": "",
-     "date": "2026-08-19",
-     "period": "",
-     "deadline": null,
-     "notice": false,
-     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=12835",
-     "js": "goDetail(12835)",
      "first_seen": "2026-11-26"
     }
    ],
@@ -8391,16 +8391,11 @@
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128233",
      "sites": [
-      "bizinfo",
-      "kstartup"
+      "bizinfo"
      ],
      "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128233",
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941"
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128233"
      },
-     "alt_ids": [
-      "KS_179941"
-     ],
      "first_seen": "2026-12-10"
     },
     {
@@ -9816,6 +9811,27 @@
      "first_seen": "2026-12-17"
     },
     {
+     "id": "PBLN_000000000128519",
+     "title": "[경기] 군포시 2027년 중소기업 육성자금 지원계획 공고",
+     "type": "금융",
+     "org": "경기도 / 기초자치단체",
+     "period": "연중 수시 접수",
+     "start": null,
+     "deadline": null,
+     "date": "2026-12-23",
+     "keywords": [
+      "육성"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128519",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128519"
+     },
+     "first_seen": "2026-12-23"
+    },
+    {
      "id": "PBLN_000000000128503",
      "title": "[울산] 2027년 농어촌육성기금 융자계획 공고",
      "type": "금융",
@@ -10656,25 +10672,25 @@
      "first_seen": "2026-12-19"
     },
     {
-     "id": "PBLN_000000000119733",
-     "title": "[울산] 울주군 2026년 강소기업 육성 기술 혁신 지원사업 시행 공고",
-     "type": "기술",
-     "org": "울산광역시 / 울산경제일자리진흥원",
-     "period": "예산 소진시까지",
+     "id": "KS_180009",
+     "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고 새로운게시글",
+     "type": "사업화",
+     "org": "",
+     "period": " ~ 2027-12-31",
      "start": null,
-     "deadline": null,
-     "date": "2026-03-19",
+     "deadline": "2027-12-31",
+     "date": "",
      "keywords": [
-      "육성"
+      "창업"
      ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119733",
+     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009",
      "sites": [
-      "bizinfo"
+      "kstartup"
      ],
      "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119733"
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009"
      },
-     "first_seen": "2026-12-19"
+     "first_seen": "2026-12-23"
     },
     {
      "id": "KS_179999",
@@ -10740,6 +10756,27 @@
      "first_seen": "2026-12-10"
     },
     {
+     "id": "KS_180026",
+     "title": "2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고",
+     "type": "지자체 / 창업교육",
+     "org": "2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고",
+     "period": "2026-12-23 ~ 2027-01-18",
+     "start": "2026-12-23",
+     "deadline": "2027-01-18",
+     "date": "2026-12-23",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180026",
+     "sites": [
+      "kstartup"
+     ],
+     "links": {
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180026"
+     },
+     "first_seen": "2026-12-23"
+    },
+    {
      "id": "KS_180017",
      "title": "[서울시립대학교 캠퍼스타운] 2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집",
      "type": "교육 / 시설ㆍ공간ㆍ보육",
@@ -10799,27 +10836,6 @@
      ],
      "links": {
       "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180002"
-     },
-     "first_seen": "2026-12-18"
-    },
-    {
-     "id": "KS_180005",
-     "title": "2026 실험실 창업기업 투자유치 역량 고도화 데모데이 투자자 모집",
-     "type": "민간 / 행사ㆍ네트워크",
-     "org": "주식회사 내비온",
-     "period": "2026-12-16 ~ 2026-12-23",
-     "start": "2026-12-16",
-     "deadline": "2026-12-23",
-     "date": "2026-12-18",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180005",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180005"
      },
      "first_seen": "2026-12-18"
     },
@@ -11443,8 +11459,8 @@
      "발굴",
      "육성"
     ],
-    "kstartup_total": 78,
-    "merged": 4,
+    "kstartup_total": 79,
+    "merged": 3,
     "counts": {
      "bizinfo": 121,
      "kstartup": 40
