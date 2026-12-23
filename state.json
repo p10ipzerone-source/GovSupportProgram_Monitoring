@@ -922,10 +922,15 @@
   "bizinfo:PBLN_000000000128495": "fmxgugame",
   "bizinfo:PBLN_000000000128503": "fmxgugame",
   "bizinfo:KS_180017": "fmxgugame",
-  "bizinfo:KS_180022": "fmxgugame"
+  "bizinfo:KS_180022": "fmxgugame",
+  "bizinfo:PBLN_000000000118445": "fmxgugame",
+  "bizinfo:PBLN_000000000118917": "fmxgugame",
+  "bizinfo:PBLN_000000000119051": "fmxgugame",
+  "bizinfo:PBLN_000000000119170": "fmxgugame",
+  "bizinfo:PBLN_000000000119373": "fmxgugame"
  },
  "marks": {},
- "updatedAt": "2026-12-23T00:02:36.829Z",
+ "updatedAt": "2026-12-23T04:39:29.455Z",
  "keywords": {
   "bizinfo": [
    "TIPS",
