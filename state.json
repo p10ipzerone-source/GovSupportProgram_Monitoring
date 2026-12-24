@@ -936,7 +936,7 @@
   "bizinfo:PBLN_000000000118122": "fmxgugame"
  },
  "marks": {},
- "updatedAt": "2026-12-24T04:07:50.405Z",
+ "updatedAt": "2026-12-24T05:29:40.974Z",
  "keywords": {
   "bizinfo": [
    "TIPS",
@@ -957,5 +957,8 @@
    "memo": ""
   }
  ],
- "links": {}
+ "links": {},
+ "stars": {
+  "bizinfo:KS_180009": "2026-12-24"
+ }
 }
