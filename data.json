@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:38+09:00",
+ "updated": "2026-12-24T19:14+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -8339,10 +8339,10 @@
      ],
      "links": {
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128450",
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180006"
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030"
      },
      "alt_ids": [
-      "KS_180006"
+      "KS_180030"
      ],
      "first_seen": "2026-12-17"
     },
@@ -10746,27 +10746,6 @@
      "first_seen": "2026-12-22"
     },
     {
-     "id": "KS_180022",
-     "title": "호서대학교 서울창업보육센터 신규입주모집 공고",
-     "type": "교육 / 시설ㆍ공간ㆍ보육",
-     "org": "창업보육센터 지원",
-     "period": "2026-12-22 ~ 2026-12-24",
-     "start": "2026-12-22",
-     "deadline": "2026-12-24",
-     "date": "2026-12-22",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180022",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180022"
-     },
-     "first_seen": "2026-12-22"
-    },
-    {
      "id": "KS_180002",
      "title": "중앙대학교 지역연계 창업역량 강화 프로그램 참가팀 모집",
      "type": "민간 / 멘토링ㆍ컨설팅ㆍ교육",
@@ -11407,11 +11386,11 @@
      "발굴",
      "육성"
     ],
-    "kstartup_total": 80,
+    "kstartup_total": 79,
     "merged": 5,
     "counts": {
      "bizinfo": 119,
-     "kstartup": 41
+     "kstartup": 40
     }
    },
    "baseline": "2026-11-26"
