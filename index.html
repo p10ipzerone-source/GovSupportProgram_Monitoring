@@ -61,6 +61,49 @@
   .side .hint{font-size:11.5px;color:var(--sub);padding:8px 8px 2px;line-height:1.4}
   .item[draggable=true]{cursor:grab}
   .item.cursor{outline:2px solid var(--accent);outline-offset:1px}
+  /* 10. 즉시 눌림 상태 (짧게) */
+  button:not(:disabled):active{transform:scale(.96)}
+  button{transition:transform .08s ease}
+  #btnRefresh.busy{opacity:.85}
+  .spin{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .skel{background:linear-gradient(90deg,var(--card) 25%,var(--hover) 50%,var(--card) 75%);background-size:200% 100%;animation:shimmer 1.2s linear infinite;border:1px solid var(--line);border-radius:10px}
+  .skel.card{height:64px}
+  @keyframes shimmer{to{background-position:-200% 0}}
+  /* 1. 확인 토스트: 체크가 그려지고 가볍게 퍼짐, 5. 마스크로 등장 */
+  .toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);z-index:70;display:flex;align-items:center;gap:8px;background:var(--bulk-bg);color:var(--bulk-ink);padding:9px 16px 9px 10px;border-radius:22px;font-size:13.5px;box-shadow:var(--shadow);pointer-events:none;opacity:0;clip-path:inset(0 50% 0 50% round 22px)}
+  .toast.show{animation:toastIn .32s cubic-bezier(.2,.8,.2,1) forwards}
+  .toast:not(.show){transition:opacity .25s;opacity:0}
+  @keyframes toastIn{from{opacity:1;clip-path:inset(0 50% 0 50% round 22px)}to{opacity:1;clip-path:inset(0 0 0 0 round 22px)}}
+  .tCheck{position:relative;width:22px;height:22px;border-radius:50%;background:var(--green);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+  .tCheck svg{width:15px;height:15px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:24;stroke-dashoffset:24}
+  .toast.show .tCheck svg{animation:draw .35s .12s ease-out forwards}
+  .toast.show .tCheck::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 0 var(--green);animation:pulse .6s .12s ease-out}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes pulse{from{box-shadow:0 0 0 0 rgba(29,138,78,.55)}to{box-shadow:0 0 0 10px rgba(29,138,78,0)}}
+  #sync.ok::before{content:"✓ ";color:var(--green);display:inline-block;animation:popIn .3s ease-out}
+  /* 3. 아이콘 전환: scale + blur + crossfade */
+  .starBtn.pop,.themeBtn .ico.pop{display:inline-block;animation:popIn .26s ease-out}
+  @keyframes popIn{from{transform:scale(.55);filter:blur(3px);opacity:0}to{transform:scale(1);filter:blur(0);opacity:1}}
+  /* 5. 패널 등장: 마스크 리빌 */
+  .cal.reveal{animation:maskDown .38s cubic-bezier(.2,.8,.2,1)}
+  @keyframes maskDown{from{clip-path:inset(0 0 100% 0 round 12px)}to{clip-path:inset(0 0 0 0 round 12px)}}
+  .helpBox{animation:maskIn .24s cubic-bezier(.2,.8,.2,1)}
+  @keyframes maskIn{from{clip-path:inset(8% 8% 8% 8% round 12px);opacity:.4}to{clip-path:inset(0 0 0 0 round 12px);opacity:1}}
+  /* 8. 피츠: 자주 누르는 타깃 키우기 */
+  .starBtn{min-width:34px;min-height:34px;font-size:20px}
+  .item .sel{width:18px;height:18px}
+  @media (pointer:coarse){
+    .acts .naBtn,.acts select,.starBtn,.side .fd,.kbd,.chip2{min-height:44px}
+    .starBtn{min-width:44px}
+    .item .sel{width:24px;height:24px}
+  }
+  /* 모션 줄이기 설정을 켠 사용자에겐 애니메이션 없이 즉시 */
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+    .toast.show{clip-path:none}
+    .skel{animation:none}
+  }
   .item.starred{box-shadow:inset 3px 0 0 #f5b301}
   .starBtn{border:none;background:transparent;font-size:19px;line-height:1;padding:2px 4px;color:var(--sub)}
   .starBtn:hover{color:#f5b301;background:var(--hover)}
@@ -115,7 +158,7 @@
   .kbd{font-size:12px;color:var(--sub);border:1px solid var(--line);border-radius:6px;padding:3px 8px;white-space:nowrap;background:var(--card)}
   .kbd:hover{border-color:var(--accent);color:var(--accent)}
   .kbd small{opacity:.6;margin-left:3px}
-  .helpPop{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}
+  .helpPop{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.4);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center}
   .helpBox{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:16px 18px;width:min(420px,92vw)}
   .helpHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:15px}
   .helpBox table{width:100%;border-collapse:collapse;font-size:13.5px}
@@ -236,7 +279,7 @@
   .empty{color:var(--sub);text-align:center;padding:40px 0}
   .sync{font-size:12px;color:var(--sub)}
   dialog{border:1px solid var(--line);border-radius:12px;max-width:460px;width:92%;background:var(--card);color:var(--ink)}
-  dialog::backdrop{background:rgba(0,0,0,.45)}
+  dialog::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(3px)}
   dialog input{width:100%;font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;margin:4px 0 10px;background:var(--input);color:var(--ink)}
   dialog p{font-size:13px;color:var(--sub);line-height:1.5}
   @media (max-width:640px){ .item{flex-wrap:wrap} .acts{width:100%;justify-content:flex-end} }
@@ -255,7 +298,8 @@
   </div>
   <nav id="tabs"></nav>
 </header>
-<main id="main"></main>
+<main id="main"><div class="layout"><aside class="side"><div class="sbox skel" style="height:120px"></div><div class="sbox skel" style="height:90px"></div></aside>
+  <section><div class="skel" style="height:36px;margin-bottom:12px"></div><div class="list"><div class="skel card"></div><div class="skel card"></div><div class="skel card"></div><div class="skel card"></div></div></section></div></main>
 
 <dialog id="dlg">
   <h3 style="margin-top:0">설정</h3>
@@ -372,7 +416,7 @@ function card(tab, it, inFolderView) {
       ${noteBox}
     </div>
     <div class="acts">
-      <button class="starBtn ${U.stars && U.stars[k] ? "on" : ""}" data-act="star" data-k="${esc(k)}" title="별표 (S)">${U.stars && U.stars[k] ? "★" : "☆"}</button>
+      <button class="starBtn ${U.stars && U.stars[k] ? "on" : ""} ${popKey === k ? "pop" : ""}" data-act="star" data-k="${esc(k)}" title="별표 (S)">${U.stars && U.stars[k] ? "★" : "☆"}</button>
       <select data-act="move" data-k="${esc(k)}" title="폴더로 이동">
         <option value="">${fid ? "폴더에서 빼기" : "폴더로 이동"}</option>
         ${folders.map((f) => `<option value="${esc(f.id)}" ${f.id === fid ? "selected" : ""}>${ico(f)} ${esc(f.name)}</option>`).join("")}
@@ -732,7 +776,7 @@ document.addEventListener("click", (e) => {
     view.company = c.id; view.special = null; selected.clear();
     return changed();
   }
-  if (a === "star") { toggleStar(t.dataset.k); return changed(); }
+  if (a === "star") { toggleStar(t.dataset.k); popNext(t.dataset.k); return changed(); }
   if (a === "openStar") { view.special = "star"; view.company = null; cursorK = null; selected.clear(); return render(); }
   if (a === "calPrev" || a === "calNext" || a === "calToday") {
     const [y, mo] = calMonth();
@@ -744,7 +788,11 @@ document.addEventListener("click", (e) => {
   if (a === "calKind") { const k = view.calKinds || { start: true, end: true, expect: true }; k[t.dataset.v] = !k[t.dataset.v]; view.calKinds = k; return renderCalOnly(); }
   if (a === "calDay") { view.calDay = t.dataset.d; view.calAll = false; return renderCalOnly(); }
   if (a === "calAll") { view.calAll = !view.calAll; return renderCalOnly(); }
-  if (a === "calToggle") { view.calOpen = !view.calOpen; return renderCalOnly(); }
+  if (a === "calToggle") {
+    view.calOpen = !view.calOpen; renderCalOnly();
+    if (view.calOpen) document.getElementById("cal")?.classList.add("reveal"), setTimeout(() => document.getElementById("cal")?.classList.remove("reveal"), 500);
+    return;
+  }
   if (a === "calGo") { if (t.dataset.href) window.open(t.dataset.href, "_blank", "noopener"); return; }
   if (a === "openCo") { view.special = null; view.company = t.dataset.co; editingNote = null; selected.clear(); return render(); }
   if (a === "closeCo") { view.company = null; return render(); }
@@ -815,6 +863,7 @@ document.addEventListener("click", (e) => {
     const k = t.dataset.k, ta = document.querySelector(`[data-note="${CSS.escape(k)}"]`);
     const d = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
     U.marks[k] = { note: ta.value.trim(), at: U.marks[k]?.at || d };
+    toast("해당없음으로 표시");
     editingNote = null;
     return changed();
   }
@@ -837,14 +886,17 @@ document.addEventListener("change", (e) => {
     let v = t.value;
     if (!v) return;
     if (v === "__new") { const f = newFolder(view.tab); if (!f) return render(); v = f.id; }
+    const n = selected.size;
     selected.forEach((k) => { if (v === "__none") delete U.assign[k]; else U.assign[k] = v; });
     selected.clear();
+    toast(`${n}개 → ${v === "__none" ? "미분류" : fName(view.tab, v)}`);
     return changed();
   }
   if (a === "move") {
     let v = t.value;
     if (v === "__new") { const f = newFolder(view.tab); if (!f) return render(); v = f.id; }
     if (v) U.assign[t.dataset.k] = v; else delete U.assign[t.dataset.k];
+    toast(`→ ${v ? fName(view.tab, v) : "미분류"}`);
     return changed();
   }
   if (a === "center") { view.center = t.value; return render(); }
@@ -923,6 +975,20 @@ document.addEventListener("keydown", (e) => { if (e.key === "Escape") closePicke
 addEventListener("scroll", (e) => { const p = document.querySelector(".picker"); if (p && !p.contains(e.target)) closePicker(); }, true);
 addEventListener("resize", closePicker);
 
+/* ───── 피드백: 확인 토스트 / 아이콘 전환 ───── */
+const fName = (tab, fid) => { const f = (U.folders[tab] || []).find((x) => x.id === fid); return f ? `${ico(f)} ${f.name}` : "미분류"; };
+let toastTimer = null;
+function toast(msg) {
+  let el = document.querySelector(".toast");
+  if (!el) { el = document.createElement("div"); el.className = "toast"; document.body.appendChild(el); }
+  el.innerHTML = `<span class="tCheck"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>${esc(msg)}</span>`;
+  el.classList.remove("show"); void el.offsetWidth; el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 1800);
+}
+let popKey = null; // 방금 바뀐 별 아이콘 (다음 렌더에서만 전환 효과)
+function popNext(k) { popKey = k; setTimeout(() => (popKey = null), 400); }
+
 /* ───── 키보드 단축키 ───── */
 const HELP = [
   ["↑ / ↓", "공고 사이 이동"],
@@ -989,6 +1055,7 @@ document.addEventListener("keydown", (e) => {
     const on = !ks.every((k) => U.stars && U.stars[k]);
     U.stars = U.stars || {};
     ks.forEach((k) => { if (on) U.stars[k] = U.stars[k] || new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); else delete U.stars[k]; });
+    if (ks.length === 1) popNext(ks[0]); else toast(`${ks.length}개 별표 ${on ? "추가" : "해제"}`);
     const ck = cursorK; changed(); moveCursor(ck, false);
     return;
   }
@@ -1003,6 +1070,7 @@ document.addEventListener("keydown", (e) => {
     e.preventDefault();
     const rest = keys.filter((k) => !ks.includes(k)), next = rest[Math.min(Math.max(0, i), rest.length - 1)] || null;
     ks.forEach((k) => unlink(k, view.company));
+    toast(`${ks.length}개 연결 해제`);
     selected.clear(); cursorK = next;
     return changed();
   }
@@ -1077,6 +1145,7 @@ document.addEventListener("drop", (e) => {
     e.preventDefault();
     const keys = selected.has(dragK) ? [...selected] : [dragK];
     linkTo(keys, co.dataset.codrop);
+    toast(`${keys.length}개 → 🏢 ${(U.companies.find((c) => c.id === co.dataset.codrop) || {}).name || ""} 연결`);
     if (selected.has(dragK)) selected.clear();
     dragK = null; clearDnD();
     return changed();
@@ -1102,6 +1171,7 @@ document.addEventListener("drop", (e) => {
   keys.forEach((k) => { if (fid) U.assign[k] = fid; else delete U.assign[k]; });
   if (selected.has(dragK)) selected.clear();
   dragK = null;
+  if (keys.length) toast(`${keys.length}개 → ${fName(view.tab, fid)}`);
   changed();
 });
 
@@ -1123,6 +1193,7 @@ const b64 = (s) => btoa(unescape(encodeURIComponent(s)));
 const unb64 = (s) => decodeURIComponent(escape(atob(s.replace(/\n/g, ""))));
 let stateSha = null, syncTimer = null;
 const setSync = (t) => ($("#sync").textContent = t);
+function syncPulse() { const el = $("#sync"); el.classList.remove("ok"); void el.offsetWidth; el.classList.add("ok"); }
 
 async function pullState() {
   const { tok } = cfg();
@@ -1146,7 +1217,7 @@ async function pullState() {
     const remote = JSON.parse(unb64(j.content));
     if ((remote.updatedAt || "") >= (U.updatedAt || "")) { U = remote; ls.set("spm_user", U); }
     else scheduleSync();
-    setSync("동기화됨");
+    setSync("동기화됨"); syncPulse();
   } catch (e) { setSync("동기화 실패 (토큰 권한 확인)"); }
 }
 function scheduleSync() {
@@ -1167,7 +1238,7 @@ async function pushState(retry = true) {
     }
     if (!r.ok) throw new Error(r.status);
     stateSha = (await r.json()).content.sha;
-    setSync("동기화됨");
+    setSync("동기화됨"); syncPulse();
   } catch (e) { setSync("저장소 저장 실패 (브라우저엔 저장됨)"); }
 }
 
@@ -1199,10 +1270,13 @@ async function loadData() {
   }
 }
 
-function applyThemeBtn() { $("#btnTheme").textContent = document.documentElement.dataset.theme === "dark" ? "☀️" : "🌙"; }
+function applyThemeBtn(anim) {
+  const b = $("#btnTheme");
+  b.innerHTML = `<span class="ico ${anim ? "pop" : ""}">${document.documentElement.dataset.theme === "dark" ? "☀️" : "🌙"}</span>`;
+}
 $("#btnTheme").onclick = () => {
   const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-  document.documentElement.dataset.theme = t; ls.set("spm_theme", t); applyThemeBtn();
+  document.documentElement.dataset.theme = t; ls.set("spm_theme", t); applyThemeBtn(true);
 };
 applyThemeBtn();
 $("#btnSet").onclick = () => { const c = cfg(); $("#inRepo").value = c.repo; $("#inTok").value = c.tok; $("#dlg").showModal(); };
@@ -1215,19 +1289,22 @@ $("#dlgSave").onclick = async () => {
 $("#btnRefresh").onclick = async () => {
   const { repo, tok } = cfg(), btn = $("#btnRefresh");
   if (!tok || !repo) return $("#btnSet").click();
-  btn.disabled = true; btn.textContent = "수집 요청 중...";
+  btn.disabled = true; btn.classList.add("busy");
+  const t0 = Date.now(), tick = () => { const s = Math.floor((Date.now() - t0) / 1000); btn.innerHTML = `<span class="spin"></span>수집 중 ${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+  tick(); const timer = setInterval(tick, 1000);
   const before = DATA?.updated;
   try {
     const r = await gh("actions/workflows/update.yml/dispatches", { method: "POST", body: JSON.stringify({ ref: "main" }) });
     if (!r.ok) throw new Error(`${r.status} ${await r.text()}`);
-    btn.textContent = "수집 중 (1~2분)...";
     for (let i = 0; i < 20; i++) {
       await new Promise((ok) => setTimeout(ok, 15000));
       await loadData();
       if (DATA?.updated !== before) break;
     }
+    if (DATA?.updated !== before) toast("새로 수집한 공고를 불러왔어");
   } catch (e) { $("#upd").textContent = "갱신 실패: " + e.message.slice(0, 120); }
-  btn.disabled = false; btn.textContent = "지금 갱신";
+  clearInterval(timer);
+  btn.disabled = false; btn.classList.remove("busy"); btn.textContent = "지금 갱신";
 };
 
 (async () => { await pullState(); await loadData(); })();
