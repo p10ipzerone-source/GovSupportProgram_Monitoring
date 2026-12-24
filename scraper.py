@@ -322,10 +322,11 @@ def bizinfo_params(keyword, page=1):
     }
 
 
-def bizinfo_fetch(keyword, page, slug):
+def bizinfo_fetch(keyword, page, slug, end_at="N"):
     """GET만 사용 (POST는 로그인 페이지로 튕김). 기업마당이 가끔 404를 돌려줘서 간격을 두고 재시도."""
     import time
     params = bizinfo_params(keyword, page)
+    params["schEndAt"] = end_at
     hdr = {"Referer": BIZINFO_LIST}
     last = None
     for wait in (0, 4, 10):
@@ -334,7 +335,7 @@ def bizinfo_fetch(keyword, page, slug):
         try:
             r = S.get(BIZINFO_LIST, params=params, headers=hdr, timeout=30)
             r.encoding = r.encoding if r.encoding and r.encoding.lower() != "iso-8859-1" else r.apparent_encoding
-            if page == 1:
+            if page == 1 and end_at == "N":
                 save_debug(f"bizinfo_{slug}_GET_{r.status_code}", r.text)
             if r.ok:
                 return r
@@ -430,6 +431,52 @@ def scrape_bizinfo_api(key):
             }
         )
     return {"items": items, "meta": {"keywords": KEYWORDS, "via": "api"}}
+
+
+def scrape_bizinfo_history(prev_hist):
+    """캘린더 '예상' 표시용: 같은 키워드로 마감된 공고까지 포함해 최근 13개월치 접수 일정을 모음.
+    하루 한 번만 새로 받음."""
+    import time
+    today = now_kst().date()
+    if prev_hist and (prev_hist.get("updated") or "")[:10] == today.isoformat() and prev_hist.get("keywords") == KEYWORDS:
+        return prev_hist
+    since = (today - timedelta(days=400)).isoformat()
+    items, errors = {}, []
+    for n, kw in enumerate(KEYWORDS):
+        if n:
+            time.sleep(1.5)
+        slug = re.sub(r"\W+", "_", kw)
+        for page in range(1, 6):
+            try:
+                r = bizinfo_fetch(kw, page, slug, end_at="")
+            except Exception as e:
+                errors.append(f"{kw}: {e}")
+                break
+            rows = [x for x in parse_tables(BeautifulSoup(r.text, "html.parser"), r.url) if x.get("title")]
+            old = 0
+            for x in rows:
+                period = x.get("period", "")
+                start, end = start_of(period), deadline_of(period)
+                if not start:
+                    continue
+                if start < since:
+                    old += 1
+                    continue
+                m = re.search(r"pblancId=([A-Z_0-9]+)", (x.get("_link") or "") + " " + (x.get("_js") or ""))
+                key = m.group(1) if m else x["title"]
+                it = items.setdefault(key, {
+                    "id": key, "title": x["title"], "start": start, "deadline": end, "keywords": [],
+                    "link": f"https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId={key}" if m else BIZINFO_LIST,
+                })
+                if kw not in it["keywords"]:
+                    it["keywords"].append(kw)
+            if len(rows) < 15 or old == len(rows):
+                break
+            time.sleep(0.8)
+    if errors and not items and prev_hist:
+        return prev_hist
+    return {"updated": now_kst().isoformat(timespec="minutes"), "keywords": KEYWORDS,
+            "items": sorted(items.values(), key=lambda i: i["start"]), "errors": errors}
 
 
 # ───────── 4. K-Startup (기업마당 탭에 합침) ─────────
@@ -747,6 +794,15 @@ def main():
 
         print(f"[{name}] ok={src['ok']} items={len(src['items'])} err={src['error']}")
         result["sources"][name] = src
+
+    # 캘린더용 과거 일정 (실패해도 직전 것 유지)
+    try:
+        result["history"] = scrape_bizinfo_history(prev.get("history"))
+        print(f"[history] items={len(result['history']['items'])} err={result['history'].get('errors')}")
+    except Exception:
+        traceback.print_exc()
+        if prev.get("history"):
+            result["history"] = prev["history"]
 
     DATA.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
 

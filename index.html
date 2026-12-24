@@ -61,6 +61,57 @@
   .side .hint{font-size:11.5px;color:var(--sub);padding:8px 8px 2px;line-height:1.4}
   .item[draggable=true]{cursor:grab}
   .item.cursor{outline:2px solid var(--accent);outline-offset:1px}
+  .item.starred{box-shadow:inset 3px 0 0 #f5b301}
+  .starBtn{border:none;background:transparent;font-size:19px;line-height:1;padding:2px 4px;color:var(--sub)}
+  .starBtn:hover{color:#f5b301;background:var(--hover)}
+  .starBtn.on{color:#f5b301}
+  .cal{margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .calHead{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+  .calTitle{border:none;background:transparent;font-weight:700;font-size:15px;padding:4px 2px}
+  .calNav{display:flex;align-items:center;gap:8px}
+  .calNav b{min-width:96px;text-align:center}
+  .calNav button{padding:3px 10px}
+  .calFilters{display:flex;gap:6px;margin-left:auto}
+  .chip2{font-size:12.5px;border-radius:14px;padding:4px 11px}
+  .chip2.on{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
+  .calLegend{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 8px}
+  .ctag{font-size:11.5px;border-radius:5px;padding:1px 7px;white-space:nowrap}
+  .ctag.start{background:var(--green-soft);color:var(--green)}
+  .ctag.end{background:var(--red-soft);color:var(--red)}
+  .ctag.expect{border:1px dashed var(--sub);color:var(--sub)}
+  .cgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+  .cwd{font-size:12px;font-weight:600;color:var(--sub);text-align:center;padding:6px 0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg)}
+  .cday{min-height:96px;padding:4px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:2px;min-width:0}
+  .cday.empty{background:var(--bg)}
+  .cday.today{background:var(--accent-soft)}
+  .cnum{font-size:12px;color:var(--sub);font-weight:600}
+  .cday.today .cnum{color:var(--accent)}
+  .sun,.sun .cnum{color:var(--red) !important}
+  .sat,.sat .cnum{color:var(--accent) !important}
+  .cev{display:block;width:100%;text-align:left;font-size:11.5px;border-radius:4px;padding:1px 5px;border:1px solid transparent;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.5}
+  .cev.start{background:var(--green-soft);color:var(--green)}
+  .cev.end{background:var(--red-soft);color:var(--red)}
+  .cev.expect{background:transparent;border:1px dashed var(--sub);color:var(--sub)}
+  .cev.isfav{font-weight:700;box-shadow:inset 2px 0 0 #f5b301}
+  .cmore{font-size:11px;color:var(--sub);padding-left:4px}
+  .cday:not(.empty){cursor:pointer}
+  .cday:not(.empty):hover{background:var(--hover)}
+  .cday.sel{outline:2px solid var(--accent);outline-offset:-2px}
+  .calFilters .sep{width:1px;height:18px;background:var(--line);margin:0 4px}
+  .chip2.kind.start.on{background:var(--green-soft);color:var(--green);border-color:var(--green-soft)}
+  .chip2.kind.end.on{background:var(--red-soft);color:var(--red);border-color:var(--red-soft)}
+  .chip2.kind.expect.on{background:transparent;color:var(--ink);border:1px dashed var(--sub)}
+  .chip2.kind:not(.on){opacity:.5;text-decoration:line-through}
+  .clistHead{display:flex;align-items:center;gap:8px;margin-top:14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  .clistHead small{color:var(--sub)}
+  .clistHead button{margin-left:auto;font-size:12.5px}
+  .clist{display:flex;flex-direction:column}
+  .crow{display:flex;gap:10px;align-items:center;text-align:left;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:7px 4px;background:transparent;font-size:13.5px}
+  .crow:hover{background:var(--hover)}
+  .cdate{width:72px;color:var(--sub);font-size:12.5px;flex-shrink:0}
+  .ctitle{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .cwas{font-size:11.5px;color:var(--sub);flex-shrink:0}
+  @media (max-width:760px){ .cday{min-height:64px} .cev{font-size:10px} .calFilters{margin-left:0} }
   .kbd{font-size:12px;color:var(--sub);border:1px solid var(--line);border-radius:6px;padding:3px 8px;white-space:nowrap;background:var(--card)}
   .kbd:hover{border-color:var(--accent);color:var(--accent)}
   .kbd small{opacity:.6;margin-left:3px}
@@ -310,7 +361,7 @@ function card(tab, it, inFolderView) {
     ? `<div class="noteEdit"><textarea data-note="${esc(k)}" placeholder="해당 안 되는 이유 (예: 업력 7년 초과, 지역 불일치)">${esc(mk?.note || "")}</textarea>
         <div style="display:flex;flex-direction:column;gap:4px"><button class="primary" data-act="noteSave" data-k="${esc(k)}">저장</button><button data-act="noteCancel">취소</button></div></div>`
     : mk ? `<div class="note" data-act="noteEdit" data-k="${esc(k)}" title="클릭해서 메모 수정">해당없음${mk.note ? ": " + esc(mk.note) : ""}${mk.at ? ` <span style="opacity:.6">(${esc(mk.at)})</span>` : ""}</div>` : "";
-  return `<div class="item ${mk ? "na" : ""} ${selected.has(k) ? "sel-on" : ""} ${cursorK === k ? "cursor" : ""}" draggable="true" data-drag="${esc(k)}">
+  return `<div class="item ${mk ? "na" : ""} ${selected.has(k) ? "sel-on" : ""} ${cursorK === k ? "cursor" : ""} ${U.stars && U.stars[k] ? "starred" : ""}" draggable="true" data-drag="${esc(k)}">
     <input type="checkbox" class="sel" data-sel="${esc(k)}" ${selected.has(k) ? "checked" : ""} title="선택 (Shift+클릭: 범위 선택)">
     ${ddayBox(it)}
     <div class="body">
@@ -321,6 +372,7 @@ function card(tab, it, inFolderView) {
       ${noteBox}
     </div>
     <div class="acts">
+      <button class="starBtn ${U.stars && U.stars[k] ? "on" : ""}" data-act="star" data-k="${esc(k)}" title="별표 (S)">${U.stars && U.stars[k] ? "★" : "☆"}</button>
       <select data-act="move" data-k="${esc(k)}" title="폴더로 이동">
         <option value="">${fid ? "폴더에서 빼기" : "폴더로 이동"}</option>
         ${folders.map((f) => `<option value="${esc(f.id)}" ${f.id === fid ? "selected" : ""}>${ico(f)} ${esc(f.name)}</option>`).join("")}
@@ -411,12 +463,14 @@ function setKeywords(list) {
 
 function renderSide() {
   const tab = view.tab, items = DATA.sources[tab]?.items || [];
-  const folders = U.folders[tab] || [], cur = view.company ? null : view.folder[tab] || "";
+  const folders = U.folders[tab] || [], cur = view.company || view.special ? null : view.folder[tab] || "";
   const countIn = (fid) => items.filter((it) => folderOf(tab, it) === fid && !(view.activeOnly && isClosed(it))).length;
   const fd = (fid, label, f) => f && renamingF === fid
     ? `<div class="fd on renaming"><span><i class="iconBtn">${ico(f)}</i><input class="renIn" data-renf="${esc(fid)}" value="${esc(f.name)}" maxlength="40"></span></div>`
     : `<button class="fd ${cur === fid ? "on" : ""}" data-act="openF" data-f="${esc(fid)}" data-drop="${esc(fid)}" ${f ? `draggable="true" data-fdrag="${esc(fid)}"` : ""}><span>${f ? `<i class="iconBtn" data-act="pickIcon" data-f="${esc(fid)}" title="아이콘 바꾸기">${ico(f)}</i>` : ""}${label}</span><small>${countIn(fid)}</small></button>`;
-  return `<div class="sbox"><div class="sh" title="공고를 끌어다 놓으면 폴더로 이동 · 폴더끼리 끌어서 순서 변경 · 두 번 클릭하면 이름 변경">폴더</div>
+  const starN = Object.keys(U.stars || {}).filter((k) => { const m = itemsByKey()[k]; return m && !(view.activeOnly && isClosed(m[1])); }).length;
+  return `<div class="sbox"><button class="fd ${view.special === "star" ? "on" : ""}" data-act="openStar"><span><i class="emo coIco">⭐</i>별표</span><small>${starN}</small></button></div>
+    <div class="sbox"><div class="sh" title="공고를 끌어다 놓으면 폴더로 이동 · 폴더끼리 끌어서 순서 변경 · 두 번 클릭하면 이름 변경">폴더</div>
     ${fd("", "미분류")}
     ${folders.map((f) => fd(f.id, esc(f.name), f)).join("")}
     <button class="fd add" data-act="addF">+ 폴더</button></div>
@@ -427,6 +481,11 @@ function renderSide() {
 
 /* ───── 기업 연결 ───── */
 const coLinks = (k) => (U.links && U.links[k]) || [];
+const starOf = (tab, it) => !!(U.stars && U.stars[key(tab, it.id)]);
+function toggleStar(k) {
+  U.stars = U.stars || {};
+  if (U.stars[k]) delete U.stars[k]; else U.stars[k] = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+}
 function itemsByKey() {
   const m = {};
   for (const [tab, src] of Object.entries(DATA.sources || {})) for (const it of src.items || []) m[key(tab, it.id)] = [tab, it];
@@ -481,7 +540,34 @@ function renderCompany() {
   </div>
   <section class="coList">${secs || `<div class="empty">연결된 공고가 없어.<br><small>공고를 왼쪽 "${esc(c.name)}"에 끌어다 놓으면 여기에 모여.</small></div>`}</section>`;
 }
-const renderMain = () => (view.company ? renderCompany() : renderTab());
+function renderStarred() {
+  const m = itemsByKey(), groups = {};
+  for (const k of Object.keys(U.stars || {})) {
+    if (!m[k]) continue;
+    const [tab, it] = m[k];
+    if (view.activeOnly && isClosed(it)) continue;
+    if (view.hideNa && markOf(tab, it)) continue;
+    if (view.q && !norm(it.title + " " + (it.type || "") + " " + (it.org || "")).includes(norm(view.q))) continue;
+    (groups[tab] = groups[tab] || []).push(it);
+  }
+  const score = (it) => { const d = dday(it.deadline); return d === null ? 9999 : d < 0 ? 10000 - d : d; };
+  visibleKeys = [];
+  const secs = Object.keys(SOURCES).filter((t) => groups[t]).map((t) => {
+    const list = groups[t].sort((a, b) => score(a) - score(b));
+    list.forEach((it) => visibleKeys.push(key(t, it.id)));
+    return `<div class="coSec">${favicon(SOURCES[t].site)}${esc(SOURCES[t].name)} <small>${list.length}</small></div>
+      <div class="list">${list.map((it) => card(t, it, false)).join("")}</div>`;
+  }).join("");
+  return `<div class="fhead"><h2>⭐ 별표한 공고</h2><span class="upd">모든 탭</span></div>
+  <div class="filters">
+    <input type="search" placeholder="별표한 공고 검색" value="${esc(view.q)}" data-act="q">
+    <label class="tg"><input type="checkbox" ${view.activeOnly ? "checked" : ""} data-act="activeOnly">진행중만</label>
+    <label class="tg"><input type="checkbox" ${view.hideNa ? "checked" : ""} data-act="hideNa">해당없음 숨기기</label>
+    <button class="kbd" data-act="help">⌨ 단축키 <small>Shift+?</small></button>
+  </div>
+  <section class="coList">${secs || `<div class="empty">별표한 공고가 없어.<br><small>공고 오른쪽 ☆을 누르거나 S 키로 별표할 수 있어.</small></div>`}</section>`;
+}
+const renderMain = () => (view.company ? renderCompany() : view.special === "star" ? renderStarred() : renderTab());
 
 // 검색 입력 중에는 입력칸은 그대로 두고 목록 부분만 바꿈 (한글 조합이 끊기지 않게)
 function renderListOnly() {
@@ -495,7 +581,7 @@ function renderListOnly() {
     else if (!cur && nxt) return false;
     return true;
   };
-  if (view.company) { const cur = document.querySelector("section .coList"), nxt = tmp.querySelector(".coList"); if (cur && nxt) cur.replaceWith(nxt); return; }
+  if (view.company || view.special) { const cur = document.querySelector("section .coList"), nxt = tmp.querySelector(".coList"); if (cur && nxt) cur.replaceWith(nxt); return; }
   swap(".list");
   const sa = document.querySelector('[data-act="selAll"]'), saN = tmp.querySelector('[data-act="selAll"]');
   if (sa && saN) sa.checked = saN.checked;
@@ -503,6 +589,92 @@ function renderListOnly() {
   if (sc && scN) sc.replaceWith(scN);
   else if (sc && !scN) sc.remove();
   else if (!sc && scN) document.querySelector('[data-act="selAll"]')?.closest("label")?.after(scN);
+}
+
+/* ───── 사업화 공고 캘린더 ───── */
+const WD = ["일", "월", "화", "수", "목", "금", "토"];
+const tkey = (t) => String(t || "").replace(/[\s\[\]()（）「」『』<>〈〉【】"'“”‘’·ㆍ,._\-~:]|공고|모집|안내|20\d{2}년?|\d+차/g, "").toLowerCase();
+function calMonth() {
+  const s = view.calMonth || new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 7);
+  return s.split("-").map(Number);
+}
+function calEvents() {
+  const ev = [], m = itemsByKey();
+  const isFav = (tab, it) => starOf(tab, it) || coLinks(key(tab, it.id)).length > 0;
+  const push = (tab, it, kind, date) => {
+    if (!date || (markOf(tab, it))) return;
+    ev.push({ date, kind, tab, title: it.title, href: linkOf(tab, it), k: key(tab, it.id), fav: isFav(tab, it) });
+  };
+  // 사업화 탭 공고 전부 + 다른 탭은 별표, 기업 연결한 공고만
+  for (const [k, [tab, it]] of Object.entries(m)) {
+    if (tab !== "bizinfo" && !isFav(tab, it)) continue;
+    push(tab, it, "start", it.start);
+    if (it.deadline && it.deadline !== it.start) push(tab, it, "end", it.deadline);
+  }
+  // 작년 같은 시기 공고 → 올해 예상
+  const nowKeys = new Set((DATA.sources.bizinfo?.items || []).map((it) => tkey(it.title)));
+  const favKeys = new Set(Object.entries(m).filter(([k, [t, it]]) => isFav(t, it)).map(([k, [t, it]]) => tkey(it.title)));
+  const seen = new Set();
+  for (const h of DATA.history?.items || []) {
+    const tk = tkey(h.title);
+    if (!h.start || nowKeys.has(tk)) continue;
+    let [y, mo, d] = h.start.split("-").map(Number);
+    y += 1; if (mo === 2 && d === 29) d = 28;
+    const date = `${y}-${String(mo).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+    if (seen.has(tk + date.slice(0, 7))) continue;
+    seen.add(tk + date.slice(0, 7));
+    ev.push({ date, kind: "expect", title: h.title, href: h.link, was: h.start, fav: favKeys.has(tk) });
+  }
+  return ev;
+}
+function renderCal() {
+  if (!DATA) return "";
+  const [y, mo] = calMonth(), ym = `${y}-${String(mo).padStart(2, "0")}`;
+  const open = view.calOpen !== false, favOnly = view.calFilter === "fav";
+  const kinds = view.calKinds || { start: true, end: true, expect: true };
+  const all = calEvents().filter((e) => e.date.startsWith(ym) && (!favOnly || e.fav) && kinds[e.kind]);
+  const order = { end: 0, start: 1, expect: 2 };
+  all.sort((a, b) => a.date.localeCompare(b.date) || (b.fav - a.fav) || order[a.kind] - order[b.kind]);
+  const label = { start: "시작", end: "마감", expect: "예상" };
+  const byDay = {};
+  all.forEach((e) => (byDay[+e.date.slice(8)] = byDay[+e.date.slice(8)] || []).push(e));
+  const first = new Date(y, mo - 1, 1).getDay(), days = new Date(y, mo, 0).getDate();
+  const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  const chip = (e) => `<button class="cev ${e.kind} ${e.fav ? "isfav" : ""}" data-act="calGo" data-href="${esc(e.href)}" title="${esc(label[e.kind] + " · " + e.title + (e.was ? ` (작년 ${e.was} 접수 시작)` : ""))}">${e.fav ? "★" : ""}${esc(e.title)}</button>`;
+  // 아래 목록: 고른 날짜 (기본은 오늘) 또는 이 달 전체
+  const selDay = view.calDay && view.calDay.startsWith(ym) ? view.calDay : today.startsWith(ym) ? today : null;
+  const listEv = view.calAll ? all : selDay ? all.filter((e) => e.date === selDay) : [];
+  let cells = "";
+  for (let i = 0; i < first; i++) cells += `<div class="cday empty"></div>`;
+  for (let d = 1; d <= days; d++) {
+    const ds = `${ym}-${String(d).padStart(2, "0")}`, es = byDay[d] || [], wd = (first + d - 1) % 7;
+    cells += `<div class="cday ${ds === today ? "today" : ""} ${ds === selDay ? "sel" : ""} ${wd === 0 ? "sun" : wd === 6 ? "sat" : ""}" data-act="calDay" data-d="${ds}"><div class="cnum">${d}</div>
+      ${es.slice(0, 3).map(chip).join("")}${es.length > 3 ? `<div class="cmore">+${es.length - 3}</div>` : ""}</div>`;
+  }
+  const cnt = (k) => all.filter((e) => e.kind === k).length;
+  const listHtml = listEv.map((e) => {
+    const dt = new Date(e.date + "T00:00:00");
+    return `<button class="crow" data-act="calGo" data-href="${esc(e.href)}"><span class="cdate">${dt.getMonth() + 1}/${dt.getDate()} (${WD[dt.getDay()]})</span><span class="ctag ${e.kind}">${label[e.kind]}</span><span class="ctitle">${e.fav ? "★ " : ""}${esc(e.title)}</span>${e.was ? `<span class="cwas">작년 ${esc(e.was)}</span>` : ""}</button>`;
+  }).join("");
+  const histInfo = DATA.history ? `과거 일정 ${DATA.history.items.length}건 기준` : "과거 일정은 다음 수집부터 쌓여";
+  return `<div class="calHead">
+      <button class="calTitle" data-act="calToggle">${open ? "▾" : "▸"} 📅 사업화 공고 캘린더</button>
+      ${open ? `<div class="calNav"><button data-act="calPrev">‹</button><b>${y}년 ${mo}월</b><button data-act="calNext">›</button><button class="ghost" data-act="calToday">이번 달</button></div>
+      <div class="calFilters">
+        ${["start", "end", "expect"].map((k) => `<button class="chip2 kind ${k} ${kinds[k] ? "on" : ""}" data-act="calKind" data-v="${k}">${label[k]}</button>`).join("")}
+        <span class="sep"></span>
+        <button class="chip2 ${favOnly ? "" : "on"}" data-act="calFilter" data-v="all">전체</button><button class="chip2 ${favOnly ? "on" : ""}" data-act="calFilter" data-v="fav">★ 관심 (별표, 기업 연결)</button></div>` : ""}
+    </div>
+    ${open ? `<div class="calLegend"><span class="ctag start">시작 ${cnt("start")}</span><span class="ctag end">마감 ${cnt("end")}</span><span class="ctag expect">예상 ${cnt("expect")}</span><span class="upd">예상: 작년 같은 시기에 올라온 공고 (${histInfo}). 날짜는 바뀔 수 있어.</span></div>
+    <div class="cgrid">${WD.map((w, i) => `<div class="cwd ${i === 0 ? "sun" : i === 6 ? "sat" : ""}">${w}</div>`).join("")}${cells}</div>
+    <div class="clistHead"><b>${view.calAll ? `${mo}월 전체` : selDay ? `${+selDay.slice(5, 7)}월 ${+selDay.slice(8)}일 (${WD[new Date(selDay + "T00:00:00").getDay()]})` : "날짜를 눌러봐"}</b> <small>${listEv.length}건</small>
+      <button class="ghost" data-act="calAll">${view.calAll ? "날짜별로 보기" : "이 달 전체 목록"}</button></div>
+    <div class="clist">${listHtml || `<div class="empty">${selDay || view.calAll ? "표시할 일정이 없어." : "달력에서 날짜를 누르면 그날 일정이 여기 나와."}</div>`}</div>` : ""}`;
+}
+function renderCalOnly() {
+  ls.set("spm_view", view);
+  const el = document.getElementById("cal");
+  if (el) el.innerHTML = renderCal();
 }
 
 function render() {
@@ -514,7 +686,7 @@ function render() {
   }).join("");
   const ae = document.activeElement, focusQ = ae?.dataset?.act === "q", pos = ae?.selectionStart;
   const focusKw = !!(ae?.dataset && "kwin" in ae.dataset);
-  $("#main").innerHTML = `<div class="layout"><aside class="side">${renderSide()}</aside><section>${renderMain()}</section></div>`;
+  $("#main").innerHTML = `<div class="layout"><aside class="side">${renderSide()}</aside><section>${renderMain()}</section></div><div class="cal" id="cal">${renderCal()}</div>`;
   if (focusKw) document.querySelector("[data-kwin]")?.focus();
   if (focusQ) { const el = $('[data-act="q"]'); el.focus(); el.setSelectionRange(pos, pos); }
   if (editingNote) { const ta = document.querySelector(`[data-note="${CSS.escape(editingNote)}"]`); if (ta && document.activeElement !== ta) { ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); } }
@@ -551,16 +723,30 @@ document.addEventListener("click", (e) => {
   const t = e.target.closest("[data-tab],[data-act]");
   if (!t || t.tagName === "SELECT" || t.tagName === "INPUT" || t.tagName === "TEXTAREA") return;
   const tab = view.tab, a = t.dataset.act;
-  if (t.dataset.tab) { cursorK = null; view.tab = t.dataset.tab; view.company = null; editingNote = null; selected.clear(); return render(); }
+  if (t.dataset.tab) { cursorK = null; view.tab = t.dataset.tab; view.company = null; view.special = null; editingNote = null; selected.clear(); return render(); }
   if (a === "addCo") {
     const name = (prompt("기업 이름") || "").trim();
     if (!name) return;
     const c = { id: "c" + Date.now().toString(36), name, region: "", interests: "", memo: "" };
     (U.companies = U.companies || []).push(c);
-    view.company = c.id; selected.clear();
+    view.company = c.id; view.special = null; selected.clear();
     return changed();
   }
-  if (a === "openCo") { view.company = t.dataset.co; editingNote = null; selected.clear(); return render(); }
+  if (a === "star") { toggleStar(t.dataset.k); return changed(); }
+  if (a === "openStar") { view.special = "star"; view.company = null; cursorK = null; selected.clear(); return render(); }
+  if (a === "calPrev" || a === "calNext" || a === "calToday") {
+    const [y, mo] = calMonth();
+    const d = a === "calToday" ? new Date() : new Date(y, mo - 1 + (a === "calNext" ? 1 : -1), 1);
+    view.calMonth = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`;
+    return renderCalOnly();
+  }
+  if (a === "calFilter") { view.calFilter = t.dataset.v; return renderCalOnly(); }
+  if (a === "calKind") { const k = view.calKinds || { start: true, end: true, expect: true }; k[t.dataset.v] = !k[t.dataset.v]; view.calKinds = k; return renderCalOnly(); }
+  if (a === "calDay") { view.calDay = t.dataset.d; view.calAll = false; return renderCalOnly(); }
+  if (a === "calAll") { view.calAll = !view.calAll; return renderCalOnly(); }
+  if (a === "calToggle") { view.calOpen = !view.calOpen; return renderCalOnly(); }
+  if (a === "calGo") { if (t.dataset.href) window.open(t.dataset.href, "_blank", "noopener"); return; }
+  if (a === "openCo") { view.special = null; view.company = t.dataset.co; editingNote = null; selected.clear(); return render(); }
   if (a === "closeCo") { view.company = null; return render(); }
   if (a === "delCo") {
     const c = U.companies.find((x) => x.id === view.company);
@@ -586,7 +772,7 @@ document.addEventListener("click", (e) => {
     return setKeywords(curKeywords().filter((k) => k !== t.dataset.v));
   }
   if (a === "kwRun") { clearTimeout(syncTimer); setSync("저장 중..."); pushState().then(() => $("#btnRefresh").click()); return; }
-  if (a === "openF" && view.company) { view.company = null; }
+  if (a === "openF" && (view.company || view.special)) { view.company = null; view.special = null; }
   if (a === "openF") {
     const now = Date.now(), fid = t.dataset.f;
     if (fid && lastFClick.f === fid && now - lastFClick.t < 450) { // 두 번 클릭 → 이름 변경
@@ -746,6 +932,7 @@ const HELP = [
   ["Ctrl + ← / →", "탭 이동"],
   ["Del", "기업 화면에서 연결 해제"],
   ["Esc", "선택 해제 (선택이 없으면 커서 해제)"],
+  ["S", "별표 켜기 / 끄기 (선택한 공고 전체)"],
   ["Shift + ?", "이 도움말 열기 / 닫기"],
 ];
 function toggleHelp(force) {
@@ -794,6 +981,15 @@ document.addEventListener("keydown", (e) => {
     e.preventDefault();
     selected.has(cursorK) ? selected.delete(cursorK) : selected.add(cursorK);
     lastSel = cursorK; render(); moveCursor(cursorK, false);
+    return;
+  }
+  if ((e.key === "s" || e.key === "S") && !e.shiftKey && (selected.size || cursorK)) {
+    e.preventDefault();
+    const ks = selected.size ? [...selected] : [cursorK];
+    const on = !ks.every((k) => U.stars && U.stars[k]);
+    U.stars = U.stars || {};
+    ks.forEach((k) => { if (on) U.stars[k] = U.stars[k] || new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); else delete U.stars[k]; });
+    const ck = cursorK; changed(); moveCursor(ck, false);
     return;
   }
   if (e.key === "Enter" && cursorK) {
