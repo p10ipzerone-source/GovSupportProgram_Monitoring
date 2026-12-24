@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:09+09:00",
+ "updated": "2026-12-24T14:38+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -8137,6 +8137,101 @@
      "first_seen": "2026-11-26"
     },
     {
+     "id": "PBLN_000000000128537",
+     "title": "2027년 상반기 서울 신촌 청년푸드스토어 청년창업가 모집 공고",
+     "type": "창업",
+     "org": "서울특별시 / 기초자치단체",
+     "period": "2026-12-23 ~ 2027-01-18",
+     "start": "2026-12-23",
+     "deadline": "2027-01-18",
+     "date": "2026-12-24",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128537",
+     "sites": [
+      "bizinfo",
+      "kstartup"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128537",
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180026"
+     },
+     "alt_ids": [
+      "KS_180026"
+     ],
+     "first_seen": "2026-12-23"
+    },
+    {
+     "id": "PBLN_000000000128532",
+     "title": "2026년 창업도시 울산 스타트업 정주지원 플랫폼(STAY-UP) 사업 변경 공고",
+     "type": "인력",
+     "org": "울산광역시 / 울산창조경제혁신센터",
+     "period": "2026-12-23 ~ 2027-03-01",
+     "start": "2026-12-23",
+     "deadline": "2027-03-01",
+     "date": "2026-12-24",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128532",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128532"
+     },
+     "first_seen": "2026-12-24"
+    },
+    {
+     "id": "PBLN_000000000128531",
+     "title": "2026년 강원연구개발특구육성(R&D)사업 강원 특구 배치 프로그램 2기 창업기업 모집 공고",
+     "type": "창업",
+     "org": "강원특별자치도 / 강원창조경제혁신센터",
+     "period": "2026-12-23 ~ 2027-01-13",
+     "start": "2026-12-23",
+     "deadline": "2027-01-13",
+     "date": "2026-12-24",
+     "keywords": [
+      "창업",
+      "육성"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128531",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128531"
+     },
+     "first_seen": "2026-12-24"
+    },
+    {
+     "id": "PBLN_000000000128529",
+     "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고",
+     "type": "창업",
+     "org": "중소벤처기업부 / 창업진흥원",
+     "period": "추후 공지",
+     "start": null,
+     "deadline": null,
+     "date": "2026-12-24",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128529",
+     "sites": [
+      "bizinfo",
+      "kstartup"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128529",
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009"
+     },
+     "alt_ids": [
+      "KS_180009"
+     ],
+     "first_seen": "2026-12-23"
+    },
+    {
      "id": "PBLN_000000000128495",
      "title": "2027년 제조 창업 활성화 지원사업 주관기관 모집 공고",
      "type": "경영",
@@ -8988,90 +9083,6 @@
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118917"
      },
      "first_seen": "2026-12-23"
-    },
-    {
-     "id": "PBLN_000000000118879",
-     "title": "[인천] 2026년 청년 창업가 육성 및 지원을 위한 청년창업 특례보증 지원사업 공고",
-     "type": "금융",
-     "org": "인천광역시 / 인천신용보증재단",
-     "period": "예산 소진시까지",
-     "start": null,
-     "deadline": null,
-     "date": "2026-02-25",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118879",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118879"
-     },
-     "first_seen": "2026-12-23"
-    },
-    {
-     "id": "PBLN_000000000118445",
-     "title": "[경남] 2026년 창업기업 신규고용인력 보조금 지원계획 공고",
-     "type": "인력",
-     "org": "경상남도 / 직접수행",
-     "period": "예산 소진시까지",
-     "start": null,
-     "deadline": null,
-     "date": "2026-02-12",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118445",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118445"
-     },
-     "first_seen": "2026-12-23"
-    },
-    {
-     "id": "PBLN_000000000118350",
-     "title": "2026년 장애인 창업 컨설팅지원 대상자 모집 공고",
-     "type": "창업",
-     "org": "중소벤처기업부 / 장애인기업종합지원센터",
-     "period": "예산 소진시까지",
-     "start": null,
-     "deadline": null,
-     "date": "2026-02-10",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118350",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118350"
-     },
-     "first_seen": "2026-12-24"
-    },
-    {
-     "id": "PBLN_000000000118122",
-     "title": "[울산] 2026년 이전ㆍ창업기업(기술강소기업) 특별보조금 지원사업 공고",
-     "type": "경영",
-     "org": "울산광역시 / 직접수행",
-     "period": "예산 소진시까지",
-     "start": null,
-     "deadline": null,
-     "date": "2026-02-03",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118122",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118122"
-     },
-     "first_seen": "2026-12-24"
     },
     {
      "id": "PBLN_000000000128485",
@@ -10630,48 +10641,6 @@
      "first_seen": "2026-12-17"
     },
     {
-     "id": "PBLN_000000000119834",
-     "title": "[광주] 2026년 벤처기업육성자금 지원계획 공고",
-     "type": "금융",
-     "org": "광주광역시 / 기술보증기금",
-     "period": "예산 소진시까지",
-     "start": null,
-     "deadline": null,
-     "date": "2026-03-23",
-     "keywords": [
-      "육성"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119834",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119834"
-     },
-     "first_seen": "2026-12-19"
-    },
-    {
-     "id": "KS_180009",
-     "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고 새로운게시글",
-     "type": "사업화",
-     "org": "",
-     "period": " ~ 2027-12-31",
-     "start": null,
-     "deadline": "2027-12-31",
-     "date": "",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009"
-     },
-     "first_seen": "2026-12-23"
-    },
-    {
      "id": "KS_179999",
      "title": "2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고",
      "type": "행사ㆍ네트워크",
@@ -10733,27 +10702,6 @@
       "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175783"
      },
      "first_seen": "2026-12-10"
-    },
-    {
-     "id": "KS_180026",
-     "title": "2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고",
-     "type": "지자체 / 창업교육",
-     "org": "2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고",
-     "period": "2026-12-23 ~ 2027-01-18",
-     "start": "2026-12-23",
-     "deadline": "2027-01-18",
-     "date": "2026-12-23",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180026",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180026"
-     },
-     "first_seen": "2026-12-23"
     },
     {
      "id": "KS_180025",
@@ -11460,9 +11408,9 @@
      "육성"
     ],
     "kstartup_total": 80,
-    "merged": 3,
+    "merged": 5,
     "counts": {
-     "bizinfo": 120,
+     "bizinfo": 119,
      "kstartup": 41
     }
    },
@@ -11874,5 +11822,374 @@
    },
    "baseline": "2026-11-26"
   }
+ },
+ "history": {
+  "updated": "2026-12-24T14:42+09:00",
+  "keywords": [
+   "TIPS",
+   "창업",
+   "바우처",
+   "기술성장",
+   "글로벌",
+   "발굴",
+   "육성"
+  ],
+  "items": [
+   {
+    "id": "PBLN_000000000117303",
+    "title": "[경남] 거제시 2026년 조선협력사 중소기업 육성자금 연장 지원 계획 공고",
+    "start": "2026-01-02",
+    "deadline": "2026-12-29",
+    "keywords": [
+     "육성"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117303"
+   },
+   {
+    "id": "PBLN_000000000117698",
+    "title": "[대구ㆍ경북ㆍ전북] 2026년 지역상생협력관 지역 상품 발굴 코칭ㆍ상담 사업 공고",
+    "start": "2026-01-13",
+    "deadline": "2026-12-31",
+    "keywords": [
+     "발굴"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117698"
+   },
+   {
+    "id": "PBLN_000000000117705",
+    "title": "[충북] 2026년 글로벌 IP스타기업 육성 해외OA비용지원사업 모집 공고",
+    "start": "2026-01-19",
+    "deadline": "2026-12-31",
+    "keywords": [
+     "글로벌",
+     "육성"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117705"
+   },
+   {
+    "id": "PBLN_000000000118943",
+    "title": "[경기] 2026년 기술이전 창업지원사업 필요기술 발굴지원 공고",
+    "start": "2026-02-13",
+    "deadline": "2026-12-31",
+    "keywords": [
+     "창업",
+     "발굴"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118943"
+   },
+   {
+    "id": "PBLN_000000000123753",
+    "title": "[경기] 안산시 2026년 특화역량 BI 육성지원사업 ICTㆍSW 창업 컨설팅 지원 참여기업 모집 공고",
+    "start": "2026-06-29",
+    "deadline": "2026-12-31",
+    "keywords": [
+     "창업",
+     "육성"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123753"
+   },
+   {
+    "id": "PBLN_000000000124915",
+    "title": "[대전] 2026년 하반기 중소기업 창업 및 경쟁력강화사업자금 지원 공고",
+    "start": "2026-07-27",
+    "deadline": "2026-12-31",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124915"
+   },
+   {
+    "id": "PBLN_000000000125680",
+    "title": "[경기] 2026년 2차 중소기업육성자금 융자지원계획 변경 공고",
+    "start": "2026-09-01",
+    "deadline": "2026-12-31",
+    "keywords": [
+     "육성"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125680"
+   },
+   {
+    "id": "PBLN_000000000128377",
+    "title": "[부산] 소상공인 에너지바우처 지급 신청기간 연장 공고",
+    "start": "2026-09-28",
+    "deadline": "2026-12-31",
+    "keywords": [
+     "바우처"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128377"
+   },
+   {
+    "id": "PBLN_000000000127669",
+    "title": "2027년 충북 청년농업인 스마트팜 창업 지원사업 공모",
+    "start": "2026-11-09",
+    "deadline": "2026-12-31",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127669"
+   },
+   {
+    "id": "PBLN_000000000128137",
+    "title": "2026년 창업도시 프로젝트 친환경ㆍ에너지 분야 기술지원 및 장비ㆍSW 지원 프로그램 참여기업 모집 공고",
+    "start": "2026-11-24",
+    "deadline": "2026-12-31",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128137"
+   },
+   {
+    "id": "PBLN_000000000128224",
+    "title": "2026년 울산 남구 청년창업점포 지원사업 참여자 모집 공고",
+    "start": "2026-12-01",
+    "deadline": "2026-12-24",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128224"
+   },
+   {
+    "id": "PBLN_000000000128211",
+    "title": "2026년 5차 동물세포기반 백신 공공 CDMO 전략적 육성 및 바이오텍 생산지원 사업 수혜기업 모집 공고",
+    "start": "2026-12-01",
+    "deadline": "2026-12-31",
+    "keywords": [
+     "육성"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128211"
+   },
+   {
+    "id": "PBLN_000000000128302",
+    "title": "[강원] 태백시 청년 창업자 DB 및 홍보 운영 참여 기업 모집 공고(태백청년센터)",
+    "start": "2026-12-07",
+    "deadline": "2027-10-29",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128302"
+   },
+   {
+    "id": "PBLN_000000000128288",
+    "title": "2027년 신성장 분야 혁신기업 육성 참여기업 모집 공고",
+    "start": "2026-12-07",
+    "deadline": "2026-12-30",
+    "keywords": [
+     "육성"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128288"
+   },
+   {
+    "id": "PBLN_000000000128340",
+    "title": "[강원] 2027년 석탄산업전환지역 창업활성화 지원사업 모집 공고",
+    "start": "2026-12-10",
+    "deadline": "2027-01-08",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128340"
+   },
+   {
+    "id": "PBLN_000000000128388",
+    "title": "[전북] 2027년 전략기술지역혁신엔진 첨단바이오 부스트업 플랫폼 구축 기업지원 바우처 서비스 공고",
+    "start": "2026-12-10",
+    "deadline": "2026-12-31",
+    "keywords": [
+     "바우처"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128388"
+   },
+   {
+    "id": "PBLN_000000000128341",
+    "title": "[전남광주] 2026년 4차 뿌리산업 선도기업 육성사업 신규지원 공고",
+    "start": "2026-12-10",
+    "deadline": "2027-01-13",
+    "keywords": [
+     "육성"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128341"
+   },
+   {
+    "id": "PBLN_000000000128437",
+    "title": "[경북] 경주시 2026년 2차 청년 新골든 창업특구 조성사업 6차년도 청년참여자(팀) 추가모집 공고",
+    "start": "2026-12-11",
+    "deadline": "2026-12-31",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128437"
+   },
+   {
+    "id": "PBLN_000000000128405",
+    "title": "[충남] 청양군 청년창업공간 누구나가게 본점ㆍ정산점 A구역 창업도전자 모집 공고",
+    "start": "2026-12-14",
+    "deadline": "2026-12-24",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128405"
+   },
+   {
+    "id": "PBLN_000000000128396",
+    "title": "2027년 중국 상하이 화동권 프리미엄 소비재 글로벌 판로개척 수출컨소시엄 참여기업 모집 공고",
+    "start": "2026-12-14",
+    "deadline": "2026-12-27",
+    "keywords": [
+     "글로벌"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128396"
+   },
+   {
+    "id": "PBLN_000000000128140",
+    "title": "2026년 1차 베트남 글로벌 로봇센터(GRC) 구축사업 지원과제 모집 공고",
+    "start": "2026-12-15",
+    "deadline": "2026-12-24",
+    "keywords": [
+     "글로벌"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128140"
+   },
+   {
+    "id": "PBLN_000000000128490",
+    "title": "[서울] 노원구 청년가게 2호점 및 16호점 카페 청년창업자 모집 재공고",
+    "start": "2026-12-16",
+    "deadline": "2026-12-30",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128490"
+   },
+   {
+    "id": "PBLN_000000000128456",
+    "title": "[대구] 2026년 창업도시 프로젝트 창업기업 시험인증 분석 지원 사업 지원대상 기업 모집 공고",
+    "start": "2026-12-16",
+    "deadline": "2027-02-26",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128456"
+   },
+   {
+    "id": "PBLN_000000000128445",
+    "title": "[대전] 2026년 창업도시 프로젝트 딥테크 융합기술사업화 로드맵 프로그램 참여기업 모집 공고",
+    "start": "2026-12-16",
+    "deadline": "2027-01-13",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128445"
+   },
+   {
+    "id": "PBLN_000000000128454",
+    "title": "2026년 하반기 창업보육센터 신규 사업자 모집 공고",
+    "start": "2026-12-17",
+    "deadline": "2026-12-28",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128454"
+   },
+   {
+    "id": "PBLN_000000000128450",
+    "title": "2027년 모두의 창업 프로젝트 멘토기관 모집 공고",
+    "start": "2026-12-17",
+    "deadline": "2027-01-14",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128450"
+   },
+   {
+    "id": "PBLN_000000000128455",
+    "title": "[대전] 2027년 방산분야 직무 체험형 인턴십 프로그램 참여기업 모집 공고(방산분야 협약형 특성화고 육성 지원사업)",
+    "start": "2026-12-17",
+    "deadline": "2026-12-28",
+    "keywords": [
+     "육성"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128455"
+   },
+   {
+    "id": "PBLN_000000000128485",
+    "title": "2027년 수출지원기반활용사업 참여기업 모집 공고(산업통상부 소관 산업(패키지)바우처)",
+    "start": "2026-12-21",
+    "deadline": "2027-01-08",
+    "keywords": [
+     "바우처"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128485"
+   },
+   {
+    "id": "PBLN_000000000128484",
+    "title": "2027년 수출지원기반활용사업 참여기업 모집 공고(산업통상부 소관 긴급대응바우처 1차)",
+    "start": "2026-12-21",
+    "deadline": "2027-01-08",
+    "keywords": [
+     "바우처"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128484"
+   },
+   {
+    "id": "PBLN_000000000128447",
+    "title": "[충북] 2027년 마을기업 육성사업 모집 공고",
+    "start": "2026-12-21",
+    "deadline": "2026-12-31",
+    "keywords": [
+     "육성"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128447"
+   },
+   {
+    "id": "PBLN_000000000128537",
+    "title": "2027년 상반기 서울 신촌 청년푸드스토어 청년창업가 모집 공고",
+    "start": "2026-12-23",
+    "deadline": "2027-01-18",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128537"
+   },
+   {
+    "id": "PBLN_000000000128532",
+    "title": "2026년 창업도시 울산 스타트업 정주지원 플랫폼(STAY-UP) 사업 변경 공고",
+    "start": "2026-12-23",
+    "deadline": "2027-03-01",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128532"
+   },
+   {
+    "id": "PBLN_000000000128531",
+    "title": "2026년 강원연구개발특구육성(R&D)사업 강원 특구 배치 프로그램 2기 창업기업 모집 공고",
+    "start": "2026-12-23",
+    "deadline": "2027-01-13",
+    "keywords": [
+     "창업",
+     "육성"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128531"
+   },
+   {
+    "id": "PBLN_000000000128495",
+    "title": "2027년 제조 창업 활성화 지원사업 주관기관 모집 공고",
+    "start": "2026-12-29",
+    "deadline": "2027-01-13",
+    "keywords": [
+     "창업"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128495"
+   },
+   {
+    "id": "PBLN_000000000128503",
+    "title": "[울산] 2027년 농어촌육성기금 융자계획 공고",
+    "start": "2027-01-04",
+    "deadline": "2027-01-29",
+    "keywords": [
+     "육성"
+    ],
+    "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128503"
+   }
+  ],
+  "errors": []
  }
 }
