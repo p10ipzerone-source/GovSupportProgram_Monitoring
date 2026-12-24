@@ -61,6 +61,9 @@
   .side .hint{font-size:11.5px;color:var(--sub);padding:8px 8px 2px;line-height:1.4}
   .item[draggable=true]{cursor:grab}
   .item.cursor{outline:2px solid var(--accent);outline-offset:1px}
+  .trashSet{margin-left:auto;font-size:12.5px;padding:5px 10px}
+  .trashSet.on{background:var(--red-soft);color:var(--red);border-color:var(--red-soft)}
+  .trashTag{font-size:10.5px;font-weight:600;color:var(--red);background:var(--red-soft);border-radius:4px;padding:0 5px;margin-left:6px}
   /* 10. 즉시 눌림 상태 (짧게) */
   button:not(:disabled):active{transform:scale(.96)}
   button{transition:transform .08s ease}
@@ -108,7 +111,7 @@
   .starBtn{border:none;background:transparent;font-size:19px;line-height:1;padding:2px 4px;color:var(--sub)}
   .starBtn:hover{color:#f5b301;background:var(--hover)}
   .starBtn.on{color:#f5b301}
-  .cal{margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .cal{margin-top:56px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
   .calHead{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
   .calTitle{border:none;background:transparent;font-weight:700;font-size:15px;padding:4px 2px}
   .calNav{display:flex;align-items:center;gap:8px}
@@ -470,7 +473,7 @@ function renderTab() {
   const kwBar = tab === "bizinfo" ? renderKw(src) : "";
 
   return `${err}${kwBar}
-  ${curF ? `<div class="fhead"><button class="iconBtn big" data-act="pickIcon" data-f="${esc(cur)}" title="아이콘 바꾸기">${ico(curF)}</button><h2>${esc(curF.name)}</h2><button class="ghost" data-act="upF" data-f="${esc(cur)}" title="위로">▲</button><button class="ghost" data-act="downF" data-f="${esc(cur)}" title="아래로">▼</button><button class="ghost" data-act="renF" data-f="${esc(cur)}">이름 변경</button><button class="ghost" data-act="delF" data-f="${esc(cur)}">폴더 삭제</button></div>` : ""}
+  ${curF ? `<div class="fhead"><button class="iconBtn big" data-act="pickIcon" data-f="${esc(cur)}" title="아이콘 바꾸기">${ico(curF)}</button><h2>${esc(curF.name)}</h2><button class="ghost" data-act="upF" data-f="${esc(cur)}" title="위로">▲</button><button class="ghost" data-act="downF" data-f="${esc(cur)}" title="아래로">▼</button><button class="ghost" data-act="renF" data-f="${esc(cur)}">이름 변경</button><button class="ghost" data-act="delF" data-f="${esc(cur)}">폴더 삭제</button><button class="trashSet ${trashOf(tab) === cur ? "on" : ""}" data-act="setTrash" data-f="${esc(cur)}" title="Del 키를 누르면 선택한 공고가 이 폴더로 이동">${trashOf(tab) === cur ? "🗑 쓰레기통 폴더 (해제)" : "🗑 쓰레기통으로 지정"}</button></div>` : ""}
   ${bulk}
   <div class="filters">
     <label class="tg"><input type="checkbox" data-act="selAll" ${allSel ? "checked" : ""}>전체 선택</label>
@@ -511,7 +514,7 @@ function renderSide() {
   const countIn = (fid) => items.filter((it) => folderOf(tab, it) === fid && !(view.activeOnly && isClosed(it))).length;
   const fd = (fid, label, f) => f && renamingF === fid
     ? `<div class="fd on renaming"><span><i class="iconBtn">${ico(f)}</i><input class="renIn" data-renf="${esc(fid)}" value="${esc(f.name)}" maxlength="40"></span></div>`
-    : `<button class="fd ${cur === fid ? "on" : ""}" data-act="openF" data-f="${esc(fid)}" data-drop="${esc(fid)}" ${f ? `draggable="true" data-fdrag="${esc(fid)}"` : ""}><span>${f ? `<i class="iconBtn" data-act="pickIcon" data-f="${esc(fid)}" title="아이콘 바꾸기">${ico(f)}</i>` : ""}${label}</span><small>${countIn(fid)}</small></button>`;
+    : `<button class="fd ${cur === fid ? "on" : ""}" data-act="openF" data-f="${esc(fid)}" data-drop="${esc(fid)}" ${f ? `draggable="true" data-fdrag="${esc(fid)}"` : ""}><span>${f ? `<i class="iconBtn" data-act="pickIcon" data-f="${esc(fid)}" title="아이콘 바꾸기">${ico(f)}</i>` : ""}${label}${f && trashOf(tab) === fid ? `<span class="trashTag" title="쓰레기통 폴더 (Del)">Del</span>` : ""}</span><small>${countIn(fid)}</small></button>`;
   const starN = Object.keys(U.stars || {}).filter((k) => { const m = itemsByKey()[k]; return m && !(view.activeOnly && isClosed(m[1])); }).length;
   return `<div class="sbox"><button class="fd ${view.special === "star" ? "on" : ""}" data-act="openStar"><span><i class="emo coIco">⭐</i>별표</span><small>${starN}</small></button></div>
     <div class="sbox"><div class="sh" title="공고를 끌어다 놓으면 폴더로 이동 · 폴더끼리 끌어서 순서 변경 · 두 번 클릭하면 이름 변경">폴더</div>
@@ -525,6 +528,7 @@ function renderSide() {
 
 /* ───── 기업 연결 ───── */
 const coLinks = (k) => (U.links && U.links[k]) || [];
+const trashOf = (tab) => (U.trash && U.trash[tab]) || null;
 const starOf = (tab, it) => !!(U.stars && U.stars[key(tab, it.id)]);
 function toggleStar(k) {
   U.stars = U.stars || {};
@@ -642,6 +646,12 @@ function calMonth() {
   const s = view.calMonth || new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 7);
   return s.split("-").map(Number);
 }
+function calScope() {
+  if (view.company) { const c = (U.companies || []).find((x) => x.id === view.company); return { kind: "company", title: `🏢 ${c ? c.name : ""} 공고 일정`, expect: false }; }
+  if (view.special === "star") return { kind: "star", title: "⭐ 별표 공고 일정", expect: false };
+  if (view.tab === "bizinfo") return { kind: "tab", title: "사업화 공고 캘린더", expect: true };
+  return { kind: "tab", title: `${SOURCES[view.tab].name} 공고 일정`, expect: false };
+}
 function calEvents() {
   const ev = [], m = itemsByKey();
   const isFav = (tab, it) => starOf(tab, it) || coLinks(key(tab, it.id)).length > 0;
@@ -649,13 +659,16 @@ function calEvents() {
     if (!date || (markOf(tab, it))) return;
     ev.push({ date, kind, tab, title: it.title, href: linkOf(tab, it), k: key(tab, it.id), fav: isFav(tab, it) });
   };
-  // 사업화 탭 공고 전부 + 다른 탭은 별표, 기업 연결한 공고만
+  // 지금 보는 화면 기준: 기업 화면 = 연결 공고, 별표 화면 = 별표 공고, 탭 = 그 탭 공고 (쓰레기통 폴더 제외)
+  const sc = calScope();
   for (const [k, [tab, it]] of Object.entries(m)) {
-    if (tab !== "bizinfo" && !isFav(tab, it)) continue;
+    if (sc.kind === "company" ? !coLinks(k).includes(view.company) : sc.kind === "star" ? !starOf(tab, it) : tab !== view.tab) continue;
+    if (trashOf(tab) && U.assign[k] === trashOf(tab)) continue;
     push(tab, it, "start", it.start);
     if (it.deadline && it.deadline !== it.start) push(tab, it, "end", it.deadline);
   }
-  // 작년 같은 시기 공고 → 올해 예상
+  if (!sc.expect) return ev;
+  // 작년 같은 시기 공고 → 올해 예상 (사업화 탭만)
   const nowKeys = new Set((DATA.sources.bizinfo?.items || []).map((it) => tkey(it.title)));
   const favKeys = new Set(Object.entries(m).filter(([k, [t, it]]) => isFav(t, it)).map(([k, [t, it]]) => tkey(it.title)));
   const seen = new Set();
@@ -702,14 +715,14 @@ function renderCal() {
   }).join("");
   const histInfo = DATA.history ? `과거 일정 ${DATA.history.items.length}건 기준` : "과거 일정은 다음 수집부터 쌓여";
   return `<div class="calHead">
-      <button class="calTitle" data-act="calToggle">${open ? "▾" : "▸"} 📅 사업화 공고 캘린더</button>
+      <button class="calTitle" data-act="calToggle">${open ? "▾" : "▸"} 📅 ${esc(calScope().title)}</button>
       ${open ? `<div class="calNav"><button data-act="calPrev">‹</button><b>${y}년 ${mo}월</b><button data-act="calNext">›</button><button class="ghost" data-act="calToday">이번 달</button></div>
       <div class="calFilters">
-        ${["start", "end", "expect"].map((k) => `<button class="chip2 kind ${k} ${kinds[k] ? "on" : ""}" data-act="calKind" data-v="${k}">${label[k]}</button>`).join("")}
+        ${["start", "end", "expect"].filter((k) => k !== "expect" || calScope().expect).map((k) => `<button class="chip2 kind ${k} ${kinds[k] ? "on" : ""}" data-act="calKind" data-v="${k}">${label[k]}</button>`).join("")}
         <span class="sep"></span>
         <button class="chip2 ${favOnly ? "" : "on"}" data-act="calFilter" data-v="all">전체</button><button class="chip2 ${favOnly ? "on" : ""}" data-act="calFilter" data-v="fav">★ 관심 (별표, 기업 연결)</button></div>` : ""}
     </div>
-    ${open ? `<div class="calLegend"><span class="ctag start">시작 ${cnt("start")}</span><span class="ctag end">마감 ${cnt("end")}</span><span class="ctag expect">예상 ${cnt("expect")}</span><span class="upd">예상: 작년 같은 시기에 올라온 공고 (${histInfo}). 날짜는 바뀔 수 있어.</span></div>
+    ${open ? `<div class="calLegend"><span class="ctag start">시작 ${cnt("start")}</span><span class="ctag end">마감 ${cnt("end")}</span>${calScope().expect ? `<span class="ctag expect">예상 ${cnt("expect")}</span><span class="upd">예상: 작년 같은 시기에 올라온 공고 (${histInfo}). 날짜는 바뀔 수 있어.</span>` : `<span class="upd">접수 기간이 적힌 공고만 표시 (쓰레기통 폴더 제외)</span>`}</div>
     <div class="cgrid">${WD.map((w, i) => `<div class="cwd ${i === 0 ? "sun" : i === 6 ? "sat" : ""}">${w}</div>`).join("")}${cells}</div>
     <div class="clistHead"><b>${view.calAll ? `${mo}월 전체` : selDay ? `${+selDay.slice(5, 7)}월 ${+selDay.slice(8)}일 (${WD[new Date(selDay + "T00:00:00").getDay()]})` : "날짜를 눌러봐"}</b> <small>${listEv.length}건</small>
       <button class="ghost" data-act="calAll">${view.calAll ? "날짜별로 보기" : "이 달 전체 목록"}</button></div>
@@ -832,6 +845,12 @@ document.addEventListener("click", (e) => {
   }
   if (a === "addF") { const f = newFolder(tab); if (f) changed(); return; }
   if (a === "pickIcon") { e.stopPropagation(); return openPicker(t, t.dataset.f); }
+  if (a === "setTrash") {
+    U.trash = U.trash || {};
+    if (U.trash[tab] === t.dataset.f) { delete U.trash[tab]; toast("쓰레기통 폴더 지정 해제"); }
+    else { U.trash[tab] = t.dataset.f; toast(`${fName(tab, t.dataset.f)} = 쓰레기통 (Del)`); }
+    return changed();
+  }
   if (a === "upF" || a === "downF") {
     const arr = U.folders[tab], i = arr.findIndex((x) => x.id === t.dataset.f), j = i + (a === "upF" ? -1 : 1);
     if (i < 0 || j < 0 || j >= arr.length) return;
@@ -848,6 +867,7 @@ document.addEventListener("click", (e) => {
     const f = U.folders[tab].find((x) => x.id === t.dataset.f);
     if (!confirm(`"${f.name}" 폴더를 삭제할까? 안의 공고는 미분류로 돌아가.`)) return;
     U.folders[tab] = U.folders[tab].filter((x) => x.id !== f.id);
+    if (U.trash && U.trash[tab] === f.id) delete U.trash[tab];
     for (const k of Object.keys(U.assign)) if (U.assign[k] === f.id) delete U.assign[k];
     view.folder[tab] = "";
     return changed();
@@ -996,7 +1016,7 @@ const HELP = [
   ["Space", "커서가 있는 공고 선택 / 해제"],
   ["Enter", "공고 링크를 새 탭으로 열기"],
   ["Ctrl + ← / →", "탭 이동"],
-  ["Del", "기업 화면에서 연결 해제"],
+  ["Del", "쓰레기통 폴더로 이동 (기업 화면에서는 연결 해제)"],
   ["Esc", "선택 해제 (선택이 없으면 커서 해제)"],
   ["S", "별표 켜기 / 끄기 (선택한 공고 전체)"],
   ["Shift + ?", "이 도움말 열기 / 닫기"],
@@ -1071,6 +1091,27 @@ document.addEventListener("keydown", (e) => {
     const rest = keys.filter((k) => !ks.includes(k)), next = rest[Math.min(Math.max(0, i), rest.length - 1)] || null;
     ks.forEach((k) => unlink(k, view.company));
     toast(`${ks.length}개 연결 해제`);
+    selected.clear(); cursorK = next;
+    return changed();
+  }
+  if (e.key === "Delete") {
+    const ks = selected.size ? [...selected] : cursorK ? [cursorK] : [];
+    if (!ks.length) return;
+    e.preventDefault();
+    const moved = [], noTrash = new Set();
+    for (const k of ks) {
+      const tab = k.split(":")[0], tf = trashOf(tab);
+      if (!tf) { noTrash.add(SOURCES[tab]?.name || tab); continue; }
+      if (U.assign[k] === tf) continue;
+      U.assign[k] = tf; moved.push(k);
+    }
+    if (!moved.length) {
+      toast(noTrash.size ? `쓰레기통 폴더를 먼저 지정해줘 (폴더 열고 🗑 버튼)` : "이미 쓰레기통에 있어");
+      return;
+    }
+    const rest = keys.filter((k) => !moved.includes(k)), next = rest[Math.min(Math.max(0, i), rest.length - 1)] || null;
+    const t0 = moved[0].split(":")[0];
+    toast(`${moved.length}개 → ${fName(t0, trashOf(t0))}`);
     selected.clear(); cursorK = next;
     return changed();
   }
