@@ -397,7 +397,6 @@ gtag('config', 'UA-71469923-1');
 	    if (endPoint && endPoint.trim() !== "") {
 			subUrl = "?endPoint=" + encodeURIComponent(endPoint);
 	    }
-	    console.log("anyidAdaptor.ssoLoginPageSub :: subUrl : " + subUrl);
 	    
 	    if (!acrValues && acrValues.trim() == "") {
 			acrValues = "3" 
@@ -411,7 +410,6 @@ gtag('config', 'UA-71469923-1');
 			}
 			subUrl = subUrl + "acrValues=" + acrValues;
 	    }
-	    console.log("anyidAdaptor.ssoLoginPageSub :: ssoLoginPageSub : baseUrl+subUrl : " + baseUrl + "/" + subUrl);
 	    
 	    window.location.replace(baseUrl+subUrl);
 	}
@@ -433,9 +431,7 @@ gtag('config', 'UA-71469923-1');
 	/**/
 	anyidAdaptor.ssoLoginPage = function(endPoint, acrValues){
 	    endPoint = typeof endPoint !== 'undefined' ? endPoint : "/web/main/index.do";
-	    console.log("anyidAdaptor.ssoLoginPage :: endPoint : " + endPoint);
 	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/auth";
-	    console.log("anyidAdaptor.ssoLoginPage :: baseUrl : " + baseUrl);
 	    anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
 	}
 	
@@ -788,7 +784,6 @@ function openChatbot() {
 	    if (endPoint && endPoint.trim() !== "") {
 			subUrl = "?endPoint=" + encodeURIComponent(endPoint);
 	    }
-	    console.log("anyidAdaptor.ssoLoginPageSub :: subUrl : " + subUrl);
 	    
 	    if (!acrValues && acrValues.trim() == "") {
 			acrValues = "3" 
@@ -802,7 +797,6 @@ function openChatbot() {
 			}
 			subUrl = subUrl + "acrValues=" + acrValues;
 	    }
-	    console.log("anyidAdaptor.ssoLoginPageSub :: ssoLoginPageSub : baseUrl+subUrl : " + baseUrl + "/" + subUrl);
 	    
 	    window.location.replace(baseUrl+subUrl);
 	}
@@ -824,9 +818,7 @@ function openChatbot() {
 	/**/
 	anyidAdaptor.ssoLoginPage = function(endPoint, acrValues){
 	    endPoint = typeof endPoint !== 'undefined' ? endPoint : "/web/main/index.do";
-	    console.log("anyidAdaptor.ssoLoginPage :: endPoint : " + endPoint);
 	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/auth";
-	    console.log("anyidAdaptor.ssoLoginPage :: baseUrl : " + baseUrl);
 	    anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
 	}
 	
@@ -2375,7 +2367,7 @@ function openChatbot() {
 											<ul>
 												<li>2027년 중앙부처 및 지방정부 창업지원사업 통합공고</li>
 												<li>창업진흥원</li>
-												<li>조회 27,280</li>
+												<li>조회 28,469</li>
 											</ul>
 										</div>
 									</a>
@@ -2399,7 +2391,7 @@ function openChatbot() {
 											<ul>
 												<li>2027년 제조 창업 활성화 지원사업 주관기관 모집 공고</li>
 												<li>창업진흥원</li>
-												<li>조회 14,154</li>
+												<li>조회 14,673</li>
 											</ul>
 										</div>
 									</a>
@@ -2423,7 +2415,7 @@ function openChatbot() {
 											<ul>
 												<li>초격차 스타트업 프로젝트</li>
 												<li>창업진흥원</li>
-												<li>조회 28,239</li>
+												<li>조회 28,698</li>
 											</ul>
 										</div>
 									</a>
@@ -2447,7 +2439,7 @@ function openChatbot() {
 											<ul>
 												<li>글로벌스타트업페스티벌(컴업)</li>
 												<li>창업진흥원</li>
-												<li>조회 41,179</li>
+												<li>조회 41,544</li>
 											</ul>
 										</div>
 									</a>
@@ -2471,7 +2463,7 @@ function openChatbot() {
 											<ul>
 												<li>2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고</li>
 												<li>창업진흥원</li>
-												<li>조회 46,510</li>
+												<li>조회 46,854</li>
 											</ul>
 										</div>
 									</a>
@@ -2495,7 +2487,7 @@ function openChatbot() {
 											<ul>
 												<li>민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 </li>
 												<li>창업진흥원</li>
-												<li>조회 123,373</li>
+												<li>조회 123,615</li>
 											</ul>
 										</div>
 									</a>
@@ -2519,7 +2511,7 @@ function openChatbot() {
 											<ul>
 												<li>2026년 팁스(TIPS) 창업기업 지원계획 수정 공고</li>
 												<li>창업진흥원</li>
-												<li>조회 273,753</li>
+												<li>조회 274,133</li>
 											</ul>
 										</div>
 									</a>
@@ -2543,7 +2535,7 @@ function openChatbot() {
 											<ul>
 												<li>2026년 중앙부처 및 지자체 창업지원사업 통합공고</li>
 												<li>창업진흥원</li>
-												<li>조회 384,592</li>
+												<li>조회 384,940</li>
 											</ul>
 										</div>
 									</a>
@@ -2567,7 +2559,7 @@ function openChatbot() {
 											<ul>
 												<li>Announcement on Application for Recommendations for the “Startup Korea Special Visa”</li>
 												<li>창업진흥원</li>
-												<li>조회 175,206</li>
+												<li>조회 175,465</li>
 											</ul>
 										</div>
 									</a>
@@ -2915,7 +2907,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-18</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-11</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-12</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 14,282</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 14,540</span>
 											</div>
 										</div>
 										<div class="left">
@@ -2954,7 +2946,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-18</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-14</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-10</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 10,290</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 10,508</span>
 											</div>
 										</div>
 										<div class="left">
@@ -2993,7 +2985,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-17</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-14</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-30</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 17,654</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 17,980</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3032,7 +3024,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-17</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-21</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-28</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 18,021</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 18,250</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3071,7 +3063,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-17</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-09</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-31</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 17,771</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 18,004</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3110,7 +3102,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-17</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-11-27</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-29</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 17,888</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 18,186</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3149,7 +3141,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-16</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-16</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-29</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 28,239</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 28,698</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3188,7 +3180,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-14</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-21</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-07</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 41,179</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 41,544</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3227,7 +3219,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-11</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-10</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-05</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 18,489</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 18,715</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3266,7 +3258,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-10</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2027-01-04</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-06</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 11,895</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 12,118</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3305,7 +3297,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-09</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-07</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-31</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 34,713</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 34,984</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3344,7 +3336,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-02</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-01</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-31</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 17,494</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 17,684</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3383,7 +3375,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-02</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-01</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-31</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 18,072</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 18,275</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3422,7 +3414,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-12-02</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-08</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2026-12-27</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 24,216</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 24,567</span>
 											</div>
 										</div>
 										<div class="left">
@@ -3461,7 +3453,7 @@ function openChatbot() {
 												<span class="list"><i class="xi-info-o pr5"></i>등록일자 2026-11-30</span>
 												<span class="list"><i class="xi-info-o pr5"></i>시작일자 2026-12-01</span>
 												<span class="list"><i class="xi-info-o pr5"></i>마감일자 2027-01-03</span>
-												<span class="list"><i class="xi-info-o pr5"></i>조회 23,749</span>
+												<span class="list"><i class="xi-info-o pr5"></i>조회 24,008</span>
 											</div>
 										</div>
 										<div class="left">
