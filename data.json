@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:46+09:00",
+ "updated": "2026-12-28T20:11+09:00",
  "sources": {
   "ripc": {
    "ok": true,
@@ -7814,6 +7814,18 @@
    "error": null,
    "items": [
     {
+     "id": "13434",
+     "title": "2027년 수출지원기반활용사업 참여기업 모집공고(글로벌 수출스타)",
+     "type": "",
+     "date": "2026-12-28",
+     "period": "",
+     "deadline": null,
+     "notice": true,
+     "link": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13434",
+     "js": "goDetail(13434)",
+     "first_seen": "2026-12-28"
+    },
+    {
      "id": "13261",
      "title": "2027년도 산업통상부 수출지원기반활용사업(긴급대응바우처) 참여기업 모집공고",
      "type": "",
@@ -8137,6 +8149,32 @@
      "first_seen": "2026-11-26"
     },
     {
+     "id": "PBLN_000000000128557",
+     "title": "2027년 모두의 창업 프로젝트 멘토기관 모집 수정 공고",
+     "type": "경영",
+     "org": "중소벤처기업부 / 직접수행",
+     "period": "2026-12-17 ~ 2027-01-14",
+     "start": "2026-12-17",
+     "deadline": "2027-01-14",
+     "date": "2026-12-28",
+     "keywords": [
+      "창업"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128557",
+     "sites": [
+      "bizinfo",
+      "kstartup"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128557",
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030"
+     },
+     "alt_ids": [
+      "KS_180030"
+     ],
+     "first_seen": "2026-12-17"
+    },
+    {
      "id": "PBLN_000000000128537",
      "title": "2027년 상반기 서울 신촌 청년푸드스토어 청년창업가 모집 공고",
      "type": "창업",
@@ -8198,11 +8236,16 @@
      ],
      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128531",
      "sites": [
-      "bizinfo"
+      "bizinfo",
+      "kstartup"
      ],
      "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128531"
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128531",
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180028"
      },
+     "alt_ids": [
+      "KS_180028"
+     ],
      "first_seen": "2026-12-24"
     },
     {
@@ -8319,32 +8362,6 @@
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128454"
      },
      "first_seen": "2026-12-18"
-    },
-    {
-     "id": "PBLN_000000000128450",
-     "title": "2027년 모두의 창업 프로젝트 멘토기관 모집 공고",
-     "type": "경영",
-     "org": "중소벤처기업부 / 직접수행",
-     "period": "2026-12-17 ~ 2027-01-14",
-     "start": "2026-12-17",
-     "deadline": "2027-01-14",
-     "date": "2026-12-17",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128450",
-     "sites": [
-      "bizinfo",
-      "kstartup"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128450",
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030"
-     },
-     "alt_ids": [
-      "KS_180030"
-     ],
-     "first_seen": "2026-12-17"
     },
     {
      "id": "PBLN_000000000128445",
@@ -9337,6 +9354,27 @@
      "first_seen": "2026-12-10"
     },
     {
+     "id": "PBLN_000000000128558",
+     "title": "2027년 수출지원기반활용사업 참여기업 모집 공고(산업통상부 글로벌 수출스타)",
+     "type": "수출",
+     "org": "산업통상부 / 대한무역투자진흥공사",
+     "period": "2026-12-28 ~ 2027-01-15",
+     "start": "2026-12-28",
+     "deadline": "2027-01-15",
+     "date": "2026-12-28",
+     "keywords": [
+      "글로벌"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128558",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128558"
+     },
+     "first_seen": "2026-12-28"
+    },
+    {
      "id": "PBLN_000000000128418",
      "title": "2026년 바이오헬스 글로벌 수출부대비용 지원 신청 공고(지원 확대)",
      "type": "수출",
@@ -9736,6 +9774,27 @@
       "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117698"
      },
      "first_seen": "2026-12-17"
+    },
+    {
+     "id": "PBLN_000000000128547",
+     "title": "[충북] 2027년 중소기업육성자금 융자(이차보전) 지원계획 공고",
+     "type": "금융",
+     "org": "충청북도 / 충청북도기업진흥원",
+     "period": "예산 소진시까지",
+     "start": null,
+     "deadline": null,
+     "date": "2026-12-28",
+     "keywords": [
+      "육성"
+     ],
+     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128547",
+     "sites": [
+      "bizinfo"
+     ],
+     "links": {
+      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128547"
+     },
+     "first_seen": "2026-12-28"
     },
     {
      "id": "PBLN_000000000128519",
@@ -10557,27 +10616,6 @@
      "first_seen": "2026-12-17"
     },
     {
-     "id": "PBLN_000000000120177",
-     "title": "[경기] 2026년 중소기업육성자금 융자지원계획 변경 공고(경기도-IBK기업은행 협약)",
-     "type": "금융",
-     "org": "경기도 / 경기신용보증재단",
-     "period": "예산 소진시까지",
-     "start": null,
-     "deadline": null,
-     "date": "2026-03-31",
-     "keywords": [
-      "육성"
-     ],
-     "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120177",
-     "sites": [
-      "bizinfo"
-     ],
-     "links": {
-      "bizinfo": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120177"
-     },
-     "first_seen": "2026-12-17"
-    },
-    {
      "id": "KS_179999",
      "title": "2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고",
      "type": "행사ㆍ네트워크",
@@ -10599,46 +10637,25 @@
      "first_seen": "2026-12-17"
     },
     {
-     "id": "KS_179887",
-     "title": "2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고",
-     "type": "글로벌 / 오늘마감",
-     "org": "",
-     "period": " ~ 2026-12-28",
-     "start": null,
-     "deadline": "2026-12-28",
-     "date": "",
-     "keywords": [
-      "글로벌"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887"
-     },
-     "first_seen": "2026-12-17"
-    },
-    {
-     "id": "KS_175783",
-     "title": "2026년 중앙부처 및 지자체 창업지원사업 통합공고",
-     "type": "사업화",
-     "org": "",
-     "period": " ~ 2026-12-31",
-     "start": null,
-     "deadline": "2026-12-31",
-     "date": "",
+     "id": "KS_180033",
+     "title": "2027년 지역 제조창업허브 협업기관(제조 전문기업) 모집 공고",
+     "type": "공공 / 시설ㆍ공간ㆍ보육",
+     "org": "2027년 지역 제조창업허브 협업기관(제조 전문기업) 모집 공고",
+     "period": "2026-12-28 ~ 2027-01-05",
+     "start": "2026-12-28",
+     "deadline": "2027-01-05",
+     "date": "2026-12-28",
      "keywords": [
       "창업"
      ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175783",
+     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180033",
      "sites": [
       "kstartup"
      ],
      "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175783"
+      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180033"
      },
-     "first_seen": "2026-12-10"
+     "first_seen": "2026-12-28"
     },
     {
      "id": "KS_180025",
@@ -10660,27 +10677,6 @@
       "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180025"
      },
      "first_seen": "2026-12-24"
-    },
-    {
-     "id": "KS_180002",
-     "title": "중앙대학교 지역연계 창업역량 강화 프로그램 참가팀 모집",
-     "type": "민간 / 멘토링ㆍ컨설팅ㆍ교육",
-     "org": "중앙대학교 지역연계 창업역량 강화 프로그램",
-     "period": "2026-12-15 ~ 2026-12-28",
-     "start": "2026-12-15",
-     "deadline": "2026-12-28",
-     "date": "2026-12-18",
-     "keywords": [
-      "창업"
-     ],
-     "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180002",
-     "sites": [
-      "kstartup"
-     ],
-     "links": {
-      "kstartup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180002"
-     },
-     "first_seen": "2026-12-18"
     },
     {
      "id": "KS_180007",
@@ -11281,11 +11277,11 @@
      "발굴",
      "육성"
     ],
-    "kstartup_total": 77,
-    "merged": 5,
+    "kstartup_total": 76,
+    "merged": 6,
     "counts": {
-     "bizinfo": 116,
-     "kstartup": 38
+     "bizinfo": 117,
+     "kstartup": 37
     }
    },
    "baseline": "2026-11-26"
