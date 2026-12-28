@@ -61,6 +61,18 @@
   .side .hint{font-size:11.5px;color:var(--sub);padding:8px 8px 2px;line-height:1.4}
   .item[draggable=true]{cursor:grab}
   .item.cursor{outline:2px solid var(--accent);outline-offset:1px}
+  button.dday{border:none;cursor:pointer;font:inherit;font-weight:700;font-size:13px;line-height:1.2;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:38px}
+  button.dday:hover{outline:2px solid var(--accent);outline-offset:-2px}
+  .dday small{font-size:10.5px;font-weight:600;opacity:.85}
+  .dday.pre{background:var(--accent-soft);color:var(--accent)}
+  .dday.none{font-size:11px;font-weight:600;color:var(--sub);background:transparent;border:1px dashed var(--line)}
+  .dday.ov{box-shadow:inset 0 -3px 0 var(--accent)}
+  .ovTag{font-size:10.5px;color:var(--accent);border:1px solid var(--accent);border-radius:4px;padding:0 4px;margin-left:4px}
+  .dateEdit{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px;padding:8px 10px;background:var(--bg);border:1px solid var(--line);border-radius:8px;font-size:13px}
+  .dateEdit label{display:flex;align-items:center;gap:5px;color:var(--sub)}
+  .dateEdit input{font:inherit;font-size:13px;border:1px solid var(--line);border-radius:6px;padding:4px 6px;background:var(--input);color:var(--ink)}
+  .dateEdit button{font-size:12.5px;padding:4px 10px}
+  .dOrig{font-size:12px;color:var(--sub)}
   .trashSet{margin-left:auto;font-size:12.5px;padding:5px 10px}
   .trashSet.on{background:var(--red-soft);color:var(--red);border-color:var(--red-soft)}
   .trashTag{font-size:10.5px;font-weight:600;color:var(--red);background:var(--red-soft);border-radius:4px;padding:0 5px;margin-left:6px}
@@ -353,7 +365,7 @@ const view = ls.get("spm_view", null) || {
 
 /* 사용자 데이터 (폴더, 분류, 해당없음 메모) - localStorage + 저장소 state.json 동기화 */
 let U = ls.get("spm_user", null) || { folders: { ripc: [], export: [], bizinfo: [] }, assign: {}, marks: {}, updatedAt: "" };
-let editingNote = null; // "tab:id"
+let editingNote = null, editingDate = null; // "tab:id"
 let selected = new Set(); // 다중 선택 (화면용, 저장 안 함)
 let visibleKeys = [], lastSel = null, closedKeys = [], renamingF = null, cursorK = null;
 
@@ -378,14 +390,35 @@ const isNew = (it, tab = view.tab) => {
 const ico = (f) => (f && f.icon) || "📁";
 const B = (cls, t) => (t ? `<span class="b ${cls}">${esc(t)}</span>` : "");
 
-function ddayBox(it) {
-  const n = dday(it.deadline);
-  if (n === null) return `<div class="dday">-</div>`;
-  const cls = n < 0 ? "over" : n <= 3 ? "urgent" : n <= 7 ? "soon" : "";
-  return `<div class="dday ${cls}">${n < 0 ? "마감" : n === 0 ? "D-day" : "D-" + n}</div>`;
+// 사용자가 고친 접수 기간(U.dates)을 공고에 덮어씀. 원래 값은 _o에 보관
+function applyDates() {
+  if (!DATA) return;
+  const D = U.dates || {};
+  for (const [tab, src] of Object.entries(DATA.sources || {})) {
+    for (const it of src.items || []) {
+      if (!it._o) it._o = { start: it.start || null, deadline: it.deadline || null, period: it.period || "" };
+      const o = D[key(tab, it.id)];
+      if (o) {
+        it.start = o.start || null; it.deadline = o.deadline || null;
+        it.period = [o.start, o.deadline].some(Boolean) ? `${o.start || "?"} ~ ${o.deadline || "?"}` : "";
+        it._ov = true;
+      } else {
+        it.start = it._o.start; it.deadline = it._o.deadline; it.period = it._o.period; it._ov = false;
+      }
+    }
+  }
+}
+function ddayBox(it, k) {
+  const ds = dday(it.start), de = dday(it.deadline), edit = `data-act="dateEdit" data-k="${esc(k)}"`;
+  const tip = (it.start || it.deadline) ? `접수 ${it.start || "?"} ~ ${it.deadline || "?"}${it._ov ? " (직접 수정)" : ""} · 눌러서 수정` : "접수 기간이 없어. 눌러서 입력";
+  // 아직 접수 시작 전이면 시작까지 남은 날
+  if (ds !== null && ds > 0) return `<button class="dday pre ${it._ov ? "ov" : ""}" ${edit} title="${esc(tip)}"><small>시작</small>D-${ds}</button>`;
+  if (de === null) return `<button class="dday none ${it._ov ? "ov" : ""}" ${edit} title="${esc(tip)}">${ds === 0 ? "오늘 시작" : "기간<br>입력"}</button>`;
+  const cls = de < 0 ? "over" : de <= 3 ? "urgent" : de <= 7 ? "soon" : "";
+  return `<button class="dday ${cls} ${it._ov ? "ov" : ""}" ${edit} title="${esc(tip)}">${de < 0 ? "마감" : de === 0 ? "D-day" : "D-" + de}</button>`;
 }
 function isClosed(it) {
-  if (/종료|마감/.test(it.status || "")) return true;
+  if (!it._ov && /종료|마감/.test(it.status || "")) return true;
   const n = dday(it.deadline);
   return n !== null && n < 0;
 }
@@ -404,19 +437,28 @@ function card(tab, it, inFolderView) {
   const k = key(tab, it.id), mk = markOf(tab, it), fid = folderOf(tab, it);
   const folders = U.folders[tab] || [];
   const fobj = folders.find((f) => f.id === fid);
+  const dateBox = editingDate === k ? `<div class="dateEdit">
+      <label>시작 <input type="date" data-dstart value="${esc(it.start || "")}"></label>
+      <span>~</span>
+      <label>마감 <input type="date" data-dend value="${esc(it.deadline || "")}"></label>
+      <button class="primary" data-act="dateSave" data-k="${esc(k)}">저장</button>
+      ${it._ov ? `<button data-act="dateReset" data-k="${esc(k)}" title="수집한 원래 기간으로">원래대로</button>` : ""}
+      <button data-act="dateCancel">취소</button>
+      ${it._ov && (it._o.start || it._o.deadline) ? `<span class="dOrig">원래: ${esc(it._o.start || "?")} ~ ${esc(it._o.deadline || "?")}</span>` : ""}
+    </div>` : "";
   const noteBox = editingNote === k
     ? `<div class="noteEdit"><textarea data-note="${esc(k)}" placeholder="해당 안 되는 이유 (예: 업력 7년 초과, 지역 불일치)">${esc(mk?.note || "")}</textarea>
         <div style="display:flex;flex-direction:column;gap:4px"><button class="primary" data-act="noteSave" data-k="${esc(k)}">저장</button><button data-act="noteCancel">취소</button></div></div>`
     : mk ? `<div class="note" data-act="noteEdit" data-k="${esc(k)}" title="클릭해서 메모 수정">해당없음${mk.note ? ": " + esc(mk.note) : ""}${mk.at ? ` <span style="opacity:.6">(${esc(mk.at)})</span>` : ""}</div>` : "";
   return `<div class="item ${mk ? "na" : ""} ${selected.has(k) ? "sel-on" : ""} ${cursorK === k ? "cursor" : ""} ${U.stars && U.stars[k] ? "starred" : ""}" draggable="true" data-drag="${esc(k)}">
     <input type="checkbox" class="sel" data-sel="${esc(k)}" ${selected.has(k) ? "checked" : ""} title="선택 (Shift+클릭: 범위 선택)">
-    ${ddayBox(it)}
+    ${ddayBox(it, k)}
     <div class="body">
       ${it.links && Object.keys(it.links).length === 1 ? `<span class="srcIco" title="${esc(SITES[Object.keys(it.links)[0]].name)}">${favicon(Object.keys(it.links)[0])}</span>` : ""}<a class="t" href="${esc(linkOf(tab, it))}" target="_blank" rel="noopener">${esc(it.title)}</a>
       ${it.links && Object.keys(it.links).length > 1 ? `<div class="srcBtns">${Object.entries(it.links).map(([s, u]) => `<a class="srcBtn" href="${esc(u)}" target="_blank" rel="noopener">${favicon(s)}${esc(SITES[s].name)}에서 열기</a>`).join("")}</div>` : ""}
       <div class="meta">${isNew(it) ? '<span class="b new">NEW</span>' : ""}${!inFolderView && fobj ? `<span class="b folder"><span class="emo">${esc(ico(fobj))}</span>${esc(fobj.name)}</span>` : ""}${coLinks(k).map((cid) => { const c = (U.companies || []).find((x) => x.id === cid); return c ? `<span class="b coB"><i class="emo">🏢</i>${esc(c.name)}<button data-act="unlink" data-k="${esc(k)}" data-co="${esc(cid)}" title="연결 해제">×</button></span>` : ""; }).join("")}${badges(tab, it).join("")}
-        ${it.period ? `<span>${esc(it.period)}</span>` : it.date ? `<span>등록 ${esc(it.date)}</span>` : ""}</div>
-      ${noteBox}
+        ${it.period ? `<span>${esc(it.period)}${it._ov ? ' <span class="ovTag" title="직접 수정한 기간">수정됨</span>' : ""}</span>` : it.date ? `<span>등록 ${esc(it.date)}</span>` : ""}</div>
+      ${dateBox}${noteBox}
     </div>
     <div class="acts">
       <button class="starBtn ${U.stars && U.stars[k] ? "on" : ""} ${popKey === k ? "pop" : ""}" data-act="star" data-k="${esc(k)}" title="별표 (S)">${U.stars && U.stars[k] ? "★" : "☆"}</button>
@@ -620,6 +662,7 @@ const renderMain = () => (view.company ? renderCompany() : view.special === "sta
 // 검색 입력 중에는 입력칸은 그대로 두고 목록 부분만 바꿈 (한글 조합이 끊기지 않게)
 function renderListOnly() {
   if (!DATA) return;
+  applyDates();
   const tmp = document.createElement("div");
   tmp.innerHTML = renderMain();
   const swap = (sel) => {
@@ -735,6 +778,7 @@ function renderCalOnly() {
 }
 
 function render() {
+  applyDates();
   if (!DATA) return;
   ls.set("spm_view", view);
   $("#tabs").innerHTML = Object.entries(SOURCES).map(([k, s]) => {
@@ -879,6 +923,21 @@ document.addEventListener("click", (e) => {
   }
   if (a === "noteEdit") { editingNote = t.dataset.k; return render(); }
   if (a === "noteCancel") { editingNote = null; return render(); }
+  if (a === "dateEdit") { editingDate = editingDate === t.dataset.k ? null : t.dataset.k; render(); document.querySelector("[data-dstart]")?.focus(); return; }
+  if (a === "dateCancel") { editingDate = null; return render(); }
+  if (a === "dateSave" || a === "dateReset") {
+    const k = t.dataset.k;
+    U.dates = U.dates || {};
+    if (a === "dateReset") { delete U.dates[k]; toast("수집한 원래 기간으로 되돌림"); }
+    else {
+      const s = document.querySelector("[data-dstart]")?.value || null, d = document.querySelector("[data-dend]")?.value || null;
+      if (s && d && s > d) { toast("시작일이 마감일보다 늦어"); return; }
+      U.dates[k] = { start: s, deadline: d };
+      toast("접수 기간 저장");
+    }
+    editingDate = null;
+    return changed();
+  }
   if (a === "noteSave") {
     const k = t.dataset.k, ta = document.querySelector(`[data-note="${CSS.escape(k)}"]`);
     const d = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
@@ -942,6 +1001,11 @@ document.addEventListener("input", (e) => {
   if (e.target.dataset.act === "q") { view.q = e.target.value; ls.set("spm_view", view); renderListOnly(); }
 });
 document.addEventListener("keydown", (e) => {
+  if (e.target.matches?.("[data-dstart],[data-dend]")) {
+    if (e.key === "Enter") { e.preventDefault(); e.target.closest(".dateEdit").querySelector("[data-act=dateSave]").click(); }
+    else if (e.key === "Escape") { editingDate = null; render(); }
+    return;
+  }
   if (e.target.dataset?.renf) {
     if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); finishRename(e.target, true); }
     else if (e.key === "Escape") finishRename(e.target, false);
@@ -1019,6 +1083,7 @@ const HELP = [
   ["Del", "쓰레기통 폴더로 이동 (기업 화면에서는 연결 해제)"],
   ["Esc", "선택 해제 (선택이 없으면 커서 해제)"],
   ["S", "별표 켜기 / 끄기 (선택한 공고 전체)"],
+  ["D", "접수 기간 수정 (D-day 칸을 눌러도 돼)"],
   ["Shift + ?", "이 도움말 열기 / 닫기"],
 ];
 function toggleHelp(force) {
@@ -1077,6 +1142,11 @@ document.addEventListener("keydown", (e) => {
     ks.forEach((k) => { if (on) U.stars[k] = U.stars[k] || new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); else delete U.stars[k]; });
     if (ks.length === 1) popNext(ks[0]); else toast(`${ks.length}개 별표 ${on ? "추가" : "해제"}`);
     const ck = cursorK; changed(); moveCursor(ck, false);
+    return;
+  }
+  if ((e.key === "d" || e.key === "D") && cursorK && !e.shiftKey) {
+    e.preventDefault();
+    editingDate = cursorK; render(); document.querySelector("[data-dstart]")?.focus();
     return;
   }
   if (e.key === "Enter" && cursorK) {
@@ -1354,7 +1424,7 @@ $("#btnRefresh").onclick = async () => {
 let lastPull = Date.now();
 document.addEventListener("visibilitychange", async () => {
   if (document.visibilityState !== "visible" || Date.now() - lastPull < 20000) return;
-  if (editingNote || renamingF || selected.size || syncTimer && $("#sync").textContent === "저장 중...") return;
+  if (editingNote || editingDate || renamingF || selected.size || syncTimer && $("#sync").textContent === "저장 중...") return;
   lastPull = Date.now();
   await pullState(); render();
 });
